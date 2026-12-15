@@ -1,3 +1,6 @@
+
+[![DOI](https://zenodo.org/badge/github/1497821754.svg)](https://doi.org/10.5281/zenodo.25241145)
+
 # Square packing proofs
 
 Machine-checked Lean 4 proofs about packing unit squares in a square: for a number n, **s(n)** is the least side of a square that
