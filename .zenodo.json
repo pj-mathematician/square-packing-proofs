@@ -1,0 +1,27 @@
+{
+  "title": "Square packing proofs: machine-checked Lean 4 proofs of optimal packings of unit squares in a square (v1.0.0: s(190) = 14)",
+  "upload_type": "software",
+  "description": "A machine-checked Lean 4 / Mathlib proof of SqPack.IsOptimal 190 14: the least side of a square containing 190 unit squares with disjoint interiors (arbitrary positions and rotations) is exactly 14. Weighted-area (measure cover) argument; the infinite pose condition is reduced to finite checks evaluated by the Lean kernel (decide +kernel). #print axioms: [propext, Classical.choice, Quot.sound]. Built with Lean v4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.",
+  "creators": [
+    {
+      "name": "Vachharajani, Poojan"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "square packing",
+    "Lean 4",
+    "formal verification",
+    "Mathlib"
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-15",
+  "notes": "Developed with AI assistance: Anthropic Claude Fable 5.2 (prover and lead) and OpenAI GPT-6.2 Astra (independent reviewer and second prover), directed and reviewed by Poojan Vachharajani. Every step is checked by the Lean kernel.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/pj-mathematician/square-packing-proofs",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

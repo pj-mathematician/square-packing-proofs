@@ -1,0 +1,22 @@
+00:35:58 00:35:58 0 t1lib: fresh 62 in 140 s (one lake); removed completed setup bytes 0; disk free 185652412416
+01:01:29 01:01:29 1 storage: fresh 934 in 1530 s (one lake); removed completed setup bytes 5852979593; disk free 185387139072
+01:01:30 934 real modules; 20 measured role/size strata; remaining projected bytes 19499875799; free bytes 185387139072
+02:02:21 02:02:21 2 t1_fam_1a: fresh 7560 in 3651 s (16 lake processes x 12 threads); removed completed setup bytes 47338317180; disk free 183467028480
+02:02:27 map probe: project modules and actual mappings (8556, 64266); limit 262144
+02:54:22 02:54:22 3 t1_fam_1b: fresh 7451 in 3115 s (16 lake processes x 12 threads); removed completed setup bytes 46655550934; disk free 181552234496
+02:54:28 map probe: project modules and actual mappings (16007, 71716); limit 262144
+02:54:28 map projection for 71814 project modules: 127523 of 262144
+03:48:50 03:48:50 4 t1_fam_2a: fresh 7468 in 3262 s (16 lake processes x 12 threads); removed completed setup bytes 46761831151; disk free 179700273152
+04:45:10 04:45:10 5 t1_fam_2b: fresh 7622 in 3379 s (16 lake processes x 12 threads); removed completed setup bytes 47726202186; disk free 177643315200
+05:38:13 05:38:13 6 t1_fam_3a: fresh 7342 in 3183 s (16 lake processes x 12 threads); removed completed setup bytes 45972808127; disk free 175758589952
+06:31:06 06:31:06 7 t1_fam_3b: fresh 7435 in 3173 s (16 lake processes x 12 threads); removed completed setup bytes 46554774306; disk free 173796794368
+07:29:23 07:29:23 8 t1_fam_4a: fresh 7561 in 3497 s (16 lake processes x 12 threads); removed completed setup bytes 47344507018; disk free 171801444352
+08:23:11 08:23:11 9 t1_fam_4b: fresh 7592 in 3227 s (16 lake processes x 12 threads); removed completed setup bytes 47538131202; disk free 169820725248
+08:39:51 08:39:51 10 t1_fam5_1of1: fresh 1510 in 999 s (16 lake processes x 12 threads); removed completed setup bytes 9454755090; disk free 169411907584
+08:51:10 08:51:10 11 t1_deferred_tops: fresh 1895 in 679 s (16 lake processes x 12 threads); removed completed setup bytes 11896017048; disk free 168840032256
+10:20:10 10:20:10 12 lines: fresh 3910 in 5340 s (one lake); removed completed setup bytes 24355323165; disk free 133698842624
+11:05:43 11:05:43 13 mixed: fresh 3128 in 2733 s (one lake); removed completed setup bytes 19535739476; disk free 120863027200
+11:07:24 11:07:24 14 assembly: fresh 68 in 100 s (one lake); removed completed setup bytes 0; disk free 120291794944
+11:13:05 11:13:05 15 production: fresh 275 in 340 s (one lake); removed completed setup bytes 0; disk free 119019175936
+11:14:43 11:14:43 16 audit: CHECK PASS, 88 axiom reports in 97 s
+11:14:43 ONE TREE CHECK PASS: every project module freshly built (71813); 88 matched axiom reports including SqPack.isOptimal_190

@@ -1,0 +1,117 @@
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+warning: SqPack/Draft/R19MixedFamily.lean:51:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: SqPack/Draft/R19MixedFamily.lean:54:0: 'SqPack.Funded.Sliding.Move.R19.MixedFamily.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Draft/R19MixedFamily.lean:55:0: 'SqPack.Funded.Sliding.Move.R19.MixedFamily.of_roots_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [161872/161876] Replayed SqPack.Draft.R20OneTree
+warning: SqPack/Draft/R20OneTree.lean:5:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace SqPack`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Draft/R20OneTree.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Draft/R20OneTree.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: SqPack/Draft/R20OneTree.lean:10:0: 'SqPack.isOptimal_190' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (161876 jobs).
+BUILD rc=0
+sorry / admit / axiom / native_decide outside Draft: 0
+
+'SqPack.isOptimal_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_sq_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_sq_sub_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_46' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.packable_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Packable.card_le_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Packable.sqrt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isPacking_iff_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.USq.mem_closedSet_iff_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_iff_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.USq.center_mem_openSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Packable.minimumSide_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_minimumSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.exists_isOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.packable_iff_minimumSide_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.minimumSide_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.hasPacking_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isMinimumSide_iff_isOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.nagamochi_lemma1_false_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.cell_959' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.cell_960' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.cell_961' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.not_packable_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isCover_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_two_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_three_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.nearest_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.two_vacancies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.optimum_iff_no_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.all_classes_at_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.five_band_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.near_red_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.count_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.optimum_iff_67_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.axis_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.axis_grid_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.permutation_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.low_tilt_vacancies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.count_low_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.outside_low_forces_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.crossed_red_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.red_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.nearest_red_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.Realizes.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.ThirtyEight.eleven_square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.ThirtyEight.goebel_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.ThirtyEight.packable_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.ThirtyEight.band_has_near_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.ThirtyEight.turn_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.ThirtyEight.near_goebel_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.ThirtyEight.rack_guard_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.ThirtyEight.quarterBack_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.ThirtyEight.optimal_of_projection_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.red_core_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_of_measure_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.closed_tile_of_center_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_of_center_disc_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.four_missed_owners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.missed_owner_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.four_corner_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.cell_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.missed_cell_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.missed_cell_not_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.missed_red_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.count_probe_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.count_cross_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.cross_edge_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.midpoint_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.four_probe_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.probe_cover_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.pilot_x_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.pilot_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.pilot_nearest_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.pilot_limit_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.pilot_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.Twenty.pilot_neighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_190' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK PASS

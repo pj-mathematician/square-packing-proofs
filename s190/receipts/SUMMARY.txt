@@ -1,0 +1,11 @@
+00:31:21 [1 s] stage 0: unpack the source tar
+00:31:56 [36 s] stage 0 done: precheck passed: 71814 project modules, 64370 R19Flat modules (no computable `def` line), 16 calls (10 T1 calls in 16 disjoint slices each), 88 audit names with SqPack.isOptimal_190 once, vm.max_map_count 262144
+00:31:56 [36 s] stage 1: install elan and the toolchain
+00:32:09 [49 s] stage 1 done: Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+00:32:09 [49 s] stage 2: lake exe cache get
+00:33:19 [119 s] stage 2 done: packages 7.3G; package pins matched (12 lines)
+00:33:19 [119 s] stage 3: the calls builder (tools/one_tree_calls.py --on-proof-box --par 16 --threads 12)
+01:02:22 [1862 s] DISK FORECAST (after the storage call): free 172.7 GiB, projected T1 bytes still to come 18.2 GiB; the least margin of the 10 T1 calls: 51.5 GiB (t1_fam_4b, 7592 modules, needs 106.1 GiB free by the builder's rule); then lines (3910 modules) needs 70.2 GiB: margin 84.3 GiB; the calls after lines: see the line DISK AFTER lines
+10:20:29 [35349 s] DISK AFTER lines (measured by the builder): free 124.5 GiB; the next call mixed (3128 modules) needs 62.5 GiB free by the builder's rule: margin 62.0 GiB; the calls after it need at most 34.7 GiB
+11:14:43 [38603 s] stage 3 done: builder rc=0; 11:14:43 ONE TREE CHECK PASS: every project module freshly built (71813); 88 matched axiom reports including SqPack.isOptimal_190
+11:14:45 [38605 s] job end
