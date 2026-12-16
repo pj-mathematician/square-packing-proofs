@@ -18,9 +18,15 @@ theorem SqPack.isOptimal_sq_sub_six_from_eleven {size : ℕ} (lower : 11 ≤ siz
 ```
 
 No `sorry`, no `native_decide`, no `admit`, no axiom of our own anywhere in the 133,858 source files (audit below). The k × k
-grid with six squares left out gives side k; the content of the theorem is that nothing smaller works. The closest general
-result before was s(k² − 1) = s(k² − 2) = k (Nagamochi 2005). For k² − 6 the first proved case k ≥ 7 was n = 190, our
-earlier release [`../s190/`](../s190/).
+grid with six squares left out gives side k; the content of the theorem is that nothing smaller works.
+
+Related results on smaller deficits, as reported in the [jlevy/squares](https://github.com/jlevy/squares) registry:
+k² − 1 and k² − 2 (Nagamochi 2005; registry #295 corrects one of its lemmas; Lean formalization of k² − 1 by H. Karakuş,
+#1144), k² − 3 for k ≥ 6 (E. Daniel's Valid7, #537), k² − 4 (E. Daniel for k ≥ 5, #316; a Lean kernel proof for k ≥ 8 by
+H. Hosono, #643) and k² − 5 for k ≥ 7 (moh63-dev, #973, by one periodic measure for k ≥ 10, the same shape as our board for
+k ≥ 15). For k² − 6, J. de Winter independently reported s(k² − 6) = k for 10 ≤ k ≤ 31 by a computer-assisted proof on
+16 December 2026 (#1290); the theorem here is a Lean proof for every k ≥ 11, and our s(190) = 14 ([`../s190/`](../s190/),
+15 December 2026) was its first case.
 
 ## The statement
 

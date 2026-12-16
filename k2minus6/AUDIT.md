@@ -100,3 +100,9 @@ pin Mathlib by commit instead of by tag, exactly as in `../s190/`:
   (the commits Lake checks out) is unchanged.
 
 `SHA256SUMS` lists every file of `lean/` as published.
+
+## 6. Documentation fixes after release
+
+- 2026-12-16: `README.md`, the paragraph on related results. The v1.1.0 text named only Nagamochi's k² − 1 and k² − 2 as
+  earlier results of this kind; it now also lists the reported k² − 3, k² − 4 and k² − 5 families and J. de Winter's
+  independent computer-assisted report for 10 ≤ k ≤ 31, with their registry issues. No Lean file changed.
