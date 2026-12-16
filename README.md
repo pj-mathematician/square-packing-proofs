@@ -16,14 +16,20 @@ By **Poojan Vachharajani**, with AI assistance from Anthropic **Claude Fable 5.2
 | n | s(n) | Lean theorem | Status before | Folder |
 |---|---|---|---|---|
 | 190 | **14** | `SqPack.isOptimal_190 : IsOptimal 190 14` | open: best lower bound 13.962837446 ([squaremath.org](https://squaremath.org/cases/190.html)) | [`s190/`](s190/) |
+| k² − 6, every k ≥ 11 (115, 138, 163, 190, 219, …) | **k** | `SqPack.isOptimal_sq_sub_six_from_eleven : 11 ≤ k → IsOptimal (k^2 - 6) k` | open for every k (190: v1.0.0 here) | [`k2minus6/`](k2minus6/) |
 
 ```text
 'SqPack.isOptimal_190' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_sq_sub_six_from_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+The k² − 6 theorem is one statement for infinitely many n, not a list of cases: s(k² − 6) = k for every natural k ≥ 11.
+Inside the competition range n ≤ 1000 it gives the 21 cells 115, 138, 163, 190, 219, 250, 283, 318, 355, 394, 435, 478, 523,
+570, 619, 670, 723, 778, 835, 894, 955.
 
 ## What is in a folder
 
-Each result has its own folder `s<n>/`, self-contained:
+Each result has its own folder, self-contained: `s<n>/` for a single cell, `k2minus6/` for the family n = k² − 6:
 
 - `README.md`: the exact theorem, the definitions it is stated with, how the proof works, how to build it;
 - `AUDIT.md`: the soundness audit (axioms, `sorry`/`native_decide`/`axiom` scan, statement check, pinned dependencies, and any
@@ -37,11 +43,10 @@ Each result has its own folder `s<n>/`, self-contained:
 - **New results get new folders.** Each newly proved cell is added as `s<n>/` with the same structure, and a row in the table
   above, only after its full Lean build has passed and an independent audit has accepted it. Partial results (lower bounds,
   conditional theorems) are not added as results.
-- **What comes next.** The cells n = k² − 6, where the best known packing is the k × k grid with six squares left out:
-  163, 219, 250, 283, … up to 955, and the small cases 43, 58, 75, 94, 115, 138. The weighting behind 190 is periodic along the
-  walls and stretches to larger k, so 219 and 250 are the nearest; a single theorem for every k ≥ 15 at once is also in work.
-  Later: n = 20, s(20) = 5.
-- **Releases.** Every addition is a tagged release (`v1.0.0` = s(190)), archived on Zenodo with a DOI, so each result has a
+- **What comes next.** The rest of the k² − 6 family: k = 7 … 10 (n = 43, 58, 75, 94); `k2minus6/` already proves every
+  k ≥ 7 assuming only these four cells. Then the family n = k² − 7 for large k, and single cells of the tilted family
+  s(n) = k + 1/√2 (38 first).
+- **Releases.** Every addition is a tagged release (`v1.0.0` = s(190), `v1.1.0` = s(k² − 6) = k for k ≥ 11), archived on Zenodo with a DOI, so each result has a
   fixed, citable snapshot. Folders of earlier releases are not changed afterwards, except for documentation fixes, which are
   listed in that folder's `AUDIT.md`.
 
@@ -49,8 +54,9 @@ Each result has its own folder `s<n>/`, self-contained:
 
 The proofs grew out of the Kaggle competition [Squares in Squares](https://www.kaggle.com/competitions/squares-in-squares),
 which asks for the best packings for every n from 1 to 1000. My team, **Cats and boxes**, holds a strong **#1 on the public
-[leaderboard](https://www.kaggle.com/competitions/squares-in-squares/leaderboard)** (public score 22.0247894 on 15 December
-2026, 0.0041 ahead of second place). A proof of optimality settles a cell for good: for n = 190 no packing can beat side 14.
+[leaderboard](https://www.kaggle.com/competitions/squares-in-squares/leaderboard)** (public score 22.0247894 on 16 December
+2026, 0.0034 ahead of second place). A proof of optimality settles a cell for good: for n = k² − 6 with k ≥ 11 no packing can
+beat the k × k grid with six squares left out.
 
 ## Citing and licence
 
