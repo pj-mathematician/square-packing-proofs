@@ -4,3 +4,4 @@
 *.trace
 *.hash
 build/
+.ipynb_checkpoints/
