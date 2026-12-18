@@ -17,19 +17,23 @@ By **Poojan Vachharajani**, with AI assistance from Anthropic **Claude Fable 5.2
 |---|---|---|---|---|
 | 190 | **14** | `SqPack.isOptimal_190 : IsOptimal 190 14` | open: best lower bound 13.962837446 ([squaremath.org](https://squaremath.org/cases/190.html)) | [`s190/`](s190/) |
 | k² − 6, every k ≥ 11 (115, 138, 163, 190, 219, …) | **k** | `SqPack.isOptimal_sq_sub_six_from_eleven : 11 ≤ k → IsOptimal (k^2 - 6) k` | open for every k (190: v1.0.0 here) | [`k2minus6/`](k2minus6/) |
+| k² − 6, every k ≥ 9 (75, 94, 115, 138, …) | **k** | `SqPack.isOptimal_sq_sub_six_from_nine : 9 ≤ k → IsOptimal (k^2 - 6) k` | reported, not in Lean: 94 by J. de Winter ([#1290](https://github.com/jlevy/squares/issues/1290)), 75 and every k ≥ 9 by H. Karakuş ([#1309](https://github.com/jlevy/squares/issues/1309)); k ≥ 11: v1.1.0 here | [`k2minus6-k9/`](k2minus6-k9/) |
 
 ```text
 'SqPack.isOptimal_190' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SqPack.isOptimal_sq_sub_six_from_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SqPack.isOptimal_sq_sub_six_from_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 The k² − 6 theorem is one statement for infinitely many n, not a list of cases: s(k² − 6) = k for every natural k ≥ 11.
 Inside the competition range n ≤ 1000 it gives the 21 cells 115, 138, 163, 190, 219, 250, 283, 318, 355, 394, 435, 478, 523,
-570, 619, 670, 723, 778, 835, 894, 955.
+570, 619, 670, 723, 778, 835, 894, 955. The k ≥ 9 release (v1.1.1) adds the cells 75 and 94: it formalizes in Lean the certificates of
+J. de Winter and H. Karakuş, who reported these two values first, and joins them with the k ≥ 11 theorem.
 
 ## What is in a folder
 
-Each result has its own folder, self-contained: `s<n>/` for a single cell, `k2minus6/` for the family n = k² − 6:
+Each result has its own folder, self-contained: `s<n>/` for a single cell, `k2minus6/` (k ≥ 11) and `k2minus6-k9/`
+(k ≥ 9) for the family n = k² − 6:
 
 - `README.md`: the exact theorem, the definitions it is stated with, how the proof works, how to build it;
 - `AUDIT.md`: the soundness audit (axioms, `sorry`/`native_decide`/`axiom` scan, statement check, pinned dependencies, and any
@@ -43,10 +47,10 @@ Each result has its own folder, self-contained: `s<n>/` for a single cell, `k2mi
 - **New results get new folders.** Each newly proved cell is added as `s<n>/` with the same structure, and a row in the table
   above, only after its full Lean build has passed and an independent audit has accepted it. Partial results (lower bounds,
   conditional theorems) are not added as results.
-- **What comes next.** The rest of the k² − 6 family: k = 7 … 10 (n = 43, 58, 75, 94); `k2minus6/` already proves every
-  k ≥ 7 assuming only these four cells. Then the family n = k² − 7 for large k, and single cells of the tilted family
-  s(n) = k + 1/√2 (38 first).
-- **Releases.** Every addition is a tagged release (`v1.0.0` = s(190), `v1.1.0` = s(k² − 6) = k for k ≥ 11), archived on Zenodo with a DOI, so each result has a
+- **What comes next.** The family n = k² − 7 for large k, and single cells of the tilted family s(n) = k + 1/√2 (38
+  first). The k² − 6 cells k = 7 and 8 (n = 43, 58) are open here; `k2minus6/` proves every k ≥ 7 assuming only the
+  cells 43, 58, 75 and 94, and `k2minus6-k9/` now proves 75 and 94.
+- **Releases.** Every addition is a tagged release (`v1.0.0` = s(190), `v1.1.0` = s(k² − 6) = k for k ≥ 11, `v1.1.1` = the same for k ≥ 9), archived on Zenodo with a DOI, so each result has a
   fixed, citable snapshot. Folders of earlier releases are not changed afterwards, except for documentation fixes, which are
   listed in that folder's `AUDIT.md`.
 
@@ -62,4 +66,5 @@ beat the k × k grid with six squares left out.
 
 See [`CITATION.cff`](CITATION.cff). Licensed under Apache-2.0 ([`LICENSE`](LICENSE)). The proofs build on
 [Mathlib](https://github.com/leanprover-community/mathlib4) and on two vendored Apache-2.0 libraries (H. Karakuş,
-`square-packing`; chelokot, `square-packing-archive`), credited in each folder.
+`square-packing`; chelokot, `square-packing-archive`), credited in each folder. `k2minus6-k9/` also uses J. de Winter's MIT-licensed certificate data; its `third_party/` folder
+holds the licence texts and notices.

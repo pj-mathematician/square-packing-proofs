@@ -5,8 +5,8 @@ type: software
 authors:
   - given-names: "Poojan"
     family-names: "Vachharajani"
-date-released: "2026-12-16"
-version: "1.1.0"
+date-released: "2026-12-18"
+version: "1.1.1"
 license: Apache-2.0
 keywords:
   - square packing
@@ -19,6 +19,8 @@ abstract: >-
   k2minus6/ (v1.1.0): SqPack.isOptimal_sq_sub_six_from_eleven, s(k^2 - 6) = k for every natural k >= 11 (n = 115, 138, 163, 190,
   219, ...): the least side of a square containing k^2 - 6 unit squares with disjoint interiors (arbitrary positions and rotations)
   is exactly k. Weighted-area (measure cover) arguments whose infinite pose conditions are reduced to finite checks evaluated by
-  the Lean kernel (decide +kernel); for k >= 15 one periodic board covers every k. Both depend only on propext, Classical.choice
-  and Quot.sound.
+  the Lean kernel (decide +kernel); for k >= 15 one periodic board covers every k.
+  k2minus6-k9/ (v1.1.1): SqPack.isOptimal_sq_sub_six_from_nine, s(k^2 - 6) = k for every natural k >= 9, joining Lean
+  formalizations of the cells s(75) = 9 and s(94) = 10 (certificates and first reports by H. Karakus, jlevy/squares #1309, and
+  J. de Winter, #1290) with the k >= 11 theorem. All three depend only on propext, Classical.choice and Quot.sound.
   Developed with AI assistance: Anthropic Claude Fable 5.2 (prover and lead) and OpenAI GPT-6.2 Astra (independent reviewer and second prover), directed and reviewed by Poojan Vachharajani. Every step is checked by the Lean kernel.

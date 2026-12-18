@@ -1,0 +1,4 @@
+Note: This linter can be disabled with `set_option linter.style.header false`
+info: SqPack/R43CanonicalNine.lean:13:0: 'SqPack.isOptimal_sq_sub_six_from_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+All targets up-to-date (481527 jobs).
+BUILD rc=0

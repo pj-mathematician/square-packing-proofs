@@ -1,0 +1,8 @@
+The checks of research/proofs/work/publish_v111.sh that passed before this folder got its manifest (any failure ends the script with exit 1):
+job inputs equal SOURCES.sha256 ( 1076 ), eleven/SOURCES.sha256 ( 94 ), ten/SOURCES.sha256 ( 27 ): 1076 distinct files
+the seal 1e3953493a1c4019.. lists 438 names: 220 real files rehashed and equal, 218 absent empty uploader markers (each beside a real sealed sibling)
+RELEASE.json 2df9b9b9d12ed8a3.. agrees with the seal, the manifest, the 166 names and the provider job SFM3-20261218-043151-705-0
+final pins: 231903 project files = 231900 .lean + 3 configuration files; pinned only by a tree list: 0 ; tree-list entries overwritten inside the eleven stage: 2
+nine source bundles: 257 in the job folder, 45 remote = 45 home mirrors equal to REMOTE.json + 0 fetched from S3
+bytes written: 231903 files, each equal to its final pin; further identical copies 498 ; superseded versions not written 6 ; remote members outside their seal (not project files) 4
+import closure of ['SqPack/Audit.lean', 'SqPack.lean', 'SqPack/R43Production.lean'] : 231887 of 231900 project sources; the head's closure 231638 = the job's physical import list (project_paths.txt.gz); outside the closure: 13 (vendored, kept: 0 ; other: 13 not published )

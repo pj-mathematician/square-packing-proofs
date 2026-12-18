@@ -1,0 +1,47 @@
+Job, dated scope, published rebase receipt, 3 manifests, signed production inputs and mirror inputs.txt match: SFM3-20261218-043151-705-0 eef308d856986d04c9e28cfd3738e028533d3813335e157f52433dfe79e4caf0 1076 entries.
+Exact raw seal: 1e3953493a1c4019ecc6e8a737bf20e3733fd65febb0499d2951691161bb89da 220 real files + 218 absent empty uploader markers with sealed real siblings.
+preflight.txt 01b81c6d8e581294df380b28353dbd66723c8268074b0ba21ceb7c0b46fe3c9a fresh ['SqPack.T2.Karakus75.R21NineChart.LN04'] Lake [24339] allowed-only reports 1738
+phase_nine.txt.gz 881347eab73f680daa7db03fd3567cf8dbad265193f5e48dac43d262b66a6ce2 fresh ['SqPack.T2.Karakus75.R21NineChart.NativeExact'] Lake [163333] allowed-only reports 79579
+raw_ten_nobuild.txt.gz 001bd42ad46126910b334f0f50018c05b76d4d9d440564d5e84b9abe3f2ab10b fresh [] Lake [70223] allowed-only reports 28493
+Early stages only. Nine fresh comparison (16 facets) and ten replay are NOT the combined head.
+Original end lanes, 83 input lanes, 85 installed pins; eleven before: ELEVEN TREE: LANES 85 FACETS 937239 BYTES 94732150519 ALL PRESENT WITH THE SIZE AND SHA-256 OF THEIR LANE HEADER; table sha256 308d31f99c5eb130cc981bdee93d8a178fbf7a338a1817dce6517a4b1665ea9e
+raw_wrappers.txt.gz 2122aedc71d732b897e56174f94b9b156d59974efe9938cc98b7fec8e4cb70c7 fresh ['SqPack.T2.R43Exact9', 'SqPack.T2.R43Exact10', 'SqPack.R43NineAdapter'] Lake [163335, 70225, 18253] allowed-only reports 108076
+Physical products and consumer fields: SqPack.T2.R43Exact9 ('b2742a3af6dda482', '7e2802af03386f10') direct parents [('SqPack.T2.Karakus75.R21NineChart.NativeExact', ('ee48ede6776f8f85', '75c8123ffa5d6884'))]
+Physical products and consumer fields: SqPack.T2.R43Exact10 ('c858e94c79ed6e8f', '11f1e0f73aaca7b8') direct parents [('SqPack.T2.Karakus75.R21TenRelease.Exact', ('906938901f9f450f', '2609ca39c7a902e6'))]
+Physical products and consumer fields: SqPack.R43NineAdapter ('ce8c1cae66e3994b', '0002932682b952bf') direct parents [('SqPack.Basic', ('a8b1135816c0acce', 'b95cea7c8a2dca55'))]
+raw_nobuild.txt.gz 06fd0f1fd6d61de1837013e88f5611a2ab23afce7e82cc6183c80157c5777229 fresh [] Lake [481525] allowed-only reports 252169
+Inventory: 277347 project and 10040 stock physical files; 241461619744 bytes.
+raw_head_even.txt.gz d71f2ca42ebf0a1fab34035e2a6c4bbb46457b936b80689ed7490e45a46274a4 fresh ['SqPack.R43CanonicalNine'] Lake [481527] allowed-only reports 252170
+Physical products and consumer fields: SqPack.R43CanonicalNine ('e697d6bdf63e7ee5', '59354d4e58db0fbf') direct parents [('SqPack.R38CanonicalEleven', ('f94e94b0ea57a943', 'bc5e5f6eefb311f5')), ('SqPack.R43NineAdapter', ('ce8c1cae66e3994b', '0002932682b952bf')), ('SqPack.T2.R43Exact9', ('b2742a3af6dda482', '7e2802af03386f10')), ('SqPack.T2.R43Exact10', ('c858e94c79ed6e8f', '11f1e0f73aaca7b8'))]
+Clean even identified compiler: 7827 143291 VMAs; 142961 direct.
+raw_observed_even.txt.gz c461d26e722b7b71303727c2f76591ca27435d5407fcd1dec03d182e6a72360c fresh ['SqPack.T2.R25ObservedFamily'] Lake [481527] allowed-only reports 252170
+Physical products and consumer fields: SqPack.T2.R25ObservedFamily ('e697d6bdf63e7ee5', 'ac1b99c789b3be91') direct parents [('SqPack.R38CanonicalEleven', ('f94e94b0ea57a943', 'bc5e5f6eefb311f5')), ('SqPack.R43NineAdapter', ('ce8c1cae66e3994b', '0002932682b952bf')), ('SqPack.T2.R43Exact9', ('b2742a3af6dda482', '7e2802af03386f10')), ('SqPack.T2.R43Exact10', ('c858e94c79ed6e8f', '11f1e0f73aaca7b8'))]
+Observation even PID 8324 287387 flags; 142961 direct matched to same-process VMAs; 143306 VMAs; 144426 non-direct objects totaling 121911857824 bytes; mapped only in clean/observation 0 0 ; VmHWM 199619388 kB
+raw_head_odd.txt.gz cc0d4bc96b2ec65b8d637588401246f7e2ea39274398dfe0dc7025ccce5499f0 fresh ['SqPack.R43CanonicalNine'] Lake [481527] allowed-only reports 252170
+Physical products and consumer fields: SqPack.R43CanonicalNine ('e697d6bdf63e7ee5', '59354d4e58db0fbf') direct parents [('SqPack.R38CanonicalEleven', ('f94e94b0ea57a943', 'bc5e5f6eefb311f5')), ('SqPack.R43NineAdapter', ('ce8c1cae66e3994b', '0002932682b952bf')), ('SqPack.T2.R43Exact9', ('b2742a3af6dda482', '7e2802af03386f10')), ('SqPack.T2.R43Exact10', ('c858e94c79ed6e8f', '11f1e0f73aaca7b8'))]
+Clean odd identified compiler: 8643 144399 VMAs; 143994 direct.
+raw_observed_odd.txt.gz 283e6259a800afa17605ef6c1c574d5f5e43f8389b929d616f81ff7daff167ff fresh ['SqPack.T2.R25ObservedFamily'] Lake [481527] allowed-only reports 252170
+Physical products and consumer fields: SqPack.T2.R25ObservedFamily ('e697d6bdf63e7ee5', 'ac1b99c789b3be91') direct parents [('SqPack.R38CanonicalEleven', ('f94e94b0ea57a943', 'bc5e5f6eefb311f5')), ('SqPack.R43NineAdapter', ('ce8c1cae66e3994b', '0002932682b952bf')), ('SqPack.T2.R43Exact9', ('b2742a3af6dda482', '7e2802af03386f10')), ('SqPack.T2.R43Exact10', ('c858e94c79ed6e8f', '11f1e0f73aaca7b8'))]
+Observation odd PID 8986 287387 flags; 144034 direct matched to same-process VMAs; 144378 VMAs; 143353 non-direct objects totaling 122480491528 bytes; mapped only in clean/observation 1 41 ; VmHWM 200910940 kB
+raw_head_lowodd.txt.gz ddf352456bf908f1e3fe92a468fcd5e1e6abe58eaf63b83356f9fe41a9257129 fresh ['SqPack.R43CanonicalNine'] Lake [481527] allowed-only reports 252170
+Physical products and consumer fields: SqPack.R43CanonicalNine ('e697d6bdf63e7ee5', '59354d4e58db0fbf') direct parents [('SqPack.R38CanonicalEleven', ('f94e94b0ea57a943', 'bc5e5f6eefb311f5')), ('SqPack.R43NineAdapter', ('ce8c1cae66e3994b', '0002932682b952bf')), ('SqPack.T2.R43Exact9', ('b2742a3af6dda482', '7e2802af03386f10')), ('SqPack.T2.R43Exact10', ('c858e94c79ed6e8f', '11f1e0f73aaca7b8'))]
+Clean lowodd identified compiler: 9264 144075 VMAs; 143762 direct.
+raw_observed_lowodd.txt.gz 7e674fe656c5ecfadfa81bce0b8e83260c9fb0639e52d5fa00feaa15277b3fa7 fresh ['SqPack.T2.R25ObservedFamily'] Lake [481527] allowed-only reports 252170
+Physical products and consumer fields: SqPack.T2.R25ObservedFamily ('e697d6bdf63e7ee5', 'ac1b99c789b3be91') direct parents [('SqPack.R38CanonicalEleven', ('f94e94b0ea57a943', 'bc5e5f6eefb311f5')), ('SqPack.R43NineAdapter', ('ce8c1cae66e3994b', '0002932682b952bf')), ('SqPack.T2.R43Exact9', ('b2742a3af6dda482', '7e2802af03386f10')), ('SqPack.T2.R43Exact10', ('c858e94c79ed6e8f', '11f1e0f73aaca7b8'))]
+Observation lowodd PID 9582 287387 flags; 143762 direct matched to same-process VMAs; 144094 VMAs; 143625 non-direct objects totaling 122434381000 bytes; mapped only in clean/observation 0 0 ; VmHWM 201776072 kB
+Four-parent zero-build baseline: 252169 reports; 252169 distinct (site, declaration, axioms) entries; sorted multiset SHA-256 0067e68deb7f0f43608d176e024592f683a10d27b1c3ec0387a795c61cdfdb23
+head_even multiset is exactly all four parents plus SqPack/R43CanonicalNine.lean:13:0	SqPack.isOptimal_sq_sub_six_from_nine	propext, Classical.choice, Quot.sound
+observed_even multiset is exactly all four parents plus SqPack/T2/R25ObservedFamily.lean:13:0	SqPack.isOptimal_sq_sub_six_from_nine	propext, Classical.choice, Quot.sound
+head_odd multiset is exactly all four parents plus SqPack/R43CanonicalNine.lean:13:0	SqPack.isOptimal_sq_sub_six_from_nine	propext, Classical.choice, Quot.sound
+observed_odd multiset is exactly all four parents plus SqPack/T2/R25ObservedFamily.lean:13:0	SqPack.isOptimal_sq_sub_six_from_nine	propext, Classical.choice, Quot.sound
+head_lowodd multiset is exactly all four parents plus SqPack/R43CanonicalNine.lean:13:0	SqPack.isOptimal_sq_sub_six_from_nine	propext, Classical.choice, Quot.sound
+observed_lowodd multiset is exactly all four parents plus SqPack/T2/R25ObservedFamily.lean:13:0	SqPack.isOptimal_sq_sub_six_from_nine	propext, Classical.choice, Quot.sound
+raw_final_nobuild.txt.gz 0a668f797208ebb215ce98c3a3584a385a24aea6fc7069c8e171a55cc575d0b0 fresh [] Lake [481527] allowed-only reports 252170
+Physical products and consumer fields: SqPack.R43ReleaseCells ('638f7b094c535073', '5cb4fe6a5355c5ba') direct parents [('SqPack.R43CanonicalNine', ('e697d6bdf63e7ee5', '59354d4e58db0fbf'))]
+Physical products and consumer fields: SqPack.R43Production ('edc36fff0d0275cd', '62c9e0ab7a8a962b') direct parents [('SqPack.R39Production', ('0cb8b0f9bbb17a81', '278d1ab04ecf546d')), ('SqPack.R43ReleaseCells', ('638f7b094c535073', '5cb4fe6a5355c5ba'))]
+raw_cells43.txt.gz e0e0ecc07ee15460760ec25a5bdb294d2b9a85c1ba4970bd8ab3ee244785d00f fresh ['SqPack.R43ReleaseCells'] Lake [481529] allowed-only reports 252193
+raw_production43.txt.gz e27d4cea740b230aa6a1ece2dc1d2a6d4531e5573b5c1b783185cc91eea319ca fresh ['SqPack.R43Production'] Lake [482021] allowed-only reports 252214
+raw_default43.txt.gz f5d45ce028d46eadb9bba9ffbb0f8ff76c39153fe7e904cc8d452e2065ebb26c fresh [] Lake [482022] allowed-only reports 252214
+RAW CHECK PASS: 166 standard-only reports in audit source order.
+Original production dependencies, all 23 exact corollaries, unchanged default, and ordered 166-name stock audit.
+COMBINED RETURN PASS 1e3953493a1c4019ecc6e8a737bf20e3733fd65febb0499d2951691161bb89da 220 sealed files; Team 1 retains terminal release authority.

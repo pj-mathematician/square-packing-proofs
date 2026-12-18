@@ -1,0 +1,5 @@
+# Directional certificate for 94, independent of Team 2 board B
+
+J. de Winter first announced this value and certificate (#1290). `Dec16`'s generated numerical literals come from his MIT-licensed `lower_bounds_dec16` files at `4d837b7774be62fbf86707f1e17df99a9ce4fee7`. The six selected files match Karakuş's pinned snapshot byte for byte; the historical registry commit `9547af04` itself was unavailable offline. See `LICENSE-de-Winter.txt` and `proofs_t2/work/r12/dewinter_data.py` for reproduction and SHA-256 pins.
+
+We use *twice* the published charge unit in the tables: each tenth interval is represented by two twentieth intervals each of original integer weight, odd rails have weight zero, every directional/point seed has twice its original weight. A supplementary point `(i/20,j/20)` has knot scalars given by its true linear projections; a symmetry reverses or swaps coordinates before evaluating and translates by **10**, not 9. The 1,116 directional seeds and 35 supplementary seeds retain all eight copies with multiplicity. No cover is assumed from the C++ replay.

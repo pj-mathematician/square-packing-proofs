@@ -1,0 +1,13 @@
+files	pin list that fixes the final bytes
+133811	eleven: production.json source (release.py sources)
+72540	nine parents: checks/*.json.gz (restore_slim.py check, before and after the build)
+25524	ten parents: ten/PARENT_SOURCES.json (release.py sources)
+4	job skeleton: SOURCES.sha256 lean/SqPack/
+3	ten: ten/SOURCES.sha256
+2	production: STATIC.sha256
+1	head: SOURCES.sha256 head/R43Exact9.lean
+1	head: SOURCES.sha256 head/R43Exact10.lean
+1	head: SOURCES.sha256 head/R43NineAdapter.lean
+1	head: SOURCES.sha256 head/R43CanonicalNine.lean
+1	production: STATIC.sha256 EXPLICIT.toml
+1	production: STATIC.sha256 SqPack/Audit.lean

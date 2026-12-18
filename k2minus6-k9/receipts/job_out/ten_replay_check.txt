@@ -1,0 +1,1 @@
+LOGCHECK PASS built 0 Lake totals [70223] all 28493 reports checked; named {'SqPack.T2.Karakus75.R21TenRelease.Exact.isOptimal_94_10': ['Classical.choice', 'Quot.sound', 'propext']}

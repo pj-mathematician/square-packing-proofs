@@ -1,0 +1,21 @@
+original archive sha256 0d549cf0e307eb9218475811a786e455776df7c80831ae4762913b767f70e206
+EQUAL  .lake/build/lib/lean/SqPack/T2/Karakus75/R21NineChart/LN04.ilean 2210 2210 74b3c307a72bb3a1 74b3c307a72bb3a1
+EQUAL  .lake/build/lib/lean/SqPack/T2/Karakus75/R21NineChart/LN04.ilean.hash 16 16 1f4159779632fc1a 1f4159779632fc1a
+EQUAL  .lake/build/lib/lean/SqPack/T2/Karakus75/R21NineChart/LN04.olean 11480 11480 9207cd9b8c96f3e7 9207cd9b8c96f3e7
+EQUAL  .lake/build/lib/lean/SqPack/T2/Karakus75/R21NineChart/LN04.olean.hash 16 16 ee39292be0e435bf ee39292be0e435bf
+EQUAL  .lake/build/lib/lean/SqPack/T2/Karakus75/R21NineChart/LN04.trace 4525 4525 7df364affaf37ddb 7df364affaf37ddb
+EQUAL  .lake/build/ir/SqPack/T2/Karakus75/R21NineChart/LN04.c 1757 1757 478c990bba15b26d 478c990bba15b26d
+EQUAL  .lake/build/ir/SqPack/T2/Karakus75/R21NineChart/LN04.c.hash 16 16 cd0f6ae60608b630 cd0f6ae60608b630
+EQUAL  .lake/build/ir/SqPack/T2/Karakus75/R21NineChart/LN04.setup.json 7941957 7941957 692b73a1e7148917 692b73a1e7148917
+EQUAL  .lake/build/lib/lean/SqPack/T2/Karakus75/R21NineChart/NativeExact.ilean 2138 2138 5e3a50e3d815b661 5e3a50e3d815b661
+EQUAL  .lake/build/lib/lean/SqPack/T2/Karakus75/R21NineChart/NativeExact.ilean.hash 16 16 0b97bf1362b41fbf 0b97bf1362b41fbf
+EQUAL  .lake/build/lib/lean/SqPack/T2/Karakus75/R21NineChart/NativeExact.olean 8504 8504 aca106a47541eee4 aca106a47541eee4
+EQUAL  .lake/build/lib/lean/SqPack/T2/Karakus75/R21NineChart/NativeExact.olean.hash 16 16 46a4554f69c29d08 46a4554f69c29d08
+EQUAL  .lake/build/lib/lean/SqPack/T2/Karakus75/R21NineChart/NativeExact.trace 5190 5190 ad2ce9f926441099 ad2ce9f926441099
+EQUAL  .lake/build/ir/SqPack/T2/Karakus75/R21NineChart/NativeExact.c 2288 2288 c9122b53308c0711 c9122b53308c0711
+EQUAL  .lake/build/ir/SqPack/T2/Karakus75/R21NineChart/NativeExact.c.hash 16 16 1900ef8d2b955590 1900ef8d2b955590
+EQUAL  .lake/build/ir/SqPack/T2/Karakus75/R21NineChart/NativeExact.setup.json 20894053 20894053 cdd45545a3800e9c cdd45545a3800e9c
+TRACE LN04.trace {'imports': True, 'outputs': True, 'depHash': True, 'real': True, 'inputs': True, 'log': True} import fields 4 consumer pair original ('7d9a2853f61367bd', '9c27c2398c0c2fe4') new ('7d9a2853f61367bd', '9c27c2398c0c2fe4')
+TRACE NativeExact.trace {'imports': True, 'outputs': True, 'depHash': True, 'real': True, 'inputs': True, 'log': True} import fields 8 consumer pair original ('ee48ede6776f8f85', '75c8123ffa5d6884') new ('ee48ede6776f8f85', '75c8123ffa5d6884')
+BYTE-EQUAL MEMBERS 16 of 16
+COMPARE PASS (pass = both fresh traces real, with the original direct import fields, output hashes and consumer pair)

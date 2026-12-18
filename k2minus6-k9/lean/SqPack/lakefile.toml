@@ -1,0 +1,30 @@
+name = "SqPack"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["SqPack"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"  # Mathlib v4.36.0, pinned to the exact commit
+
+[[lean_lib]]
+name = "SqPack"
+globs = ["SqPack", "SqPack.R43Production"]
+
+# Vendored verbatim (round 2): the import closure of SquarePacking.StripMeasure from
+# github.com/Hakkush-07/square-packing at commit 07ca71838f80616c9dafb20c8385cfc28ef3f78a (Apache-2.0); see SquarePacking/VENDORED.md.
+[[lean_lib]]
+name = "SquarePacking"
+
+# Vendored and ported (round 2): 218 modules of github.com/chelokot/square-packing-archive, formal/, at commit
+# e1e9ef5de4cf419f62cd7971f7a8faaffaa7771e (Apache-2.0; written for Lean 4.33): see SquarePackingArchive/VENDORED.md.
+# NOT imported by SqPack unless a bridge file says so; a failure here does not touch the default target.
+[[lean_lib]]
+name = "SquarePackingArchive"

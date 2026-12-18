@@ -1,0 +1,1 @@
+LOGCHECK PASS built 3 Lake totals [163335, 70225, 18253] all 108076 reports checked; named {'SqPack.T2.R43Exact9.isOptimal_75_9': ['Classical.choice', 'Quot.sound', 'propext'], 'SqPack.T2.R43Exact10.isOptimal_94_10': ['Classical.choice', 'Quot.sound', 'propext'], 'SqPack.Review43.from_nine_of_from_eleven': ['Classical.choice', 'Quot.sound', 'propext']}

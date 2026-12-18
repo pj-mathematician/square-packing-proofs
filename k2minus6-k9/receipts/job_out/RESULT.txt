@@ -1,0 +1,35 @@
+nine head build rc=0
+nine output gate rc=0
+nine compare rc=0 BYTE-EQUAL MEMBERS 16 of 16
+ten pieces and slim install rc=0 install rebased fresh lane only: retained files/bytes; omitted setup files/bytes: 178689 34985385652 25527 194618500758
+ten merge rc=0 TEN MERGE: retained facets linked into the project 178689 of 204216 sealed names; no target existed
+ten lane in the project rc=0 check rebased fresh lane only: retained files/bytes; omitted setup files/bytes: 178689 34985385652 25527 194618500758
+nine tree unchanged after the ten sources and merge
+ten nobuild rc=0 built lines 0 All targets up-to-date (70223 jobs).
+eleven sources: five trees extracted and verified
+nine tree unchanged after the eleven sources
+eleven install existing rc=0
+eleven install small rc=0
+eleven end lanes from the accepted archives rc=0 INSTALLED v11release 28 facets of 4 modules from the accepted archive 3e868306f676fa13089dd0bffa8a1d084725126a9a0ad53bae6a162cbd129f9a
+eleven facets rehashed against the lanes' own headers rc=0 ELEVEN TREE: LANES 85 FACETS 937239 BYTES 94732150519 ALL PRESENT WITH THE SIZE AND SHA-256 OF THEIR LANE HEADER; table sha256 308d31f99c5eb130cc981bdee93d8a178fbf7a338a1817dce6517a4b1665ea9e
+nine tree unchanged after the eleven install
+wrappers build rc=0
+wrappers log check rc=0 LOGCHECK PASS built 3 Lake totals [163335, 70225, 18253] all 108076 reports checked; named {'SqPack.T2.R43Exact9.isOptimal_75_9': ['Classical.choice', 'Quot.sound', 'propext'], 'SqPack.T2.R43Exact10.isOptimal_94_10': ['Classical.choice', 'Quot.sound', 'propext'], 'SqPack.Review43.from_nine_of_from_eleven': ['Classical.choice', 'Quot.sound', 'propext']}
+nobuild rc=0 built lines 0 All targets up-to-date (481525 jobs).
+head even build rc=0
+head even compiler: kernel mappings 143291
+head even log check rc=0 LOGCHECK PASS built 1 Lake totals [481527] all 252170 reports checked; named {'SqPack.isOptimal_sq_sub_six_from_nine': ['Classical.choice', 'Quot.sound', 'propext']}
+head even fresh set: the reference of the later passes
+head odd build rc=0
+head odd compiler: kernel mappings 144399
+head odd log check rc=0 LOGCHECK PASS built 1 Lake totals [481527] all 252170 reports checked; named {'SqPack.isOptimal_sq_sub_six_from_nine': ['Classical.choice', 'Quot.sound', 'propext']}
+head odd fresh set BYTE-EQUAL to pass even: 8 of 8
+head lowodd build rc=0
+head lowodd compiler: kernel mappings 144075
+head lowodd log check rc=0 LOGCHECK PASS built 1 Lake totals [481527] all 252170 reports checked; named {'SqPack.isOptimal_sq_sub_six_from_nine': ['Classical.choice', 'Quot.sound', 'propext']}
+head lowodd fresh set BYTE-EQUAL to pass even: 8 of 8
+production and unchanged 166-name audit rc=0
+canonical parent rc=0
+ten lane after the passes rc=0
+eleven facets after the passes rc=0
+nine head after the passes: compare rc=0 BYTE-EQUAL MEMBERS 16 of 16
