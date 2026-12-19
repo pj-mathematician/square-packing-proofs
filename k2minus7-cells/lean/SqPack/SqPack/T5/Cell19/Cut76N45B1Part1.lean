@@ -1,0 +1,87 @@
+import SqPack.T5.Cell19.Cut76N45B1Window
+import SqPack.T5.Cell19.CutGj1061
+import SqPack.T5.Cell19.CutGj1140
+import SqPack.T5.Cell19.CutGj1247
+import SqPack.T5.Cell19.CutGj680
+import SqPack.T5.Cell19.CutGj684
+import SqPack.T5.Cell19.CutGj878
+import SqPack.T5.Cell19.CutGj966
+import SqPack.T5.Cell19.TickCuts
+import SqPack.T5.Layer19.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell19.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell19.Cut76N45B1
+private def samePanel (a b : Panel) : Bool :=
+  decide (a.xl.base = b.xl.base) && decide (a.xl.rate = b.xl.rate) &&
+  decide (a.xr.base = b.xr.base) && decide (a.xr.rate = b.xr.rate) &&
+  decide (a.yl.base = b.yl.base) && decide (a.yl.rate = b.yl.rate) &&
+  decide (a.yr.base = b.yr.base) && decide (a.yr.rate = b.yr.rate)
+private theorem panel_eq {a b : Panel} (h : samePanel a b = true) : a = b := by
+  rcases a with ⟨⟨a1, a2⟩, ⟨a3, a4⟩, ⟨a5, a6⟩, ⟨a7, a8⟩⟩
+  rcases b with ⟨⟨b1, b2⟩, ⟨b3, b4⟩, ⟨b5, b6⟩, ⟨b7, b8⟩⟩
+  simp only [samePanel, Bool.and_eq_true, decide_eq_true_eq] at h
+  obtain ⟨⟨⟨⟨⟨⟨⟨h1, h2⟩, h3⟩, h4⟩, h5⟩, h6⟩, h7⟩, h8⟩ := h
+  subst h1 h2 h3 h4 h5 h6 h7 h8
+  rfl
+noncomputable def r1aa : Panel := relative .left .middle 0 0
+noncomputable def r1aaa : Panel := {r1aa with xr := r1aa.xl.mid r1aa.xr}
+noncomputable def hg1aaa : List (List ℕ) := [[],[12,0,1,1],[13,0,0,1,0,1],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],[6,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,1],[9,0,0,0,0,0,0,0],[7,0,0,0,0,0,0,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1aaa : List (List ℕ) := [[15,0,0,0],[4,0,0,0,0,2,0,1,0,0,0,0,0],[4,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0],[4,0,0,0,3,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[6,0,4,0,0,0,0,0,0,0,0,0,0],[6,0,0,6,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,1,2,0,0,0,1,0,0,0],[11,1,0,0,0,0,0,0],[2,0,2,0,0,0,0,0,0,0,0,0],[11,0,0],[]]
+theorem geom1aaa : SqPack.T5.Cell19.CutGj.Sec1a68f22cf21818.fees.valid (1/128) (7/512) r1aaa = true := by rw [panel_eq (a := r1aaa) (b := SqPack.T5.Cell19.CutGj.Sec1a68f22cf21818.region) (by decide +kernel)]; exact SqPack.T5.Cell19.CutGj.Sec1a68f22cf21818.valid
+theorem cents1aaa : SqPack.T5.Cell19.CutGj.Sec1a68f22cf21818.fees.pass 76 45 (select hg1aaa hw) (select vg1aaa vw) = true := by decide +kernel
+theorem g1aaa : At table 76 45 (1/128) (7/512) r1aaa := windowAt SqPack.T5.Layer19.same 76 45 hx vy (by decide +kernel) (by decide +kernel) geom1aaa hg1aaa vg1aaa cents1aaa
+noncomputable def r1aab : Panel := {r1aa with xl := r1aa.xl.mid r1aa.xr}
+noncomputable def hg1aab : List (List ℕ) := [[],[12,0,1,1],[13,0,0,1,0,1],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0],[6,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,1,2],[9,0,0,0,0,0,0,0],[7,0,0,0,0,0,0,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1aab : List (List ℕ) := [[16,1],[4,0,0,0,0,2,0,1,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0],[4,0,0,0,3,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[6,0,4,0,0,0,0,0,0,0,0,0,0],[6,0,0,6,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[6,4,1,0,0,0,0,0,0],[2,0,2,0,0,0,0,0,0,0,0,0],[11,0,0,0,0],[]]
+theorem geom1aab : SqPack.T5.Cell19.CutGj.Scc720c9e5b972398.fees.valid (1/128) (7/512) r1aab = true := by rw [panel_eq (a := r1aab) (b := SqPack.T5.Cell19.CutGj.Scc720c9e5b972398.region) (by decide +kernel)]; exact SqPack.T5.Cell19.CutGj.Scc720c9e5b972398.valid
+theorem cents1aab : SqPack.T5.Cell19.CutGj.Scc720c9e5b972398.fees.pass 76 45 (select hg1aab hw) (select vg1aab vw) = true := by decide +kernel
+theorem g1aab : At table 76 45 (1/128) (7/512) r1aab := windowAt SqPack.T5.Layer19.same 76 45 hx vy (by decide +kernel) (by decide +kernel) geom1aab hg1aab vg1aab cents1aab
+theorem g1aa : At table 76 45 (1/128) (7/512) r1aa := cutX (region := r1aa) g1aaa g1aab
+theorem f1aa : Paid table 19 76 45 .left .middle (1/128) (7/512) := fit (wall := (258511/262144)) (by decide +kernel) (by decide +kernel) g1aa
+noncomputable def r1aba : Panel := relative .left .middle 0 0
+noncomputable def hg1aba : List (List ℕ) := [[],[12,0,1,1],[13,0,0,1,0,1],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],[6,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,1],[9,0,0,0,0,0,0,0],[7,0,0,0,0,0,0,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1aba : List (List ℕ) := [[13,1,0,1],[4,0,0,0,0,2,0,1,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0],[4,0,0,0,3,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[6,0,4,0,0,0,0,0,0,0,0,0,0],[6,0,0,6,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[6,4,1,0,0,0,0,0,0],[2,0,2,0,0,0,0,0,0,0,0,0],[11,0,0,0],[]]
+theorem geom1aba : SqPack.T5.Cell19.CutGj.S713c99214c4b211b.fees.valid (7/512) (1/64) r1aba = true := by rw [panel_eq (a := r1aba) (b := SqPack.T5.Cell19.CutGj.S713c99214c4b211b.region) (by decide +kernel)]; exact SqPack.T5.Cell19.CutGj.S713c99214c4b211b.valid
+theorem cents1aba : SqPack.T5.Cell19.CutGj.S713c99214c4b211b.fees.pass 76 45 (select hg1aba hw) (select vg1aba vw) = true := by decide +kernel
+theorem g1aba : At table 76 45 (7/512) (1/64) r1aba := windowAt SqPack.T5.Layer19.same 76 45 hx vy (by decide +kernel) (by decide +kernel) geom1aba hg1aba vg1aba cents1aba
+theorem f1aba : Paid table 19 76 45 .left .middle (7/512) (1/64) := fit (wall := (257985/262144)) (by decide +kernel) (by decide +kernel) g1aba
+noncomputable def r1abb : Panel := relative .left .middle 0 0
+noncomputable def hg1abb : List (List ℕ) := [[],[11,0,0,0,0,1],[13,0,0,1,0,1],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0,3],[4,0,0,0,0,0,0,0,0,0,0,1],[9,0,0,0,0,0,0,0],[7,0,0,0,0,0,0,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abb : List (List ℕ) := [[13,1,0,1],[4,0,0,0,0,2,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[4,0,0,0,3,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[5,0,0,4,0,0,0,0,0,0,0,0,0,0],[6,0,0,6,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[4,0,0,4,0,0,0,0,0,0,0,0],[2,0,2,0,0,0,0,0,0,0,0,0],[10,0,0,0,0],[]]
+theorem geom1abb : SqPack.T5.Cell19.CutGj.Sa8cbf2178fe3ef89.fees.valid (1/64) (5/256) r1abb = true := by rw [panel_eq (a := r1abb) (b := SqPack.T5.Cell19.CutGj.Sa8cbf2178fe3ef89.region) (by decide +kernel)]; exact SqPack.T5.Cell19.CutGj.Sa8cbf2178fe3ef89.valid
+theorem cents1abb : SqPack.T5.Cell19.CutGj.Sa8cbf2178fe3ef89.fees.pass 76 45 (select hg1abb hw) (select vg1abb vw) = true := by decide +kernel
+theorem g1abb : At table 76 45 (1/64) (5/256) r1abb := windowAt SqPack.T5.Layer19.same 76 45 hx vy (by decide +kernel) (by decide +kernel) geom1abb hg1abb vg1abb cents1abb
+theorem f1abb : Paid table 19 76 45 .left .middle (1/64) (5/256) := fit (wall := (256925/262144)) (by decide +kernel) (by decide +kernel) g1abb
+theorem f1ab : Paid table 19 76 45 .left .middle (7/512) (5/256) := SqPack.T5.FittedPhase.time f1aba f1abb
+theorem f1a : Paid table 19 76 45 .left .middle (1/128) (5/256) := SqPack.T5.FittedPhase.time f1aa f1ab
+noncomputable def r1baa : Panel := relative .left .middle 0 0
+noncomputable def hg1baa : List (List ℕ) := [[],[12,0,1,1],[13,0,0,1,0,1],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],[6,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,1],[9,0,0,0,0,0,0,0],[7,0,0,0,0,0,0,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1baa : List (List ℕ) := [[13,1,0,1],[4,0,0,0,0,2,0,1,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0],[4,0,0,0,3,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[6,0,4,0,0,0,0,0,0,0,0,0,0],[6,0,0,6,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,1,2,0,0,0,1,0,0,0],[11,1,0,0,0,0,0,0],[2,0,2,0,0,0,0,0,0,0,0,0],[11,0,0,0],[]]
+theorem geom1baa : SqPack.T5.Cell19.CutGj.S527e23a889d0c472.fees.valid (5/256) (11/512) r1baa = true := by rw [panel_eq (a := r1baa) (b := SqPack.T5.Cell19.CutGj.S527e23a889d0c472.region) (by decide +kernel)]; exact SqPack.T5.Cell19.CutGj.S527e23a889d0c472.valid
+theorem cents1baa : SqPack.T5.Cell19.CutGj.S527e23a889d0c472.fees.pass 76 45 (select hg1baa hw) (select vg1baa vw) = true := by decide +kernel
+theorem g1baa : At table 76 45 (5/256) (11/512) r1baa := windowAt SqPack.T5.Layer19.same 76 45 hx vy (by decide +kernel) (by decide +kernel) geom1baa hg1baa vg1baa cents1baa
+theorem f1baa : Paid table 19 76 45 .left .middle (5/256) (11/512) := fit (wall := (256393/262144)) (by decide +kernel) (by decide +kernel) g1baa
+noncomputable def r1bab : Panel := relative .left .middle 0 0
+noncomputable def hg1bab : List (List ℕ) := [[],[11,0,0,1,1],[13,0,2,0,1],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0],[6,0,0,0,0,0,0,0,2],[4,0,0,0,0,0,0,0,0,0,0,2],[9,0,0,0,0,0,0,0],[7,0,0,0,0,0,0,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1bab : List (List ℕ) := [[13,1,0,1],[4,0,0,0,0,2,0,1,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[4,0,0,0,3,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[6,0,4,0,0,0,0,0,0,0,0,0,0],[6,0,0,5,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[6,4,1,0,0,0,0,0,0],[2,0,2,0,0,0,0,0,0,0,0,0],[11,0,0,0],[]]
+theorem geom1bab : SqPack.T5.Cell19.CutGj.S8dd6ae35e79d4353.fees.valid (11/512) (13/512) r1bab = true := by rw [panel_eq (a := r1bab) (b := SqPack.T5.Cell19.CutGj.S8dd6ae35e79d4353.region) (by decide +kernel)]; exact SqPack.T5.Cell19.CutGj.S8dd6ae35e79d4353.valid
+theorem cents1bab : SqPack.T5.Cell19.CutGj.S8dd6ae35e79d4353.fees.pass 76 45 (select hg1bab hw) (select vg1bab vw) = true := by decide +kernel
+theorem g1bab : At table 76 45 (11/512) (13/512) r1bab := windowAt SqPack.T5.Layer19.same 76 45 hx vy (by decide +kernel) (by decide +kernel) geom1bab hg1bab vg1bab cents1bab
+theorem f1bab : Paid table 19 76 45 .left .middle (11/512) (13/512) := fit (wall := (255323/262144)) (by decide +kernel) (by decide +kernel) g1bab
+theorem f1ba : Paid table 19 76 45 .left .middle (5/256) (13/512) := SqPack.T5.FittedPhase.time f1baa f1bab
+noncomputable def r1bb : Panel := relative .left .middle 0 0
+noncomputable def hg1bb : List (List ℕ) := [[],[11,0,0,1,1],[13,0,0,1,0,1],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0,2],[4,0,0,0,0,0,0,0,0,0,0,2],[9,0,0,0,0,0,0,0],[7,0,0,0,0,0,0,0,0,0,0,0],[6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1bb : List (List ℕ) := [[15,0,1],[4,0,0,0,0,2,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[4,0,0,0,3,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[6,0,4,0,0,0,0,0,0,0,0,0,0],[6,0,0,5,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[4,1,4,0,0,0,0,0,0,0,0],[2,0,2,0,0,0,0,0,0,0,0,0],[10,0,0,0,0],[]]
+theorem geom1bb : SqPack.T5.Cell19.CutGj.S0d7e87428829d529.fees.valid (13/512) (1/32) r1bb = true := by rw [panel_eq (a := r1bb) (b := SqPack.T5.Cell19.CutGj.S0d7e87428829d529.region) (by decide +kernel)]; exact SqPack.T5.Cell19.CutGj.S0d7e87428829d529.valid
+theorem cents1bb : SqPack.T5.Cell19.CutGj.S0d7e87428829d529.fees.pass 76 45 (select hg1bb hw) (select vg1bb vw) = true := by decide +kernel
+theorem g1bb : At table 76 45 (13/512) (1/32) r1bb := windowAt SqPack.T5.Layer19.same 76 45 hx vy (by decide +kernel) (by decide +kernel) geom1bb hg1bb vg1bb cents1bb
+theorem f1bb : Paid table 19 76 45 .left .middle (13/512) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g1bb
+theorem f1b : Paid table 19 76 45 .left .middle (5/256) (1/32) := SqPack.T5.FittedPhase.time f1ba f1bb
+theorem f1 : Paid table 19 76 45 .left .middle (1/128) (1/32) := SqPack.T5.FittedPhase.time f1a f1b
+#print axioms f1
+end SqPack.T5.Cell19.Cut76N45B1
