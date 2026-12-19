@@ -1,0 +1,42 @@
+import SqPack.T5.Cell19.PanelEq
+import SqPack.T5.Cell20.Cut25N99B1Frame0
+import SqPack.T5.Cell20.Cut25N99B1Part1a
+import SqPack.T5.Cell20.Cut25N99B1Part1b
+import SqPack.T5.Cell20.Cut25N99B1Part2aaa
+import SqPack.T5.Cell20.Cut25N99B1Part2aab
+import SqPack.T5.Cell20.Cut25N99B1Part2aba
+import SqPack.T5.Cell20.Cut25N99B1Part2abba
+import SqPack.T5.Cell20.Cut25N99B1Part2abbba
+import SqPack.T5.Cell20.Cut25N99B1Part2abbbba
+import SqPack.T5.Cell20.Cut25N99B1Part2abbbbb
+import SqPack.T5.Cell20.Cut25N99B1Part2baa
+import SqPack.T5.Cell20.Cut25N99B1Part2baba
+import SqPack.T5.Cell20.Cut25N99B1Part2babb
+import SqPack.T5.Cell20.Cut25N99B1Part2bba
+import SqPack.T5.Cell20.Cut25N99B1Part2bbba
+import SqPack.T5.Cell20.Cut25N99B1Part2bbbb
+import SqPack.T5.Cell20.Runs10.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell20.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell20.Cut25N99B1
+theorem f1 : Paid table 20 25 99 .left .middle (1/128) (1/32) := SqPack.T5.FittedPhase.time f1a f1b
+theorem f2aa : Paid table 20 25 99 .left .right (1/128) (7/512) := SqPack.T5.FittedPhase.time f2aaa f2aab
+theorem g2abbbb : At table 25 99 (9/512) (5/256) r2abbbb := cutY (region := r2abbbb) g2abbbba g2abbbbb
+theorem g2abbb : At table 25 99 (9/512) (5/256) r2abbb := cutX (region := r2abbb) g2abbba g2abbbb
+theorem f2abbb : Paid table 20 25 99 .left .right (9/512) (5/256) := fit (wall := (256925/262144)) (by decide +kernel) (by decide +kernel) g2abbb
+theorem f2abb : Paid table 20 25 99 .left .right (1/64) (5/256) := SqPack.T5.FittedPhase.time f2abba f2abbb
+theorem f2ab : Paid table 20 25 99 .left .right (7/512) (5/256) := SqPack.T5.FittedPhase.time f2aba f2abb
+theorem f2a : Paid table 20 25 99 .left .right (1/128) (5/256) := SqPack.T5.FittedPhase.time f2aa f2ab
+theorem f2bab : Paid table 20 25 99 .left .right (11/512) (13/512) := SqPack.T5.FittedPhase.time f2baba f2babb
+theorem f2ba : Paid table 20 25 99 .left .right (5/256) (13/512) := SqPack.T5.FittedPhase.time f2baa f2bab
+theorem f2bbb : Paid table 20 25 99 .left .right (7/256) (1/32) := SqPack.T5.FittedPhase.time f2bbba f2bbbb
+theorem f2bb : Paid table 20 25 99 .left .right (13/512) (1/32) := SqPack.T5.FittedPhase.time f2bba f2bbb
+theorem f2b : Paid table 20 25 99 .left .right (5/256) (1/32) := SqPack.T5.FittedPhase.time f2ba f2bb
+theorem f2 : Paid table 20 25 99 .left .right (1/128) (1/32) := SqPack.T5.FittedPhase.time f2a f2b
+#print axioms f2
+end SqPack.T5.Cell20.Cut25N99B1

@@ -1,0 +1,84 @@
+import SqPack.T5.Geo12.P06398
+import SqPack.T5.Geo12.P06412
+import SqPack.T5.Geo12.P06418
+import SqPack.T5.Geo12.P06420
+import SqPack.T5.Geo12.P06429
+import SqPack.T5.Geo12.P06435
+import SqPack.T5.Geo12.P06443
+import SqPack.T5.Geo12.P06447
+import SqPack.T5.Cell19.PanelEq
+import SqPack.T5.Cell20.Cut55N84B1Window
+import SqPack.T5.Cell20.Runs10.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell20.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell20.Cut55N84B1
+noncomputable def r4aaa : Panel := relative .middle .middle 0 0
+noncomputable def hg4aaa : List (List ℕ) := [[],[1,0,0,3,0,0,0,0,0,0,0,0,0],[9,0,0,0,0,0,0,0],[5,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[2,0,0,0,0,4,0,0,0,0,0,0,0],[2,0,0,0,0,1,0,4,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,5,0,0,0,0,1,0,0],[3,0,0,0,0,0,0,7,0,1,0,0,0],[6,1,0,0,0,0,1,3,0,0,0,0,0,0,0,0,0],[4,4,0,0,0,0,0,0,0,1],[]]
+noncomputable def vg4aaa : List (List ℕ) := [[],[5,0,5,1,0,1,0],[4,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[4,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0],[7,0,3,0,0,0,0,0,0,0,0],[3,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[5,2,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,1,1,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,1,0,0,0,2,0,0,0,0,0,0,0,1],[0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[]]
+theorem geom4aaa : SqPack.T5.Geo12.S1cd05e92d461920a.fees.valid (1/128) (5/512) r4aaa = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S1cd05e92d461920a.valid
+theorem cents4aaa : SqPack.T5.Geo12.S1cd05e92d461920a.fees.pass 55 84 (select hg4aaa hw) (select vg4aaa vw) = true := by decide +kernel
+theorem g4aaa : At table 55 84 (1/128) (5/512) r4aaa := windowAt SqPack.T5.Cell20.Runs10.same 55 84 hx vy (by decide +kernel) (by decide +kernel) geom4aaa hg4aaa vg4aaa cents4aaa
+theorem f4aaa : Paid table 20 55 84 .middle .middle (1/128) (5/512) := fit (wall := (259559/262144)) (by decide +kernel) (by decide +kernel) g4aaa
+noncomputable def r4aab : Panel := relative .middle .middle 0 0
+noncomputable def hg4aab : List (List ℕ) := [[],[1,0,0,3,0,0,0,0,0,0,0,0,0],[8,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[2,0,0,0,0,3,0,0,0,0,0,0,0,0],[2,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,4,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,6,0,0,0,0,0,0],[2,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[3,0,4,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg4aab : List (List ℕ) := [[],[4,0,0,0,3,0,0,0,0,0,0,0],[4,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0],[6,0,0,3,0,0,0,0,0,0,0,0],[3,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[5,2,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0],[]]
+theorem geom4aab : SqPack.T5.Geo12.S8f9ec11ff8202863.fees.valid (5/512) (7/512) r4aab = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S8f9ec11ff8202863.valid
+theorem cents4aab : SqPack.T5.Geo12.S8f9ec11ff8202863.fees.pass 55 84 (select hg4aab hw) (select vg4aab vw) = true := by decide +kernel
+theorem g4aab : At table 55 84 (5/512) (7/512) r4aab := windowAt SqPack.T5.Cell20.Runs10.same 55 84 hx vy (by decide +kernel) (by decide +kernel) geom4aab hg4aab vg4aab cents4aab
+theorem f4aab : Paid table 20 55 84 .middle .middle (5/512) (7/512) := fit (wall := (258511/262144)) (by decide +kernel) (by decide +kernel) g4aab
+theorem f4aa : Paid table 20 55 84 .middle .middle (1/128) (7/512) := SqPack.T5.FittedPhase.time f4aaa f4aab
+noncomputable def r4aba : Panel := relative .middle .middle 0 0
+noncomputable def hg4aba : List (List ℕ) := [[],[1,0,0,3,0,0,0,0,0,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[2,0,0,0,0,4,0,0,0,0,0,0,0],[2,0,0,0,0,1,0,4,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,5,0,0,0,0,1,0,0],[3,0,0,0,0,0,0,7,0,1,0,0,0],[6,1,0,0,0,0,1,3,0,0,0,0,0,0,0,0,0],[4,4,0,0,0,0,0,0,0,1],[]]
+noncomputable def vg4aba : List (List ℕ) := [[],[5,0,0,4,1,0,1,0],[4,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[4,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0],[7,0,3,0,0,0,0,0,0,0,0],[3,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[5,2,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,1,1,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,1,0,0,0,2,0,0,0,0,0,0,0,1],[0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[]]
+theorem geom4aba : SqPack.T5.Geo12.S6ad837526156fbb6.fees.valid (7/512) (1/64) r4aba = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S6ad837526156fbb6.valid
+theorem cents4aba : SqPack.T5.Geo12.S6ad837526156fbb6.fees.pass 55 84 (select hg4aba hw) (select vg4aba vw) = true := by decide +kernel
+theorem g4aba : At table 55 84 (7/512) (1/64) r4aba := windowAt SqPack.T5.Cell20.Runs10.same 55 84 hx vy (by decide +kernel) (by decide +kernel) geom4aba hg4aba vg4aba cents4aba
+theorem f4aba : Paid table 20 55 84 .middle .middle (7/512) (1/64) := fit (wall := (257985/262144)) (by decide +kernel) (by decide +kernel) g4aba
+noncomputable def r4abb : Panel := relative .middle .middle 0 0
+noncomputable def hg4abb : List (List ℕ) := [[],[1,0,0,3,0,0,0,0,0,0,0,0,0],[9,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[2,0,0,0,0,3,0,0,0,0,0,0,0,0],[2,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,5,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,7,0,0,0,0,0,0],[2,3,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[3,0,4,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg4abb : List (List ℕ) := [[],[5,0,0,4,0,0,0,1,0],[4,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[4,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0],[7,0,3,0,0,0,0,0,0,0,0],[3,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[5,2,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0],[]]
+theorem geom4abb : SqPack.T5.Geo12.S9dce7bff636ebd22.fees.valid (1/64) (5/256) r4abb = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S9dce7bff636ebd22.valid
+theorem cents4abb : SqPack.T5.Geo12.S9dce7bff636ebd22.fees.pass 55 84 (select hg4abb hw) (select vg4abb vw) = true := by decide +kernel
+theorem g4abb : At table 55 84 (1/64) (5/256) r4abb := windowAt SqPack.T5.Cell20.Runs10.same 55 84 hx vy (by decide +kernel) (by decide +kernel) geom4abb hg4abb vg4abb cents4abb
+theorem f4abb : Paid table 20 55 84 .middle .middle (1/64) (5/256) := fit (wall := (256925/262144)) (by decide +kernel) (by decide +kernel) g4abb
+theorem f4ab : Paid table 20 55 84 .middle .middle (7/512) (5/256) := SqPack.T5.FittedPhase.time f4aba f4abb
+theorem f4a : Paid table 20 55 84 .middle .middle (1/128) (5/256) := SqPack.T5.FittedPhase.time f4aa f4ab
+noncomputable def r4baa : Panel := relative .middle .middle 0 0
+noncomputable def hg4baa : List (List ℕ) := [[],[1,0,0,3,0,0,0,0,0,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[3,0,0,0,4,0,0,0,0,0,0,0],[2,0,0,0,0,1,0,4,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,5,0,0,0,0,1,0,0],[3,0,0,0,0,0,0,7,0,1,0,0,0],[6,1,0,0,0,0,1,3,0,0,0,0,0,0,0,0,0],[4,4,0,0,0,0,0,0,0,1],[]]
+noncomputable def vg4baa : List (List ℕ) := [[],[5,0,0,4,1,0,1,0],[4,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[4,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0],[7,0,3,0,0,0,0,0,0,0,0],[3,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[5,2,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,1,1,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,1,0,0,0,2,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[]]
+theorem geom4baa : SqPack.T5.Geo12.S3358f8ee6ecb7f3a.fees.valid (5/256) (11/512) r4baa = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S3358f8ee6ecb7f3a.valid
+theorem cents4baa : SqPack.T5.Geo12.S3358f8ee6ecb7f3a.fees.pass 55 84 (select hg4baa hw) (select vg4baa vw) = true := by decide +kernel
+theorem g4baa : At table 55 84 (5/256) (11/512) r4baa := windowAt SqPack.T5.Cell20.Runs10.same 55 84 hx vy (by decide +kernel) (by decide +kernel) geom4baa hg4baa vg4baa cents4baa
+theorem f4baa : Paid table 20 55 84 .middle .middle (5/256) (11/512) := fit (wall := (256393/262144)) (by decide +kernel) (by decide +kernel) g4baa
+noncomputable def r4bab : Panel := relative .middle .middle 0 0
+noncomputable def hg4bab : List (List ℕ) := [[],[1,0,0,3,0,0,0,0,0,0,0,0,0],[9,0,0,0,0,0,0,0],[5,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[2,0,0,0,0,3,0,0,0,0,0,0,0,0],[2,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,5,0,0,0,0,1,0,0],[3,0,0,0,0,0,0,7,0,1,0,0,0],[2,3,0,0,0,0,0,0,1,3,0,0,0,0,0,0,0,0,0],[4,4,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg4bab : List (List ℕ) := [[],[5,0,0,4,0,0,0,1,0],[4,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[4,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0],[7,0,3,0,0,0,0,0,0,0,0],[3,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[5,2,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0],[]]
+theorem geom4bab : SqPack.T5.Geo12.S7a37bca901ddae8f.fees.valid (11/512) (13/512) r4bab = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S7a37bca901ddae8f.valid
+theorem cents4bab : SqPack.T5.Geo12.S7a37bca901ddae8f.fees.pass 55 84 (select hg4bab hw) (select vg4bab vw) = true := by decide +kernel
+theorem g4bab : At table 55 84 (11/512) (13/512) r4bab := windowAt SqPack.T5.Cell20.Runs10.same 55 84 hx vy (by decide +kernel) (by decide +kernel) geom4bab hg4bab vg4bab cents4bab
+theorem f4bab : Paid table 20 55 84 .middle .middle (11/512) (13/512) := fit (wall := (255323/262144)) (by decide +kernel) (by decide +kernel) g4bab
+theorem f4ba : Paid table 20 55 84 .middle .middle (5/256) (13/512) := SqPack.T5.FittedPhase.time f4baa f4bab
+noncomputable def r4bba : Panel := relative .middle .middle 0 0
+noncomputable def hg4bba : List (List ℕ) := [[],[1,0,0,3,0,0,0,0,0,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,0,0,0,1,5,0,0,0,0,0,0],[3,0,0,0,4,0,0,0,0,0,0,0],[2,0,0,0,0,1,0,4,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,5,0,0,0,0,1,0,0],[3,0,0,0,0,0,0,7,0,1,0,0,0],[6,1,0,0,0,0,1,3,0,0,0,0,0,0,0,0,0],[4,4,0,0,0,0,0,0,0],[]]
+noncomputable def vg4bba : List (List ℕ) := [[],[5,0,0,4,1,0,1,0],[4,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[4,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0],[7,0,3,0,0,0,0,0,0,0,0],[3,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[5,2,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,1,1,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,1,0,0,0,2,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[]]
+theorem geom4bba : SqPack.T5.Geo12.S6f1218d62e93b2aa.fees.valid (13/512) (7/256) r4bba = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S6f1218d62e93b2aa.valid
+theorem cents4bba : SqPack.T5.Geo12.S6f1218d62e93b2aa.fees.pass 55 84 (select hg4bba hw) (select vg4bba vw) = true := by decide +kernel
+theorem g4bba : At table 55 84 (13/512) (7/256) r4bba := windowAt SqPack.T5.Cell20.Runs10.same 55 84 hx vy (by decide +kernel) (by decide +kernel) geom4bba hg4bba vg4bba cents4bba
+theorem f4bba : Paid table 20 55 84 .middle .middle (13/512) (7/256) := fit (wall := (254785/262144)) (by decide +kernel) (by decide +kernel) g4bba
+noncomputable def r4bbb : Panel := relative .middle .middle 0 0
+noncomputable def hg4bbb : List (List ℕ) := [[],[1,0,0,3,0,0,0,0,0,0,0,0,0],[9,0,0,0,0,0,0,0],[5,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0],[2,0,0,0,0,4,0,0,0,0,0,0,0],[2,0,0,0,0,1,0,4,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,5,0,0,0,0,1,0,0],[3,0,0,0,0,0,0,7,0,1,0,0,0],[2,3,1,0,0,0,0,1,3,0,0,0,0,0,0,0,0,0],[4,4,0,0,0,0,0,0,0,1],[]]
+noncomputable def vg4bbb : List (List ℕ) := [[],[5,0,0,4,1,0,1,0],[4,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[4,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0],[7,0,3,0,0,0,0,0,0,0,0],[3,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[5,2,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0],[]]
+theorem geom4bbb : SqPack.T5.Geo12.Sdf57485254f3b0e6.fees.valid (7/256) (1/32) r4bbb = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.Sdf57485254f3b0e6.valid
+theorem cents4bbb : SqPack.T5.Geo12.Sdf57485254f3b0e6.fees.pass 55 84 (select hg4bbb hw) (select vg4bbb vw) = true := by decide +kernel
+theorem g4bbb : At table 55 84 (7/256) (1/32) r4bbb := windowAt SqPack.T5.Cell20.Runs10.same 55 84 hx vy (by decide +kernel) (by decide +kernel) geom4bbb hg4bbb vg4bbb cents4bbb
+theorem f4bbb : Paid table 20 55 84 .middle .middle (7/256) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g4bbb
+theorem f4bb : Paid table 20 55 84 .middle .middle (13/512) (1/32) := SqPack.T5.FittedPhase.time f4bba f4bbb
+theorem f4b : Paid table 20 55 84 .middle .middle (5/256) (1/32) := SqPack.T5.FittedPhase.time f4ba f4bb
+theorem f4 : Paid table 20 55 84 .middle .middle (1/128) (1/32) := SqPack.T5.FittedPhase.time f4a f4b
+#print axioms f4
+end SqPack.T5.Cell20.Cut55N84B1
