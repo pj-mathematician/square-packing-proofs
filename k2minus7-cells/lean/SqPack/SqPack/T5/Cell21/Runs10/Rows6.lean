@@ -1,0 +1,17 @@
+import SqPack.T5.Cell21.Runs10.Data
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+open SqPack.T5.RunMass SqPack.Funded
+namespace SqPack.T5.Cell21.Runs10
+theorem rowEq096 : recover row096 = SqPack.T5.Cell21.Literal.rail096 := by decide +kernel
+theorem rowEq097 : recover row097 = SqPack.T5.Cell21.Literal.rail097 := by decide +kernel
+theorem rowEq098 : recover row098 = SqPack.T5.Cell21.Literal.rail098 := by decide +kernel
+theorem rowEq099 : recover row099 = SqPack.T5.Cell21.Literal.rail099 := by decide +kernel
+theorem rowEq100 : recover row100 = SqPack.T5.Cell21.Literal.rail100 := by decide +kernel
+theorem rowEq101 : recover row101 = SqPack.T5.Cell21.Literal.rail101 := by decide +kernel
+theorem rowEq102 : recover row102 = SqPack.T5.Cell21.Literal.rail102 := by decide +kernel
+theorem rowEq103 : recover row103 = SqPack.T5.Cell21.Literal.rail103 := by decide +kernel
+theorem rowEq104 : recover row104 = SqPack.T5.Cell21.Literal.rail104 := by decide +kernel
+theorem rowEq105 : recover row105 = SqPack.T5.Cell21.Literal.rail105 := by decide +kernel
+#print axioms rowEq096
+end SqPack.T5.Cell21.Runs10
