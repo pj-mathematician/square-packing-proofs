@@ -1,0 +1,880 @@
+ℹ [18248/18290] Replayed SqPack.Family7.R50Board
+info: SqPack/Family7/R50Board.lean:397:0: 'SqPack.Board49.outside_lt' depends on axioms: [propext]
+info: SqPack/Family7/R50Board.lean:398:0: 'SqPack.Board49.walls_exact' depends on axioms: [propext]
+info: SqPack/Family7/R50Board.lean:399:0: 'SqPack.Board49.core_exact' depends on axioms: [propext]
+⚠ [18252/18290] Replayed SqPack.Basic
+warning: SqPack/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SqPack/Basic.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Basic.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Basic.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Basic.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Basic.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Basic.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Basic.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Basic.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Basic.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18253/18290] Ran SqPack.Basic:irArts
+warning: SqPack/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18290] Replayed SqPack.Squares
+warning: SqPack/Squares.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18256/18290] Replayed SqPack.Interior
+warning: SqPack/Interior.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `set_option linter.style.longLine false`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Interior.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Interior.lean:22:2: `simp [u]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: SqPack/Interior.lean:22:2: Try this:
+  [apply] simp only [Nat.succ_eq_add_one, Nat.reduceAdd, Matrix.sub_cons, Matrix.empty_sub_empty, Matrix.smul_cons,
+    smul_eq_mul, Matrix.smul_empty, Matrix.add_cons, Matrix.head_cons, Matrix.tail_cons, Matrix.empty_add_empty]
+info: SqPack/Interior.lean:25:2: `rw [h0, h1]`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 22!
+warning: SqPack/Interior.lean:31:2: `simp [v]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: SqPack/Interior.lean:31:2: Try this:
+  [apply] simp only [Nat.succ_eq_add_one, Nat.reduceAdd, Matrix.sub_cons, Matrix.empty_sub_empty, Matrix.smul_cons,
+    smul_eq_mul, Matrix.smul_empty, Matrix.add_cons, Matrix.head_cons, Matrix.tail_cons, Matrix.empty_add_empty]
+info: SqPack/Interior.lean:34:2: `rw [h0, h1]`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 31!
+⚠ [18258/18290] Replayed SqPack.Small
+warning: SqPack/Small.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `set_option linter.style.longLine false`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Small.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18260/18290] Replayed SqPack.Cover
+warning: SqPack/Cover.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `set_option linter.style.longLine false`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Cover.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18262/18290] Replayed SqPack.MeasureCover
+warning: SqPack/MeasureCover.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/MeasureCover.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/MeasureCover.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:25:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:39:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:42:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:45:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:46:58: missing space in the source
+
+This part of the code
+  'size*size)'
+should be written as
+  'size * size)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/MeasureCover.lean:56:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:58:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:64:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:65:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:68:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:78:17: This simp argument is unused:
+  FunLike.coe_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [atoms, Finset.sum_apply, FunLike.coe_smul, Pi.smul_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SqPack/MeasureCover.lean:78:34: This simp argument is unused:
+  Finset.sum_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [atoms, FunLike.coe_sum, FunLike.coe_smul, Pi.smul_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SqPack/MeasureCover.lean:78:52: This simp argument is unused:
+  FunLike.coe_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [atoms, FunLike.coe_sum, Finset.sum_apply, Pi.smul_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SqPack/MeasureCover.lean:78:70: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [atoms, FunLike.coe_sum, Finset.sum_apply, FunLike.coe_smul, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SqPack/MeasureCover.lean:73:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:74:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/MeasureCover.lean:77:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18264/18290] Replayed SqPack.Family7.R42RepeatCover
+warning: SqPack/Family7/R42RepeatCover.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R42RepeatCover.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R42RepeatCover.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42RepeatCover.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42RepeatCover.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42RepeatCover.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42RepeatCover.lean:25:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42RepeatCover.lean:58:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42RepeatCover.lean:59:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42RepeatCover.lean:74:33: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SqPack/Family7/R42RepeatCover.lean:77:33: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R42RepeatCover.lean:123:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42RepeatCover.lean:140:18: `MeasureTheory.Measure.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: SqPack/Family7/R42RepeatCover.lean:128:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42RepeatCover.lean:134:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: SqPack/Family7/R42RepeatCover.lean:146:0: 'SqPack.RepeatCover42.coordinate_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:147:0: 'SqPack.RepeatCover42.misses_one_closed_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:148:0: 'SqPack.RepeatCover42.erased_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:149:0: 'SqPack.RepeatCover42.cost_of_initial_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:150:0: 'SqPack.RepeatCover42.light_of_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:151:0: 'SqPack.RepeatCover42.covers_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:152:0: 'SqPack.RepeatCover42.optimal_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:153:0: 'SqPack.RepeatCover42.repair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18266/18290] Replayed SqPack.Family7.R42PaintedFamily
+warning: SqPack/Family7/R42PaintedFamily.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory Set`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R42PaintedFamily.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R42PaintedFamily.lean:47:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SqPack/Family7/R42PaintedFamily.lean:59:60: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SqPack/Family7/R42PaintedFamily.lean:61:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SqPack/Family7/R42PaintedFamily.lean:60:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SqPack/Family7/R42PaintedFamily.lean:38:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedFamily.lean:46:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedFamily.lean:56:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedFamily.lean:58:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedFamily.lean:60:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SqPack/Family7/R42PaintedFamily.lean:93:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedFamily.lean:94:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedFamily.lean:102:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedFamily.lean:105:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedFamily.lean:123:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedFamily.lean:134:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedFamily.lean:139:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedFamily.lean:147:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: SqPack/Family7/R42PaintedFamily.lean:152:0: 'SqPack.Painted42.coordinate_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedFamily.lean:153:0: 'SqPack.Painted42.one_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedFamily.lean:154:0: 'SqPack.Painted42.region_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedFamily.lean:155:0: 'SqPack.Painted42.chart_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedFamily.lean:156:0: 'SqPack.Painted42.cover_of_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedFamily.lean:157:0: 'SqPack.Painted42.optimal_of_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18268/18290] Replayed SqPack.Family7.R42PaintedBudget
+warning: SqPack/Family7/R42PaintedBudget.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory Set`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R42PaintedBudget.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R42PaintedBudget.lean:25:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:58:58: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: SqPack/Family7/R42PaintedBudget.lean:59:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SqPack/Family7/R42PaintedBudget.lean:42:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:55:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:60:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:64:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:65:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:66:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:59:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SqPack/Family7/R42PaintedBudget.lean:77:14: `simp at h` is a flexible tactic modifying `h`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: SqPack/Family7/R42PaintedBudget.lean:77:14: Try this:
+  [apply] simp only [IsEmpty.exists_iff] at h
+info: SqPack/Family7/R42PaintedBudget.lean:77:25: `exact (west h).elim`
+uses `h`, which was modified by the flexible tactic `simp` on line 77!
+warning: SqPack/Family7/R42PaintedBudget.lean:68:76: missing space in the source
+
+This part of the code
+  '2*(depth:ℝ)+2+extra)'
+should be written as
+  '2 * (depth'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:68:83: missing space in the source
+
+This part of the code
+  '2*(depth:ℝ)+2+extra)'
+should be written as
+  '(depth : ℝ)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:68:86: missing space in the source
+
+This part of the code
+  '2*(depth:ℝ)+2+extra)'
+should be written as
+  'ℝ) + 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:99:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:113:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:114:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:122:17: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Slot, Fintype.sum_sum_type, representative, outside, walls, core, Finset.sum_add_distrib, nsmul_eq_mul,
+    Fintype.sum_bool, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SqPack/Family7/R42PaintedBudget.lean:122:32: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Slot, Fintype.sum_sum_type, representative, outside, walls, core, Finset.sum_add_distrib, nsmul_eq_mul,
+    Finset.mul_sum, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SqPack/Family7/R42PaintedBudget.lean:122:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SqPack/Family7/R42PaintedBudget.lean:122:58: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SqPack/Family7/R42PaintedBudget.lean:129:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:131:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:136:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:137:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:142:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R42PaintedBudget.lean:143:34: missing space in the source
+
+This part of the code
+  '(2*depth+3'
+should be written as
+  '(2 * depth'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:143:40: missing space in the source
+
+This part of the code
+  '(2*depth+3 : ℕ)'
+should be written as
+  'depth + 3'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:143:74: missing space in the source
+
+This part of the code
+  '(2*depth+3)))'
+should be written as
+  '(2 * depth'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:143:80: missing space in the source
+
+This part of the code
+  '(2*depth+3)))'
+should be written as
+  'depth + 3)))'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:144:56: missing space in the source
+
+This part of the code
+  '(((2*depth+2)^2-7'
+should be written as
+  '(((2 * depth'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:144:62: missing space in the source
+
+This part of the code
+  '(((2*depth+2)^2-7'
+should be written as
+  'depth + 2)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:144:65: missing space in the source
+
+This part of the code
+  '(((2*depth+2)^2-7 : ℕ)'
+should be written as
+  '2) ^ 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:145:52: missing space in the source
+
+This part of the code
+  '((2*(2*depth+2)'
+should be written as
+  '((2 * (2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:145:55: missing space in the source
+
+This part of the code
+  '((2*(2*depth+2)'
+should be written as
+  '(2 * depth'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:145:61: missing space in the source
+
+This part of the code
+  '((2*(2*depth+2) :'
+should be written as
+  'depth + 2)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:146:73: missing space in the source
+
+This part of the code
+  '2*depth+2'
+should be written as
+  '2 * depth'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R42PaintedBudget.lean:146:79: missing space in the source
+
+This part of the code
+  '2*depth+2 ≤ side)'
+should be written as
+  'depth + 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+info: SqPack/Family7/R42PaintedBudget.lean:174:0: 'SqPack.Painted42.rectangle_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedBudget.lean:175:0: 'SqPack.Painted42.count_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedBudget.lean:176:0: 'SqPack.Painted42.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedBudget.lean:177:0: 'SqPack.Painted42.deficit_from_finite_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18270/18290] Replayed SqPack.Family7.R49Chord
+warning: SqPack/Family7/R49Chord.lean:3:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `namespace SqPack.Chord49`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R49Chord.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R49Chord.lean:41:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R49Chord.lean:42:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R49Chord.lean:100:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: SqPack/Family7/R49Chord.lean:107:0: 'SqPack.Chord49.signed_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R49Chord.lean:108:0: 'SqPack.Chord49.vertex_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R49Chord.lean:109:0: 'SqPack.Chord49.eroded_pixel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R49Chord.lean:110:0: 'SqPack.Chord49.inner_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18272/18290] Replayed SqPack.Family7.R50Physical
+warning: SqPack/Family7/R50Physical.lean:5:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `open MeasureTheory Set`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R50Physical.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+info: SqPack/Family7/R50Physical.lean:75:0: 'SqPack.Board49.deficit_of_cover_and_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18274/18290] Replayed SqPack.Family7.R50Seed
+warning: SqPack/Family7/R50Seed.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R50Seed.lean:55:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Seed.lean:57:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Seed.lean:82:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Seed.lean:84:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Seed.lean:174:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SqPack/Family7/R50Seed.lean:172:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R50Seed.lean:182:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Seed.lean:182:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SqPack/Family7/R50Seed.lean:183:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Seed.lean:191:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Seed.lean:191:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Seed.lean:202:67: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Seed.lean:206:70: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Seed.lean:214:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SqPack/Family7/R50Seed.lean:234:36: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Seed.lean:234:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: SqPack/Family7/R50Seed.lean:237:0: 'SqPack.Board49.seed_setLIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Seed.lean:238:0: 'SqPack.Board49.panel_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Seed.lean:239:0: 'SqPack.Board49.floor_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Seed.lean:240:0: 'SqPack.Board49.paint_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18276/18290] Replayed SqPack.Family7.R50Rail
+warning: SqPack/Family7/R50Rail.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R50Rail.lean:21:67: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Rail.lean:24:70: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Rail.lean:31:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SqPack/Family7/R50Rail.lean:72:46: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SqPack/Family7/R50Rail.lean:96:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Rail.lean:144:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SqPack/Family7/R50Rail.lean:179:36: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Rail.lean:179:49: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SqPack/Family7/R50Rail.lean:148:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: SqPack/Family7/R50Rail.lean:182:0: 'SqPack.Board49.floor_rail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Rail.lean:183:0: 'SqPack.Board49.paint_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Rail.lean:184:0: 'SqPack.Board49.paint_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18278/18290] Replayed SqPack.Family7.R50Panel
+warning: SqPack/Family7/R50Panel.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R50Panel.lean:64:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Panel.lean:67:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Panel.lean:79:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+info: SqPack/Family7/R50Panel.lean:157:0: 'SqPack.Board49.panel_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Panel.lean:158:0: 'SqPack.Board49.tenths_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Panel.lean:159:0: 'SqPack.Board49.panel_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18280/18290] Replayed SqPack.Family7.R50Sum
+warning: SqPack/Family7/R50Sum.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R50Sum.lean:23:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Sum.lean:28:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Sum.lean:15:87: missing space in the source
+
+This part of the code
+  '(0:ℝ) 1)'
+should be written as
+  '(0 : ℝ)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: SqPack/Family7/R50Sum.lean:83:38: This simp argument is unused:
+  e0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Int.toNat_of_nonneg e0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SqPack/Family7/R50Sum.lean:84:38: This simp argument is unused:
+  n0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Int.toNat_of_nonneg n0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SqPack/Family7/R50Sum.lean:90:4: `simp at first second` is a flexible tactic modifying `second`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: SqPack/Family7/R50Sum.lean:91:4: `exact Prod.ext (by exact_mod_cast first) (by exact_mod_cast second)`
+uses `second`, which was modified by the flexible tactic `simp` on line 90!
+warning: SqPack/Family7/R50Sum.lean:90:4: `simp at first second` is a flexible tactic modifying `first`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: SqPack/Family7/R50Sum.lean:91:4: `exact Prod.ext (by exact_mod_cast first) (by exact_mod_cast second)`
+uses `first`, which was modified by the flexible tactic `simp` on line 90!
+info: SqPack/Family7/R50Sum.lean:95:0: 'SqPack.Board49.panel_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Sum.lean:96:0: 'SqPack.Board49.board_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18282/18290] Replayed SqPack.Family7.R50Wall
+warning: SqPack/Family7/R50Wall.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+info: SqPack/Family7/R50Wall.lean:246:0: 'SqPack.Board49.panel_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Wall.lean:247:0: 'SqPack.Board49.panel_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Wall.lean:248:0: 'SqPack.Board49.panel_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Wall.lean:249:0: 'SqPack.Board49.board_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18284/18290] Replayed SqPack.Family7.R50Slice
+warning: SqPack/Family7/R50Slice.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R50Slice.lean:144:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Slice.lean:166:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SqPack/Family7/R50Slice.lean:182:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Slice.lean:199:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SqPack/Family7/R50Slice.lean:210:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SqPack/Family7/R50Slice.lean:230:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Slice.lean:222:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R50Slice.lean:249:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Slice.lean:241:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: SqPack/Family7/R50Slice.lean:254:0: 'SqPack.Board49.area_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Slice.lean:255:0: 'SqPack.Board49.row_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Slice.lean:256:0: 'SqPack.Board49.col_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18286/18290] Replayed SqPack.Family7.R50Price
+warning: SqPack/Family7/R50Price.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: SqPack/Family7/R50Price.lean:47:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Price.lean:77:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SqPack/Family7/R50Price.lean:135:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SqPack/Family7/R50Price.lean:141:0: Please, add a comment explaining the need for modifying the maxHeartbeat limit, as in
+set_option maxHeartbeats 0 in
+-- reason for change
+...
+
+Note: This linter can be disabled with `set_option linter.style.maxHeartbeats false`
+info: SqPack/Family7/R50Price.lean:159:0: 'SqPack.Board49.massTable_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Price.lean:160:0: 'SqPack.Board49.tableNumerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Price.lean:161:0: 'SqPack.Board49.integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Price.lean:162:0: 'SqPack.Board49.deficit_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18288/18290] Built SqPack (3.5s)
+Build completed successfully (18290 jobs).
+BUILD (lake build, the default target) rc=0

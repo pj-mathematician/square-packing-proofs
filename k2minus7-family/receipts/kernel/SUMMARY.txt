@@ -1,0 +1,7 @@
+01:32:14 [0 s] stage 0: install elan and the toolchain
+01:32:26 [12 s] stage 0 done: Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+01:33:25 [71 s] stage 1: lake exe cache get
+01:34:30 [136 s] stage 1 done: packages 7.3G
+01:34:30 [136 s] stage 2: lake build SqPack.Family7.R50Price, then lake build
+01:38:15 [361 s] BUILD SqPack.Family7.R50Price rc=0; axiom reports 49 (report lines 49; expected 49); inside the standard three 49, outside 0; the three theorems each on exactly [propext, Classical.choice, Quot.sound]: 3 of 3; REPORTS OK; error lines 0; sorry warnings 0; lake build (default target) rc=0, error lines 0, sorry warnings 0; sources unchanged after the build: 23 of 23
+01:38:15 [361 s] end: exit 0

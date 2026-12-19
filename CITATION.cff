@@ -6,7 +6,7 @@ authors:
   - given-names: "Poojan"
     family-names: "Vachharajani"
 date-released: "2026-12-19"
-version: "1.2.0"
+version: "1.3.0"
 license: Apache-2.0
 keywords:
   - square packing
@@ -26,4 +26,7 @@ abstract: >-
   k2minus7-cells/ (v1.2.0): SqPack.isOptimal_354 : IsOptimal 354 19, isOptimal_393 : IsOptimal 393 20, isOptimal_434 :
   IsOptimal 434 21 (s(k^2 - 7) = k for k = 19, 20, 21), by line measures of saving above seven checked for every pose by the Lean
   kernel.
+  k2minus7-family/ (v1.3.0): s(k^2 - 7) = k for every natural k >= 22 (n = 477, 522, ..., 954, ...): a computer-assisted proof;
+  the reduction from the reference side 23 to every k is the Lean theorem SqPack.Board49.deficit_of_cover, the reference side is
+  certified by an exact computation with a one-command replay and re-derived by an independent second implementation.
   Developed with AI assistance: Anthropic Claude Fable 5.2 (prover and lead) and OpenAI GPT-6.2 Astra (independent reviewer and second prover), directed and reviewed by Poojan Vachharajani. Every step is checked by the Lean kernel.

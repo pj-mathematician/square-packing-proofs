@@ -1,0 +1,12 @@
+first archive : sha256 869e385b581ae302aa7484f72ef43dbb613b5d5a743bd78f6a7f28c9d742dd97, 4837018 bytes, 87 members
+second archive: sha256 c22518d8f2f4b052e729caa9f2618a6e341820dc83304d3319a56f893463de47, 4870147 bytes, 84 members
+ALL_SOURCES.sha256 of the second archive: 83 lines, all verify on its members: yes
+SOURCES.sha256 of the second archive: 20 lines, all verify on its members: yes
+second archive: (mtime, uid, gid) of its members: [(0, 0, 0)]; modes: ['644', '755']
+members byte-equal with equal modes: 82
+members left out (3 expected): work/r49_astra/REFERENCE.md, work/r63_astra/ALL_TURNS.md, work/r63_astra/REFERENCE_PREFIX.md
+members changed (2 expected, both lists): ALL_SOURCES.sha256, SOURCES.sha256
+lines removed from ALL_SOURCES.sha256: 3 (86 -> 83); digest of SOURCES.sha256 in it: 6437d2648f04d4cf52f342a2247f22f33da95d70056057775984b758acef5b1c -> 19c21652359bbd58556bb53da1b693b119ef2805ddf43a3238e307f64e51c644
+lines removed from SOURCES.sha256: 1 (21 -> 20)
+the byte-equal members by file extension: board 3 files 949503 bytes; cpp 4 files 32183 bytes; json 9 files 300883 bytes; lean 16 files 515811 bytes; out 19 files 5601839 bytes; py 10 files 42201 bytes; sh 2 files 1671 bytes; tasks 19 files 9056217 bytes
+COMPARISON COMPLETE: the second archive is the first without the three documents and their list lines; 82 members byte-equal, 3 left out, 2 lists changed as stated; nothing else differs

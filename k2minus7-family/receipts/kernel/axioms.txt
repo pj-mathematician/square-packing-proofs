@@ -1,0 +1,85 @@
+info: SqPack/Family7/R49Chord.lean:107:0: 'SqPack.Chord49.signed_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R49Chord.lean:108:0: 'SqPack.Chord49.vertex_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R49Chord.lean:109:0: 'SqPack.Chord49.eroded_pixel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R49Chord.lean:110:0: 'SqPack.Chord49.inner_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18254/18287] Built SqPack.Squares (4.6s)
+warning: SqPack/Squares.lean:1:1: * `-/`:
+--
+info: SqPack/Family7/R42RepeatCover.lean:146:0: 'SqPack.RepeatCover42.coordinate_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:147:0: 'SqPack.RepeatCover42.misses_one_closed_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:148:0: 'SqPack.RepeatCover42.erased_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:149:0: 'SqPack.RepeatCover42.cost_of_initial_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:150:0: 'SqPack.RepeatCover42.light_of_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:151:0: 'SqPack.RepeatCover42.covers_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:152:0: 'SqPack.RepeatCover42.optimal_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42RepeatCover.lean:153:0: 'SqPack.RepeatCover42.repair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18266/18287] Built SqPack.Family7.R42PaintedFamily (3.8s)
+warning: SqPack/Family7/R42PaintedFamily.lean:3:0: The module doc-string for a file should be the first command after the imports
+--
+info: SqPack/Family7/R42PaintedFamily.lean:152:0: 'SqPack.Painted42.coordinate_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedFamily.lean:153:0: 'SqPack.Painted42.one_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedFamily.lean:154:0: 'SqPack.Painted42.region_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedFamily.lean:155:0: 'SqPack.Painted42.chart_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedFamily.lean:156:0: 'SqPack.Painted42.cover_of_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedFamily.lean:157:0: 'SqPack.Painted42.optimal_of_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18268/18287] Built SqPack.Family7.R42PaintedBudget (3.9s)
+warning: SqPack/Family7/R42PaintedBudget.lean:3:0: The module doc-string for a file should be the first command after the imports
+--
+info: SqPack/Family7/R42PaintedBudget.lean:174:0: 'SqPack.Painted42.rectangle_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedBudget.lean:175:0: 'SqPack.Painted42.count_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedBudget.lean:176:0: 'SqPack.Painted42.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R42PaintedBudget.lean:177:0: 'SqPack.Painted42.deficit_from_finite_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18270/18287] Built SqPack.Family7.R50Board (47s)
+info: SqPack/Family7/R50Board.lean:397:0: 'SqPack.Board49.outside_lt' depends on axioms: [propext]
+info: SqPack/Family7/R50Board.lean:398:0: 'SqPack.Board49.walls_exact' depends on axioms: [propext]
+info: SqPack/Family7/R50Board.lean:399:0: 'SqPack.Board49.core_exact' depends on axioms: [propext]
+⚠ [18272/18287] Built SqPack.Family7.R50Physical (3.3s)
+warning: SqPack/Family7/R50Physical.lean:5:0: The module doc-string for a file should be the first command after the imports
+--
+info: SqPack/Family7/R50Physical.lean:75:0: 'SqPack.Board49.deficit_of_cover_and_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18274/18287] Built SqPack.Family7.R50Seed (3.7s)
+warning: SqPack/Family7/R50Seed.lean:1:1: * `-/`:
+--
+info: SqPack/Family7/R50Seed.lean:237:0: 'SqPack.Board49.seed_setLIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Seed.lean:238:0: 'SqPack.Board49.panel_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Seed.lean:239:0: 'SqPack.Board49.floor_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Seed.lean:240:0: 'SqPack.Board49.paint_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18276/18287] Built SqPack.Family7.R50Rail (4.1s)
+warning: SqPack/Family7/R50Rail.lean:1:1: * `-/`:
+--
+info: SqPack/Family7/R50Rail.lean:182:0: 'SqPack.Board49.floor_rail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Rail.lean:183:0: 'SqPack.Board49.paint_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Rail.lean:184:0: 'SqPack.Board49.paint_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18278/18287] Built SqPack.Family7.R50Panel (3.7s)
+warning: SqPack/Family7/R50Panel.lean:1:1: * `-/`:
+--
+info: SqPack/Family7/R50Panel.lean:157:0: 'SqPack.Board49.panel_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Panel.lean:158:0: 'SqPack.Board49.tenths_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Panel.lean:159:0: 'SqPack.Board49.panel_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18280/18287] Built SqPack.Family7.R50Sum (3.5s)
+warning: SqPack/Family7/R50Sum.lean:1:1: * `-/`:
+--
+info: SqPack/Family7/R50Sum.lean:95:0: 'SqPack.Board49.panel_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Sum.lean:96:0: 'SqPack.Board49.board_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18282/18287] Built SqPack.Family7.R50Wall (3.8s)
+warning: SqPack/Family7/R50Wall.lean:1:1: * `-/`:
+--
+info: SqPack/Family7/R50Wall.lean:246:0: 'SqPack.Board49.panel_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Wall.lean:247:0: 'SqPack.Board49.panel_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Wall.lean:248:0: 'SqPack.Board49.panel_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Wall.lean:249:0: 'SqPack.Board49.board_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18284/18287] Built SqPack.Family7.R50Slice (3.9s)
+warning: SqPack/Family7/R50Slice.lean:1:1: * `-/`:
+--
+info: SqPack/Family7/R50Slice.lean:254:0: 'SqPack.Board49.area_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Slice.lean:255:0: 'SqPack.Board49.row_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Slice.lean:256:0: 'SqPack.Board49.col_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18286/18287] Built SqPack.Family7.R50Price (138s)
+warning: SqPack/Family7/R50Price.lean:1:1: * `-/`:
+--
+info: SqPack/Family7/R50Price.lean:159:0: 'SqPack.Board49.massTable_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Price.lean:160:0: 'SqPack.Board49.tableNumerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Price.lean:161:0: 'SqPack.Board49.integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SqPack/Family7/R50Price.lean:162:0: 'SqPack.Board49.deficit_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18287 jobs).
+BUILD SqPack.Family7.R50Price rc=0

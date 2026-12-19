@@ -19,6 +19,7 @@ By **Poojan Vachharajani**, with AI assistance from Anthropic **Claude Fable 5.2
 | k² − 6, every k ≥ 11 (115, 138, 163, 190, 219, …) | **k** | `SqPack.isOptimal_sq_sub_six_from_eleven : 11 ≤ k → IsOptimal (k^2 - 6) k` | open for every k (190: v1.0.0 here) | [`k2minus6/`](k2minus6/) |
 | k² − 6, every k ≥ 9 (75, 94, 115, 138, …) | **k** | `SqPack.isOptimal_sq_sub_six_from_nine : 9 ≤ k → IsOptimal (k^2 - 6) k` | reported, not in Lean: 94 by J. de Winter ([#1290](https://github.com/jlevy/squares/issues/1290)), 75 and every k ≥ 9 by H. Karakuş ([#1309](https://github.com/jlevy/squares/issues/1309)); k ≥ 11: v1.1.0 here | [`k2minus6-k9/`](k2minus6-k9/) |
 | 354, 393, 434 (k² − 7 for k = 19, 20, 21) | **19, 20, 21** | `SqPack.isOptimal_354 : IsOptimal 354 19`, `isOptimal_393`, `isOptimal_434` | open | [`k2minus7-cells/`](k2minus7-cells/) |
+| k² − 7, every k ≥ 22 (477, 522, 569, …, 954, …) | **k** | reduction `SqPack.Board49.deficit_of_cover` in Lean; the reference side 23 by exact computation (computer-assisted) | open | [`k2minus7-family/`](k2minus7-family/) |
 
 ```text
 'SqPack.isOptimal_190' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -37,7 +38,7 @@ J. de Winter and H. Karakuş, who reported these two values first, and joins the
 ## What is in a folder
 
 Each result has its own folder, self-contained: `s<n>/` for a single cell, `k2minus6/` (k ≥ 11) and `k2minus6-k9/`
-(k ≥ 9) for the family n = k² − 6, `k2minus7-cells/` for single cells of n = k² − 7:
+(k ≥ 9) for the family n = k² − 6, `k2minus7-cells/` for single cells of n = k² − 7, `k2minus7-family/` for the family n = k² − 7 (k ≥ 22):
 
 - `README.md`: the exact theorem, the definitions it is stated with, how the proof works, how to build it;
 - `AUDIT.md`: the soundness audit (axioms, `sorry`/`native_decide`/`axiom` scan, statement check, pinned dependencies, and any
@@ -51,9 +52,9 @@ Each result has its own folder, self-contained: `s<n>/` for a single cell, `k2mi
 - **New results get new folders.** Each newly proved cell is added as `s<n>/` with the same structure, and a row in the table
   above, only after its full Lean build has passed and an independent audit has accepted it. Partial results (lower bounds,
   conditional theorems) are not added as results.
-- **What comes next.** The family n = k² − 7 for every large k and its next cells (477 = 22² − 7 first), and single
-  cells of the tilted family s(n) = k + 1/√2 (38 first).
-- **Releases.** Every addition is a tagged release (`v1.0.0` = s(190), `v1.1.0` = s(k² − 6) = k for k ≥ 11, `v1.1.1` = the same for k ≥ 9, `v1.2.0` = s(354), s(393), s(434)), archived on Zenodo with a DOI, so each result has a
+- **What comes next.** The Lean proof of the reference side of the k² − 7 family, Lean proofs of its cells 477 and up,
+  and single cells of the tilted family s(n) = k + 1/√2 (38 first).
+- **Releases.** Every addition is a tagged release (`v1.0.0` = s(190), `v1.1.0` = s(k² − 6) = k for k ≥ 11, `v1.1.1` = the same for k ≥ 9, `v1.2.0` = s(354), s(393), s(434), `v1.3.0` = s(k² − 7) = k for every k ≥ 22, computer-assisted), archived on Zenodo with a DOI, so each result has a
   fixed, citable snapshot. Folders of earlier releases are not changed afterwards, except for documentation fixes, which are
   listed in that folder's `AUDIT.md`.
 

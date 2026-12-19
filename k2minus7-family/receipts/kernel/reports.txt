@@ -1,0 +1,50 @@
+SqPack.Chord49.signed_chord: [propext, Classical.choice, Quot.sound] inside
+SqPack.Chord49.vertex_floor: [propext, Classical.choice, Quot.sound] inside
+SqPack.Chord49.eroded_pixel: [propext, Classical.choice, Quot.sound] inside
+SqPack.Chord49.inner_subset: [propext, Classical.choice, Quot.sound] inside
+SqPack.RepeatCover42.coordinate_close: [propext, Classical.choice, Quot.sound] inside
+SqPack.RepeatCover42.misses_one_closed_band: [propext, Classical.choice, Quot.sound] inside
+SqPack.RepeatCover42.erased_fits: [propext, Classical.choice, Quot.sound] inside
+SqPack.RepeatCover42.cost_of_initial_slope: [propext, Classical.choice, Quot.sound] inside
+SqPack.RepeatCover42.light_of_quadratic: [propext, Classical.choice, Quot.sound] inside
+SqPack.RepeatCover42.covers_of_three: [propext, Classical.choice, Quot.sound] inside
+SqPack.RepeatCover42.optimal_of_three: [propext, Classical.choice, Quot.sound] inside
+SqPack.RepeatCover42.repair_cost: [propext, Classical.choice, Quot.sound] inside
+SqPack.Painted42.coordinate_chart: [propext, Classical.choice, Quot.sound] inside
+SqPack.Painted42.one_window: [propext, Classical.choice, Quot.sound] inside
+SqPack.Painted42.region_mass: [propext, Classical.choice, Quot.sound] inside
+SqPack.Painted42.chart_mass: [propext, Classical.choice, Quot.sound] inside
+SqPack.Painted42.cover_of_reference: [propext, Classical.choice, Quot.sound] inside
+SqPack.Painted42.optimal_of_reference: [propext, Classical.choice, Quot.sound] inside
+SqPack.Painted42.rectangle_price: [propext, Classical.choice, Quot.sound] inside
+SqPack.Painted42.count_rectangles: [propext, Classical.choice, Quot.sound] inside
+SqPack.Painted42.budget: [propext, Classical.choice, Quot.sound] inside
+SqPack.Painted42.deficit_from_finite_prices: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.outside_lt: [propext] inside
+SqPack.Board49.walls_exact: [propext] inside
+SqPack.Board49.core_exact: [propext] inside
+SqPack.Board49.deficit_of_cover_and_prices: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.seed_setLIntegral: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.panel_split: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.floor_reference: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.paint_area: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.floor_rail: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.paint_row: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.paint_col: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.panel_area: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.tenths_lintegral: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.panel_formula: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.panel_outside: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.board_eq_sum: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.panel_top: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.panel_right: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.panel_corner: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.board_literal: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.area_volume: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.row_volume: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.col_volume: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.massTable_value: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.tableNumerator_eq: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.integrals: [propext, Classical.choice, Quot.sound] inside
+SqPack.Board49.deficit_of_cover: [propext, Classical.choice, Quot.sound] inside
+axiom reports 49 (report lines 49; expected 49); inside the standard three 49, outside 0; the three theorems each on exactly [propext, Classical.choice, Quot.sound]: 3 of 3; REPORTS OK

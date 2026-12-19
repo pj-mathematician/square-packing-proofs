@@ -1,0 +1,4 @@
+info: downloading installer
+info: downloading https://releases.lean-lang.org/lean4/v4.36.0/lean-4.36.0-linux.tar.zst
+info: installing /root/.elan/toolchains/leanprover--lean4---v4.36.0
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)

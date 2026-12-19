@@ -1,7 +1,7 @@
 {
-  "title": "Square packing proofs: machine-checked Lean 4 proofs of optimal packings of unit squares in a square (v1.2.0: s(354) = 19, s(393) = 20, s(434) = 21)",
+  "title": "Square packing proofs: machine-checked Lean 4 proofs of optimal packings of unit squares in a square (v1.3.0: s(k^2 - 7) = k for every k >= 22)",
   "upload_type": "software",
-  "description": "Machine-checked Lean 4 / Mathlib proofs about packing unit squares in a square. v1.2.0 adds k2minus7-cells/: SqPack.isOptimal_354 : IsOptimal 354 19, SqPack.isOptimal_393 : IsOptimal 393 20, SqPack.isOptimal_434 : IsOptimal 434 21, i.e. s(k^2 - 7) = k for k = 19, 20, 21, each by a line measure of saving above seven whose all-pose floor is checked by the Lean kernel (decide +kernel). Earlier: v1.1.1 (k2minus6-k9/): s(k^2 - 6) = k for every k >= 9; v1.1.0 (k2minus6/): every k >= 11; v1.0.0 (s190/): s(190) = 14. #print axioms: [propext, Classical.choice, Quot.sound]. Built with Lean v4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.",
+  "description": "Proofs about packing unit squares in a square. v1.3.0 adds k2minus7-family/: s(k^2 - 7) = k for every natural k >= 22, a computer-assisted proof: a periodic weighted measure; the reduction from the reference side 23 to every k is the Lean 4 theorem SqPack.Board49.deficit_of_cover (axioms propext, Classical.choice, Quot.sound); the reference side is certified by an exact integer and rational computation with a one-command replay, re-derived by an independent second implementation. Earlier: v1.2.0 (k2minus7-cells/): Lean proofs of s(354) = 19, s(393) = 20, s(434) = 21; v1.1.1: s(k^2 - 6) = k for every k >= 9; v1.1.0: every k >= 11; v1.0.0: s(190) = 14. Lean v4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.",
   "creators": [
     {
       "name": "Vachharajani, Poojan"
@@ -14,7 +14,7 @@
     "formal verification",
     "Mathlib"
   ],
-  "version": "1.2.0",
+  "version": "1.3.0",
   "publication_date": "2026-12-19",
   "notes": "Developed with AI assistance: Anthropic Claude Fable 5.2 (prover and lead) and OpenAI GPT-6.2 Astra (independent reviewer and second prover), directed and reviewed by Poojan Vachharajani. Every step is checked by the Lean kernel.",
   "related_identifiers": [

@@ -1,0 +1,4 @@
+processors: 192
+               total        used        free      shared  buff/cache   available
+Mem:             743          44         693           0           6         695
+overlay         202G  5.0G  187G   3% /
