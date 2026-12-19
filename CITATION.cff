@@ -5,8 +5,8 @@ type: software
 authors:
   - given-names: "Poojan"
     family-names: "Vachharajani"
-date-released: "2026-12-18"
-version: "1.1.1"
+date-released: "2026-12-19"
+version: "1.2.0"
 license: Apache-2.0
 keywords:
   - square packing
@@ -22,5 +22,8 @@ abstract: >-
   the Lean kernel (decide +kernel); for k >= 15 one periodic board covers every k.
   k2minus6-k9/ (v1.1.1): SqPack.isOptimal_sq_sub_six_from_nine, s(k^2 - 6) = k for every natural k >= 9, joining Lean
   formalizations of the cells s(75) = 9 and s(94) = 10 (certificates and first reports by H. Karakus, jlevy/squares #1309, and
-  J. de Winter, #1290) with the k >= 11 theorem. All three depend only on propext, Classical.choice and Quot.sound.
+  J. de Winter, #1290) with the k >= 11 theorem. All depend only on propext, Classical.choice and Quot.sound.
+  k2minus7-cells/ (v1.2.0): SqPack.isOptimal_354 : IsOptimal 354 19, isOptimal_393 : IsOptimal 393 20, isOptimal_434 :
+  IsOptimal 434 21 (s(k^2 - 7) = k for k = 19, 20, 21), by line measures of saving above seven checked for every pose by the Lean
+  kernel.
   Developed with AI assistance: Anthropic Claude Fable 5.2 (prover and lead) and OpenAI GPT-6.2 Astra (independent reviewer and second prover), directed and reviewed by Poojan Vachharajani. Every step is checked by the Lean kernel.
