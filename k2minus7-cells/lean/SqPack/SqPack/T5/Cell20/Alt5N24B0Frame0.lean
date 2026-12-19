@@ -1,0 +1,24 @@
+import SqPack.T5.Cell19.PanelEq
+import SqPack.T5.Cell20.Runs10.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell20.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell20.Alt5N24B0
+noncomputable def r5aaaa : Panel := relative .middle .right (262139/262144) 0
+noncomputable def r5aaab : Panel := relative .middle .right (262135/262144) 0
+noncomputable def r5aaba : Panel := relative .middle .right (262131/262144) 0
+noncomputable def r5aabb : Panel := relative .middle .right (262127/262144) 0
+noncomputable def r5abaa : Panel := relative .middle .right (262119/262144) 0
+noncomputable def r5abab : Panel := relative .middle .right (262111/262144) 0
+noncomputable def r5abba : Panel := relative .middle .right (262095/262144) 0
+noncomputable def r5abbb : Panel := relative .middle .right (262079/262144) 0
+noncomputable def r5baaa : Panel := relative .middle .right (262047/262144) 0
+noncomputable def r5baab : Panel := relative .middle .right (262015/262144) 0
+noncomputable def r5baba : Panel := relative .middle .right (261951/262144) 0
+noncomputable def r5babb : Panel := relative .middle .right (261887/262144) 0
+#print axioms r5babb
+end SqPack.T5.Cell20.Alt5N24B0

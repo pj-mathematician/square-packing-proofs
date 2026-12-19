@@ -1,0 +1,90 @@
+import SqPack.T5.Cell19.Cut62N14B0Head
+import SqPack.T5.Cell19.Cut62N15B0Head
+import SqPack.T5.Cell19.Cut62N16B0Head
+import SqPack.T5.Cell19.Cut62N17B0Head
+import SqPack.T5.Cell19.Cut62N24B0Head
+import SqPack.T5.Cell19.Cut62N25B0Head
+import SqPack.T5.Cell19.Cut62N26B0Head
+import SqPack.T5.Cell19.Cut62N34B0Head
+import SqPack.T5.Cell19.Cut62N35B0Head
+import SqPack.T5.Cell19.Cut62N44B0Head
+import SqPack.T5.Cell19.Cut62N45B0Head
+import SqPack.T5.Cell19.Cut62N54B0Head
+import SqPack.T5.Cell19.Cut62N55B0Head
+import SqPack.T5.Cell19.Cut62N56B0Head
+import SqPack.T5.Cell19.Cut62N59B0Head
+import SqPack.T5.Cell19.Cut62N5B0Head
+import SqPack.T5.Cell19.Cut62N64B0Head
+import SqPack.T5.Cell19.Cut62N65B0Head
+import SqPack.T5.Cell19.Cut62N66B0Head
+import SqPack.T5.Cell19.Cut62N69B0Head
+import SqPack.T5.Cell19.Cut62N6B0Head
+import SqPack.T5.Cell19.Cut62N71B0Head
+import SqPack.T5.Cell19.Cut62N74B0Head
+import SqPack.T5.Cell19.Cut62N75B0Head
+import SqPack.T5.Cell19.Cut62N76B0Head
+import SqPack.T5.Cell19.Cut62N79B0Head
+import SqPack.T5.Cell19.Cut62N7B0Head
+import SqPack.T5.Cell19.Cut62N80B0Head
+import SqPack.T5.Cell19.Cut62N84B0Head
+import SqPack.T5.Cell19.Cut62N85B0Head
+import SqPack.T5.Cell19.Cut62N88B0Head
+import SqPack.T5.Cell19.Cut62N94B0Head
+import SqPack.T5.Cell19.Front8.B0E57
+open SqPack.T5.Cell19 SqPack.T2 SqPack.Funded
+set_option maxRecDepth 100000
+namespace SqPack.T5.Cell19.Tail140760eb34bd.B0E57
+abbrev Row := SqPack.T5.Cell19.Front8.B0E57.Row
+theorem pay : SqPack.T5.Cell19.Front8.B0E57.Remaining := by
+  exact ⟨(Coverage.join (predicate := Row) (start := 0) (left := 1) (right := 2)
+  (Coverage.one (predicate := Row) (start := 0) SqPack.T5.Cell19.Cut62N5B0.paidCell)
+  (Coverage.join (predicate := Row) (start := 1) (left := 1) (right := 1)
+  (Coverage.one (predicate := Row) (start := 1) SqPack.T5.Cell19.Cut62N6B0.paidCell)
+  (Coverage.one (predicate := Row) (start := 2) SqPack.T5.Cell19.Cut62N7B0.paidCell))),
+    (Coverage.join (predicate := Row) (start := 9) (left := 2) (right := 2)
+  (Coverage.join (predicate := Row) (start := 9) (left := 1) (right := 1)
+  (Coverage.one (predicate := Row) (start := 9) SqPack.T5.Cell19.Cut62N14B0.paidCell)
+  (Coverage.one (predicate := Row) (start := 10) SqPack.T5.Cell19.Cut62N15B0.paidCell))
+  (Coverage.join (predicate := Row) (start := 11) (left := 1) (right := 1)
+  (Coverage.one (predicate := Row) (start := 11) SqPack.T5.Cell19.Cut62N16B0.paidCell)
+  (Coverage.one (predicate := Row) (start := 12) SqPack.T5.Cell19.Cut62N17B0.paidCell))),
+    (Coverage.join (predicate := Row) (start := 19) (left := 1) (right := 2)
+  (Coverage.one (predicate := Row) (start := 19) SqPack.T5.Cell19.Cut62N24B0.paidCell)
+  (Coverage.join (predicate := Row) (start := 20) (left := 1) (right := 1)
+  (Coverage.one (predicate := Row) (start := 20) SqPack.T5.Cell19.Cut62N25B0.paidCell)
+  (Coverage.one (predicate := Row) (start := 21) SqPack.T5.Cell19.Cut62N26B0.paidCell))),
+    (Coverage.join (predicate := Row) (start := 29) (left := 1) (right := 1)
+  (Coverage.one (predicate := Row) (start := 29) SqPack.T5.Cell19.Cut62N34B0.paidCell)
+  (Coverage.one (predicate := Row) (start := 30) SqPack.T5.Cell19.Cut62N35B0.paidCell)),
+    (Coverage.join (predicate := Row) (start := 39) (left := 1) (right := 1)
+  (Coverage.one (predicate := Row) (start := 39) SqPack.T5.Cell19.Cut62N44B0.paidCell)
+  (Coverage.one (predicate := Row) (start := 40) SqPack.T5.Cell19.Cut62N45B0.paidCell)),
+    (Coverage.join (predicate := Row) (start := 49) (left := 1) (right := 2)
+  (Coverage.one (predicate := Row) (start := 49) SqPack.T5.Cell19.Cut62N54B0.paidCell)
+  (Coverage.join (predicate := Row) (start := 50) (left := 1) (right := 1)
+  (Coverage.one (predicate := Row) (start := 50) SqPack.T5.Cell19.Cut62N55B0.paidCell)
+  (Coverage.one (predicate := Row) (start := 51) SqPack.T5.Cell19.Cut62N56B0.paidCell))),
+    (Coverage.one (predicate := Row) (start := 54) SqPack.T5.Cell19.Cut62N59B0.paidCell),
+    (Coverage.join (predicate := Row) (start := 59) (left := 1) (right := 2)
+  (Coverage.one (predicate := Row) (start := 59) SqPack.T5.Cell19.Cut62N64B0.paidCell)
+  (Coverage.join (predicate := Row) (start := 60) (left := 1) (right := 1)
+  (Coverage.one (predicate := Row) (start := 60) SqPack.T5.Cell19.Cut62N65B0.paidCell)
+  (Coverage.one (predicate := Row) (start := 61) SqPack.T5.Cell19.Cut62N66B0.paidCell))),
+    (Coverage.one (predicate := Row) (start := 64) SqPack.T5.Cell19.Cut62N69B0.paidCell),
+    (Coverage.one (predicate := Row) (start := 66) SqPack.T5.Cell19.Cut62N71B0.paidCell),
+    (Coverage.join (predicate := Row) (start := 69) (left := 1) (right := 2)
+  (Coverage.one (predicate := Row) (start := 69) SqPack.T5.Cell19.Cut62N74B0.paidCell)
+  (Coverage.join (predicate := Row) (start := 70) (left := 1) (right := 1)
+  (Coverage.one (predicate := Row) (start := 70) SqPack.T5.Cell19.Cut62N75B0.paidCell)
+  (Coverage.one (predicate := Row) (start := 71) SqPack.T5.Cell19.Cut62N76B0.paidCell))),
+    (Coverage.join (predicate := Row) (start := 74) (left := 1) (right := 1)
+  (Coverage.one (predicate := Row) (start := 74) SqPack.T5.Cell19.Cut62N79B0.paidCell)
+  (Coverage.one (predicate := Row) (start := 75) SqPack.T5.Cell19.Cut62N80B0.paidCell)),
+    (Coverage.join (predicate := Row) (start := 79) (left := 1) (right := 1)
+  (Coverage.one (predicate := Row) (start := 79) SqPack.T5.Cell19.Cut62N84B0.paidCell)
+  (Coverage.one (predicate := Row) (start := 80) SqPack.T5.Cell19.Cut62N85B0.paidCell)),
+    (Coverage.one (predicate := Row) (start := 83) SqPack.T5.Cell19.Cut62N88B0.paidCell),
+    (Coverage.one (predicate := Row) (start := 89) SqPack.T5.Cell19.Cut62N94B0.paidCell),
+    True.intro⟩
+#print axioms pay
+end SqPack.T5.Cell19.Tail140760eb34bd.B0E57

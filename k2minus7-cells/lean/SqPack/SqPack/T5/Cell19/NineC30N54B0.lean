@@ -1,0 +1,105 @@
+import SqPack.T5.Cell19.TickCuts
+import SqPack.T5.Cell19.NineGeometry
+import SqPack.T5.Layer19.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell19.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell19.NineC30N54B0
+private def samePanel (a b : Panel) : Bool :=
+  decide (a.xl.base = b.xl.base) && decide (a.xl.rate = b.xl.rate) &&
+  decide (a.xr.base = b.xr.base) && decide (a.xr.rate = b.xr.rate) &&
+  decide (a.yl.base = b.yl.base) && decide (a.yl.rate = b.yl.rate) &&
+  decide (a.yr.base = b.yr.base) && decide (a.yr.rate = b.yr.rate)
+private theorem panel_eq {a b : Panel} (h : samePanel a b = true) : a = b := by
+  rcases a with ⟨⟨a1, a2⟩, ⟨a3, a4⟩, ⟨a5, a6⟩, ⟨a7, a8⟩⟩
+  rcases b with ⟨⟨b1, b2⟩, ⟨b3, b4⟩, ⟨b5, b6⟩, ⟨b7, b8⟩⟩
+  simp only [samePanel, Bool.and_eq_true, decide_eq_true_eq] at h
+  obtain ⟨⟨⟨⟨⟨⟨⟨h1, h2⟩, h3⟩, h4⟩, h5⟩, h6⟩, h7⟩, h8⟩ := h
+  subst h1 h2 h3 h4 h5 h6 h7 h8
+  rfl
+private noncomputable def hw : List (List GridLayer) := [[⟨49,0,190,1⟩,⟨49,2,186,1⟩,⟨49,3,184,3⟩,⟨49,22,146,3⟩,⟨49,22,21,4⟩,⟨49,22,11,11974⟩,⟨49,22,4,39793⟩,⟨49,22,3,929217⟩,⟨49,23,2,528896⟩,⟨49,24,1,619035⟩,⟨49,27,6,4411⟩,⟨49,27,4,244600⟩,⟨49,27,3,1150283⟩,⟨49,28,2,388954⟩,⟨49,29,1,3540600⟩,⟨49,32,1,2853625⟩,⟨49,34,9,25966⟩,⟨49,34,2,382163⟩,⟨49,35,1,3464605⟩],[⟨50,0,190,1⟩,⟨50,2,186,43129⟩,⟨50,3,184,2025894⟩,⟨50,11,168,107255⟩,⟨50,21,148,283579⟩,⟨50,21,9,8005243⟩,⟨50,23,7,6864828⟩,⟨50,24,6,2294479⟩,⟨50,24,5,996666⟩,⟨50,24,4,7629033⟩,⟨50,25,3,1495457⟩,⟨50,25,2,9156316⟩,⟨50,26,1,23204667⟩,⟨50,31,128,1110957⟩,⟨50,31,9,9395745⟩,⟨50,31,8,181840⟩,⟨50,32,7,1426641⟩,⟨50,32,6,1453056⟩,⟨50,33,5,5490794⟩,⟨50,33,4,2618263⟩,⟨50,34,3,5248178⟩,⟨50,35,2,5176939⟩,⟨50,36,1,2009293⟩],[⟨51,0,190,1⟩,⟨51,4,182,1⟩,⟨51,22,9,1⟩,⟨51,22,8,3969⟩,⟨51,22,3,339058⟩,⟨51,26,4,1318128⟩,⟨51,27,3,269244⟩,⟨51,28,2,385550⟩,⟨51,29,1,4161246⟩,⟨51,32,126,1⟩,⟨51,32,19,1⟩,⟨51,32,2,4⟩,⟨51,32,1,242256⟩,⟨51,35,5,5⟩,⟨51,36,4,1042934⟩,⟨51,36,2,413695⟩],[⟨52,0,190,1⟩,⟨52,4,182,1⟩,⟨52,5,180,1⟩,⟨52,13,164,1⟩,⟨52,22,146,2⟩,⟨52,22,9,2⟩,⟨52,22,4,85461⟩,⟨52,25,1,3142712⟩,⟨52,27,4,7⟩,⟨52,27,3,2797416⟩,⟨52,27,1,797106⟩,⟨52,29,1,4159968⟩,⟨52,32,126,10⟩,⟨52,33,124,28⟩,⟨52,34,122,22728⟩,⟨52,34,6,45481⟩,⟨52,35,5,499573⟩,⟨52,35,1,2334501⟩],[⟨53,0,190,1⟩,⟨53,4,182,1⟩,⟨53,5,180,1⟩,⟨53,13,164,2⟩,⟨53,14,162,26⟩,⟨53,23,144,83⟩,⟨53,24,142,2677713⟩,⟨53,24,6,560591⟩,⟨53,24,2,776136⟩,⟨53,25,1,2334566⟩,⟨53,27,3,2764279⟩,⟨53,28,2,1678929⟩,⟨53,29,1,708653⟩,⟨53,31,128,315601⟩,⟨53,31,2,330908⟩,⟨53,32,1,835691⟩,⟨53,34,122,782519⟩,⟨53,34,9,363368⟩,⟨53,34,3,1412187⟩,⟨53,34,2,873098⟩,⟨53,34,1,533830⟩],[⟨54,0,190,1⟩,⟨54,3,184,1⟩,⟨54,6,178,1⟩,⟨54,13,164,9⟩,⟨54,13,57,25⟩,⟨54,14,56,3⟩,⟨54,16,54,45⟩,⟨54,16,44,2123⟩,⟨54,16,34,448172⟩,⟨54,22,28,81319⟩,⟨54,22,18,1636267⟩,⟨54,22,9,439180⟩,⟨54,22,3,117497⟩,⟨54,26,5,112007⟩,⟨54,26,4,8924⟩,⟨54,27,3,329980⟩,⟨54,28,2,2528455⟩,⟨54,29,1,741858⟩,⟨54,32,8,32409⟩,⟨54,33,7,440865⟩,⟨54,33,1,1751835⟩,⟨54,35,5,1115718⟩,⟨54,35,2,2358490⟩,⟨54,35,1,1155129⟩],[⟨55,0,190,1⟩,⟨55,2,186,1⟩,⟨55,3,184,1⟩,⟨55,13,164,2⟩,⟨55,13,18,3⟩,⟨55,22,9,1499991⟩,⟨55,22,8,1830087⟩,⟨55,24,6,1300562⟩,⟨55,25,5,96713⟩,⟨55,26,4,471965⟩,⟨55,27,3,134957⟩,⟨55,28,2,383340⟩,⟨55,28,1,2278876⟩,⟨55,32,126,20⟩,⟨55,32,18,78307⟩,⟨55,32,9,358646⟩,⟨55,32,1,795947⟩,⟨55,34,7,705391⟩,⟨55,34,6,653654⟩,⟨55,35,5,804061⟩,⟨55,35,1,2861717⟩],[⟨56,0,190,1⟩,⟨56,2,186,1⟩,⟨56,3,184,2⟩,⟨56,4,182,1⟩,⟨56,13,164,11⟩,⟨56,13,57,28⟩,⟨56,13,47,9115⟩,⟨56,13,37,30600⟩,⟨56,13,18,162044⟩,⟨56,22,9,975756⟩,⟨56,23,8,22945⟩,⟨56,23,7,3837937⟩,⟨56,23,2,791877⟩,⟨56,24,1,1309855⟩,⟨56,26,4,230645⟩,⟨56,26,1,540072⟩,⟨56,28,2,1718490⟩,⟨56,29,1,811279⟩,⟨56,32,18,152952⟩,⟨56,32,9,405879⟩,⟨56,32,8,969917⟩,⟨56,33,7,213810⟩,⟨56,34,6,3426708⟩,⟨56,35,5,309811⟩,⟨56,35,1,298318⟩],[⟨57,0,190,1⟩,⟨57,2,186,1⟩,⟨57,4,182,1⟩,⟨57,5,180,1⟩,⟨57,6,178,5357⟩,⟨57,23,144,345790⟩,⟨57,24,142,9489⟩,⟨57,24,8,1455956⟩,⟨57,24,7,891622⟩,⟨57,24,6,1426206⟩,⟨57,25,5,1020290⟩,⟨57,26,4,482166⟩,⟨57,27,3,647830⟩,⟨57,28,2,4797743⟩,⟨57,28,1,601899⟩,⟨57,33,124,740129⟩,⟨57,34,122,602011⟩,⟨57,34,6,2705839⟩,⟨57,35,5,2251930⟩,⟨57,35,2,280202⟩,⟨57,36,1,49533⟩],[⟨58,0,190,1⟩,⟨58,2,186,1⟩,⟨58,4,182,2⟩,⟨58,5,180,29⟩,⟨58,15,160,73⟩,⟨58,25,140,1024227⟩,⟨58,25,1,2522748⟩,⟨58,27,136,828178⟩,⟨58,27,6,301969⟩,⟨58,27,4,310450⟩,⟨58,27,3,3485543⟩,⟨58,27,1,920173⟩,⟨58,29,1,8078950⟩,⟨58,32,1,57315⟩,⟨58,34,122,395251⟩,⟨58,34,49,468110⟩,⟨58,34,39,96755⟩,⟨58,35,38,736243⟩,⟨58,35,37,257487⟩,⟨58,35,28,110031⟩,⟨58,35,8,279336⟩,⟨58,35,6,431597⟩,⟨58,35,5,201951⟩,⟨58,35,1,3251552⟩],[⟨59,0,190,1⟩,⟨59,2,186,1⟩,⟨59,4,182,2⟩,⟨59,22,146,3⟩,⟨59,22,8,423851⟩,⟨59,22,3,222084⟩,⟨59,23,2,1088952⟩,⟨59,24,1,126356⟩,⟨59,26,4,126167⟩,⟨59,27,3,1318129⟩,⟨59,28,2,604492⟩,⟨59,29,1,3072537⟩,⟨59,31,128,3⟩,⟨59,32,126,2⟩,⟨59,32,11,15⟩,⟨59,32,1,2514902⟩,⟨59,34,9,3437⟩,⟨59,35,8,230097⟩,⟨59,35,1,2161025⟩],[⟨60,0,190,1⟩,⟨60,2,186,7368⟩,⟨60,3,184,1891047⟩,⟨60,21,148,59520⟩,⟨60,21,9,7834730⟩,⟨60,22,8,664763⟩,⟨60,23,7,6873427⟩,⟨60,24,6,1706486⟩,⟨60,24,4,9212496⟩,⟨60,25,3,2210344⟩,⟨60,25,2,10900637⟩,⟨60,26,1,19252409⟩,⟨60,29,1,988754⟩,⟨60,31,128,746715⟩,⟨60,31,9,9273144⟩,⟨60,32,8,1433261⟩,⟨60,32,7,306895⟩,⟨60,32,6,2476788⟩,⟨60,33,5,4527054⟩,⟨60,33,4,3247803⟩,⟨60,34,3,5416955⟩,⟨60,35,2,6604553⟩,⟨60,36,1,825284⟩]]
+private noncomputable def vw : List (List GridLayer) := [[⟨25,0,190,1⟩,⟨25,6,178,1⟩,⟨25,13,164,1⟩,⟨25,25,140,1⟩,⟨25,41,108,1⟩,⟨25,41,9,10⟩,⟨25,42,8,4⟩,⟨25,45,5,4⟩,⟨25,45,4,2956441⟩,⟨25,46,3,1700894⟩,⟨25,47,2,2354827⟩,⟨25,51,19,1⟩,⟨25,51,9,7⟩,⟨25,51,8,45⟩,⟨25,51,4,10465⟩,⟨25,51,3,34175⟩,⟨25,52,2,3180044⟩,⟨25,53,1,525161⟩,⟨25,56,3,4004908⟩,⟨25,57,2,254711⟩,⟨25,57,1,4105941⟩],[⟨26,0,190,1⟩,⟨26,5,180,1⟩,⟨26,11,168,1⟩,⟨26,41,108,1⟩,⟨26,41,9,13⟩,⟨26,41,8,76⟩,⟨26,43,6,2191949⟩,⟨26,51,88,1⟩,⟨26,51,9,9⟩,⟨26,51,8,52⟩,⟨26,51,1,133388⟩,⟨26,53,6,690758⟩,⟨26,53,5,1304718⟩,⟨26,53,4,1955968⟩,⟨26,53,3,1834820⟩,⟨26,54,2,1337783⟩,⟨26,55,1,2874760⟩],[⟨27,0,190,1⟩,⟨27,11,168,3⟩,⟨27,22,146,1⟩,⟨27,41,108,1⟩,⟨27,41,9,274601⟩,⟨27,42,8,2010234⟩,⟨27,43,7,1506905⟩,⟨27,49,1,1970834⟩,⟨27,51,88,4⟩,⟨27,51,39,3⟩,⟨27,51,9,224886⟩,⟨27,52,8,868104⟩,⟨27,53,7,1200859⟩,⟨27,53,5,3227274⟩,⟨27,53,4,2846269⟩,⟨27,53,2,3211263⟩,⟨27,53,1,2197893⟩,⟨27,56,1,873774⟩,⟨27,59,1,213401⟩],[⟨28,0,190,1⟩,⟨28,4,182,1⟩,⟨28,12,166,3⟩,⟨28,22,146,1⟩,⟨28,41,9,8⟩,⟨28,49,1,1808468⟩,⟨28,51,88,3⟩,⟨28,51,9,5⟩,⟨28,51,7,134797⟩,⟨28,52,6,1098414⟩,⟨28,52,4,4627479⟩,⟨28,52,1,89716⟩,⟨28,54,2,3724294⟩,⟨28,54,1,2715107⟩,⟨28,57,1,1654817⟩,⟨28,59,1,1572709⟩],[⟨29,0,190,1⟩,⟨29,4,182,1⟩,⟨29,6,178,3⟩,⟨29,22,146,4⟩,⟨29,27,136,14⟩,⟨29,27,61,800⟩,⟨29,27,51,139906⟩,⟨29,38,40,152851⟩,⟨29,38,30,493602⟩,⟨29,38,20,56047⟩,⟨29,39,19,467824⟩,⟨29,49,9,788195⟩,⟨29,49,2,3750865⟩,⟨29,49,1,3394289⟩,⟨29,52,6,308227⟩,⟨29,52,5,489879⟩,⟨29,52,4,1893054⟩,⟨29,52,1,809789⟩,⟨29,54,2,18727⟩,⟨29,54,1,2595850⟩,⟨29,59,9,1170743⟩,⟨29,59,2,5390974⟩,⟨29,59,1,2728744⟩],[⟨30,0,190,1⟩,⟨30,2,186,148164⟩,⟨30,3,184,2014935⟩,⟨30,11,168,679468⟩,⟨30,21,148,1015629⟩,⟨30,31,128,2296020⟩,⟨30,41,108,1586571⟩,⟨30,41,9,2461384⟩,⟨30,41,8,2018743⟩,⟨30,42,7,1539201⟩,⟨30,51,88,911007⟩,⟨30,51,9,737703⟩,⟨30,51,8,2640338⟩,⟨30,52,7,475263⟩,⟨30,52,6,3216155⟩,⟨30,52,5,457291⟩,⟨30,53,4,1117076⟩,⟨30,54,3,581439⟩,⟨30,54,2,2563252⟩,⟨30,54,1,853341⟩],[⟨31,0,190,1⟩,⟨31,32,126,2⟩,⟨31,32,19,1⟩,⟨31,42,9,1⟩,⟨31,42,7,5⟩,⟨31,50,1,92203⟩,⟨31,52,7,4⟩,⟨31,53,6,60423⟩,⟨31,53,5,169312⟩,⟨31,54,4,385589⟩,⟨31,54,3,247127⟩,⟨31,54,1,202435⟩,⟨31,56,1,385873⟩,⟨31,60,1,40135⟩],[⟨32,0,190,1⟩,⟨32,5,180,1⟩,⟨32,22,146,1⟩,⟨32,32,19,1⟩,⟨32,42,9,11⟩,⟨32,49,2,178373⟩,⟨32,49,1,1765288⟩,⟨32,52,86,2⟩,⟨32,52,39,1⟩,⟨32,52,9,3⟩,⟨32,52,6,6⟩,⟨32,53,5,3759⟩,⟨32,54,4,442549⟩,⟨32,54,2,2422486⟩,⟨32,55,1,1801776⟩,⟨32,57,1,1635503⟩,⟨32,59,2,270984⟩,⟨32,59,1,1180141⟩],[⟨33,0,190,1⟩,⟨33,4,182,1⟩,⟨33,6,178,1⟩,⟨33,13,164,2⟩,⟨33,14,162,1⟩,⟨33,15,160,5⟩,⟨33,16,158,6⟩,⟨33,24,142,4⟩,⟨33,33,124,1186892⟩,⟨33,34,122,1174073⟩,⟨33,41,108,1001209⟩,⟨33,41,9,156888⟩,⟨33,44,6,894632⟩,⟨33,44,5,2997525⟩,⟨33,47,2,1568956⟩,⟨33,51,88,353185⟩,⟨33,51,1,4104663⟩,⟨33,53,84,1454564⟩,⟨33,53,7,33921⟩,⟨33,53,6,446743⟩,⟨33,54,5,2286400⟩,⟨33,54,2,3948279⟩,⟨33,55,1,2701606⟩,⟨33,57,2,2448967⟩,⟨33,57,1,2095745⟩],[⟨34,0,190,1⟩,⟨34,4,182,1⟩,⟨34,6,178,1⟩,⟨34,13,164,3⟩,⟨34,13,37,2⟩,⟨34,31,19,24⟩,⟨34,41,9,1416743⟩,⟨34,43,7,1813304⟩,⟨34,45,5,1793485⟩,⟨34,45,4,468025⟩,⟨34,51,88,4⟩,⟨34,51,19,2⟩,⟨34,51,9,1783851⟩,⟨34,52,8,640777⟩,⟨34,52,7,484418⟩,⟨34,52,2,3139943⟩,⟨34,53,1,3703130⟩,⟨34,55,4,3024143⟩,⟨34,55,3,4254917⟩,⟨34,56,2,1103793⟩,⟨34,56,1,3257587⟩],[⟨35,0,190,1⟩,⟨35,3,184,1⟩,⟨35,13,164,2⟩,⟨35,13,37,1⟩,⟨35,32,18,13⟩,⟨35,40,10,1⟩,⟨35,42,8,6642⟩,⟨35,42,7,902907⟩,⟨35,43,6,398840⟩,⟨35,51,88,2⟩,⟨35,51,19,1⟩,⟨35,51,9,19⟩,⟨35,51,8,76414⟩,⟨35,51,7,70901⟩,⟨35,52,6,1282079⟩,⟨35,52,5,975493⟩,⟨35,52,4,152690⟩,⟨35,53,3,2614885⟩,⟨35,54,2,2791377⟩,⟨35,55,1,1279882⟩],[⟨36,0,190,1⟩,⟨36,3,184,1⟩,⟨36,4,182,1⟩,⟨36,12,166,2⟩,⟨36,13,164,1⟩,⟨36,31,19,2⟩,⟨36,32,18,1⟩,⟨36,41,9,2⟩,⟨36,42,8,806731⟩,⟨36,43,7,920310⟩,⟨36,43,6,458488⟩,⟨36,48,1,399352⟩,⟨36,51,88,3⟩,⟨36,51,38,1⟩,⟨36,51,29,1⟩,⟨36,51,19,3⟩,⟨36,51,9,6⟩,⟨36,52,8,1567160⟩,⟨36,52,7,233350⟩,⟨36,52,6,286367⟩,⟨36,52,5,748694⟩,⟨36,52,4,132486⟩,⟨36,53,3,2774429⟩,⟨36,54,2,1470955⟩,⟨36,54,1,538218⟩]]
+private theorem hx : window SqPack.T5.Layer19.atlas 30 54 = hw := by decide +kernel
+private theorem vy : window SqPack.T5.Layer19.atlas 54 30 = vw := by decide +kernel
+private noncomputable def r0 : Panel := relative .left .left 0 0
+private noncomputable def hg0 : List (List ℕ) := [[12],[2,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0],[5,2],[7,1,1],[6,0,1,0,0],[8,1,0,4,3],[5,0,0,1,2],[9,1,4,3,1],[5,1,0,0,0,0,0,0,3],[5,0,0,0,1,1],[9,1,3],[]]
+private noncomputable def vg0 : List (List ℕ) := [[18],[11,0,0,0,0,0],[5,1,2,0,0,0,0,0,0],[5,3,0,1,0,0],[7,0,1,0,0,0,0,0,0,2],[2,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[9],[6,5,0,0,0],[8,0,0,4,0,0,1,0,0,0,0,0],[7,0,3,0,0,0,0,0,0,0,0],[14,0,1,0],[]]
+private theorem geom0 : SqPack.T5.Cell19.NineGeometry.Sdb4b98d24f7f4d7d.fees.valid 0 (1/128) r0 = true := by rw [panel_eq (a := r0) (b := SqPack.T5.Cell19.NineGeometry.Sdb4b98d24f7f4d7d.region) (by decide +kernel)]; exact SqPack.T5.Cell19.NineGeometry.Sdb4b98d24f7f4d7d.valid
+private theorem cents0 : SqPack.T5.Cell19.NineGeometry.Sdb4b98d24f7f4d7d.fees.pass 30 54 (select hg0 hw) (select vg0 vw) = true := by decide +kernel
+private theorem g0 : At table 30 54 0 (1/128) r0 := windowAt SqPack.T5.Layer19.same 30 54 hx vy (by decide +kernel) (by decide +kernel) geom0 hg0 vg0 cents0
+private theorem f0 : Paid table 19 30 54 .left .left 0 (1/128) := fit (wall := (16255/16384)) (by decide +kernel) (by decide +kernel) g0
+private noncomputable def r1 : Panel := relative .left .middle 0 0
+private noncomputable def hg1 : List (List ℕ) := [[],[2,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0],[5,2],[7,1,1],[6,0,1,0,0],[8,1,0,4,3],[5,0,0,1,2],[9,1,4,3,1],[5,1,0,0,0,0,0,0,1,1],[5,0,0,0,1,1],[4,4,1,3],[]]
+private noncomputable def vg1 : List (List ℕ) := [[18],[11,0,0,0,0,0],[5,1,2,0,0,0,0,0,0],[9,0,1,0,0],[7,0,1,0,0,0,0,0,0,2,1,0],[1,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[9],[12,0,0,0],[8,0,0,4,0,0,1,0,0,0,0,0],[12,0,0,0,0,0,0,0,0],[14,0,1,0],[]]
+private theorem geom1 : SqPack.T5.Cell19.NineGeometry.Seb2bf1262fea0531.fees.valid 0 (1/128) r1 = true := by rw [panel_eq (a := r1) (b := SqPack.T5.Cell19.NineGeometry.Seb2bf1262fea0531.region) (by decide +kernel)]; exact SqPack.T5.Cell19.NineGeometry.Seb2bf1262fea0531.valid
+private theorem cents1 : SqPack.T5.Cell19.NineGeometry.Seb2bf1262fea0531.fees.pass 30 54 (select hg1 hw) (select vg1 vw) = true := by decide +kernel
+private theorem g1 : At table 30 54 0 (1/128) r1 := windowAt SqPack.T5.Layer19.same 30 54 hx vy (by decide +kernel) (by decide +kernel) geom1 hg1 vg1 cents1
+private theorem f1 : Paid table 19 30 54 .left .middle 0 (1/128) := fit (wall := (16255/16384)) (by decide +kernel) (by decide +kernel) g1
+private noncomputable def r2 : Panel := relative .left .right 0 0
+private noncomputable def hg2 : List (List ℕ) := [[],[2,0,0,0,0,0,0,0,0,0,0,0,0,1,0],[5,2],[7,1,1],[6,0,1,0,0,1,4,0],[8,1,0,3,0,2,0],[5,0,0,1,2,2],[8,0,1,2,1,2,0,1],[5,1,0,0,0,0,0,0,1,1],[5,0,0,0,0,0,0,0],[4,4,0,0,3],[2,11,0,1,0,0,0]]
+private noncomputable def vg2 : List (List ℕ) := [[18],[11,0,0,0,0,0],[10,0,0,0,0,0,0,0],[8,0,0,1,0,0,0],[6,0,0,1,0,0,1,0,0,2,0,0,0],[1,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[9],[12,0,0,0,1],[8,0,0,4,0,0,1,0,0,0,0,0],[12,0,0,0,0,0,0,0,0],[14,0,1,0,0],[]]
+private theorem geom2 : SqPack.T5.Cell19.NineGeometry.Se4e6eceb89f9282a.fees.valid 0 (1/128) r2 = true := by rw [panel_eq (a := r2) (b := SqPack.T5.Cell19.NineGeometry.Se4e6eceb89f9282a.region) (by decide +kernel)]; exact SqPack.T5.Cell19.NineGeometry.Se4e6eceb89f9282a.valid
+private theorem cents2 : SqPack.T5.Cell19.NineGeometry.Se4e6eceb89f9282a.fees.pass 30 54 (select hg2 hw) (select vg2 vw) = true := by decide +kernel
+private theorem g2 : At table 30 54 0 (1/128) r2 := windowAt SqPack.T5.Layer19.same 30 54 hx vy (by decide +kernel) (by decide +kernel) geom2 hg2 vg2 cents2
+private theorem f2 : Paid table 19 30 54 .left .right 0 (1/128) := fit (wall := (16255/16384)) (by decide +kernel) (by decide +kernel) g2
+private noncomputable def r3 : Panel := relative .middle .left 0 0
+private noncomputable def hg3 : List (List ℕ) := [[12],[2,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0],[5,2],[7,1,1,5],[6,0,2,0,6,0],[8,1,0,4,3,1],[5,0,0,1,2,7],[9,1,4,3,1],[5,1,0,0,0,0,0,0,1,1,0],[5,0,0,0,1,1,10],[9,1,3,2],[]]
+private noncomputable def vg3 : List (List ℕ) := [[],[11,0,0,0,0,0],[5,1,2,0,0,0,0,0,0],[5,3,0,1,0,0],[8,1,0,0,0,0,0,0,2],[2,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[],[6,5,0,0,0],[8,0,0,4,0,0,1,0,0,0,0,0],[7,0,3,0,0,0,0,0,0,0,0],[14,0,1,0],[]]
+private theorem geom3 : SqPack.T5.Cell19.NineGeometry.S421c06faea9ca42d.fees.valid 0 (1/128) r3 = true := by rw [panel_eq (a := r3) (b := SqPack.T5.Cell19.NineGeometry.S421c06faea9ca42d.region) (by decide +kernel)]; exact SqPack.T5.Cell19.NineGeometry.S421c06faea9ca42d.valid
+private theorem cents3 : SqPack.T5.Cell19.NineGeometry.S421c06faea9ca42d.fees.pass 30 54 (select hg3 hw) (select vg3 vw) = true := by decide +kernel
+private theorem g3 : At table 30 54 0 (1/128) r3 := windowAt SqPack.T5.Layer19.same 30 54 hx vy (by decide +kernel) (by decide +kernel) geom3 hg3 vg3 cents3
+private theorem f3 : Paid table 19 30 54 .middle .left 0 (1/128) := fit (wall := (16255/16384)) (by decide +kernel) (by decide +kernel) g3
+private noncomputable def r4 : Panel := relative .middle .middle 0 0
+private noncomputable def hg4 : List (List ℕ) := [[],[2,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0],[5,2],[7,1,1,5],[6,0,1,0,0,6,0],[8,1,0,4,3,1],[5,0,0,1,2,7],[9,1,4,3,1],[5,1,0,0,0,0,0,0,1,1,0],[5,0,0,0,1,1,10],[4,4,1,3],[]]
+private noncomputable def vg4 : List (List ℕ) := [[],[11,0,0,0,0,0],[5,1,2,0,0,0,0,0,0],[9,0,1,0,0],[8,1,0,0,0,0,0,0,2,1,0],[2,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[],[12,0,0],[8,0,0,4,0,0,1,0,0,0,0,0],[12,0,0,0,0,0,0,0,0],[14,0,1,0],[]]
+private theorem geom4 : SqPack.T5.Cell19.NineGeometry.S9cd41c0fe48edfcf.fees.valid 0 (1/128) r4 = true := by rw [panel_eq (a := r4) (b := SqPack.T5.Cell19.NineGeometry.S9cd41c0fe48edfcf.region) (by decide +kernel)]; exact SqPack.T5.Cell19.NineGeometry.S9cd41c0fe48edfcf.valid
+private theorem cents4 : SqPack.T5.Cell19.NineGeometry.S9cd41c0fe48edfcf.fees.pass 30 54 (select hg4 hw) (select vg4 vw) = true := by decide +kernel
+private theorem g4 : At table 30 54 0 (1/128) r4 := windowAt SqPack.T5.Layer19.same 30 54 hx vy (by decide +kernel) (by decide +kernel) geom4 hg4 vg4 cents4
+private theorem f4 : Paid table 19 30 54 .middle .middle 0 (1/128) := fit (wall := (16255/16384)) (by decide +kernel) (by decide +kernel) g4
+private noncomputable def r5 : Panel := relative .middle .right 0 0
+private noncomputable def hg5 : List (List ℕ) := [[],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[5,0,1],[9,0,0,5],[6,0,2,0,1,1,0,1,0],[8,0,0,0,3,0,2,0,0,0,0],[5,0,0,1,2,2,1,0,1],[8,0,1,2,1,0,1,0,1],[5,1,0,0,0,0,0,0,1,0,0,0],[5,1,0,0,0,0,0,2,7],[4,4,0,0,3,2],[2,11,2,0,0,0]]
+private noncomputable def vg5 : List (List ℕ) := [[],[11,0,0,0,0,0],[10,0,0,0,0,0,0,0],[8,0,0,1,0,0,0],[6,0,0,1,0,0,1,0,0,0,1,0,0,0],[1,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[8,0],[12,0,0,0,1],[8,0,0,4,0,0,1,0,0,0,0,0],[12,0,0,0,0,0,0,0,0],[14,0,1,0,0],[]]
+private theorem geom5 : SqPack.T5.Cell19.NineGeometry.S2c890c25b83441fb.fees.valid 0 (1/128) r5 = true := by rw [panel_eq (a := r5) (b := SqPack.T5.Cell19.NineGeometry.S2c890c25b83441fb.region) (by decide +kernel)]; exact SqPack.T5.Cell19.NineGeometry.S2c890c25b83441fb.valid
+private theorem cents5 : SqPack.T5.Cell19.NineGeometry.S2c890c25b83441fb.fees.pass 30 54 (select hg5 hw) (select vg5 vw) = true := by decide +kernel
+private theorem g5 : At table 30 54 0 (1/128) r5 := windowAt SqPack.T5.Layer19.same 30 54 hx vy (by decide +kernel) (by decide +kernel) geom5 hg5 vg5 cents5
+private theorem f5 : Paid table 19 30 54 .middle .right 0 (1/128) := fit (wall := (16255/16384)) (by decide +kernel) (by decide +kernel) g5
+private noncomputable def r6 : Panel := relative .right .left 0 0
+private noncomputable def hg6 : List (List ℕ) := [[12],[2,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0],[5,2],[9,1,5],[6,0,2,0,1,4,0],[8,1,0,4,3,1],[5,0,0,1,2,7],[9,1,4,2,0,1],[5,1,0,0,0,0,0,0,1,1,0],[5,1,0,1,1,10],[9,5,2],[]]
+private noncomputable def vg6 : List (List ℕ) := [[],[11,0,0,0,0,0],[5,1,2,0,0,0,0,0,0],[5,3,0,1,0,0],[8,1,0,0,0,0,0,0,2],[2,0,0,0,0,0,2,0,0,0,0,0,0,0,0],[],[6,5,0,0,0],[8,0,0,4,0,0,1,0,0,0,0,0],[7,0,3,0,0,0,0,0,0,0,0],[14,0,1,0],[]]
+private theorem geom6 : SqPack.T5.Cell19.NineGeometry.Sf84dc14a649e3ca4.fees.valid 0 (1/128) r6 = true := by rw [panel_eq (a := r6) (b := SqPack.T5.Cell19.NineGeometry.Sf84dc14a649e3ca4.region) (by decide +kernel)]; exact SqPack.T5.Cell19.NineGeometry.Sf84dc14a649e3ca4.valid
+private theorem cents6 : SqPack.T5.Cell19.NineGeometry.Sf84dc14a649e3ca4.fees.pass 30 54 (select hg6 hw) (select vg6 vw) = true := by decide +kernel
+private theorem g6 : At table 30 54 0 (1/128) r6 := windowAt SqPack.T5.Layer19.same 30 54 hx vy (by decide +kernel) (by decide +kernel) geom6 hg6 vg6 cents6
+private theorem f6 : Paid table 19 30 54 .right .left 0 (1/128) := fit (wall := (16255/16384)) (by decide +kernel) (by decide +kernel) g6
+private noncomputable def r7 : Panel := relative .right .middle 0 0
+private noncomputable def hg7 : List (List ℕ) := [[],[2,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0],[5,2],[9,1,5],[6,0,2,0,1,2,1,0],[8,1,0,4,3,1],[5,0,0,1,2,2,4],[9,1,4,2,0,1],[5,1,0,0,0,0,0,0,1,1,0],[5,1,0,1,1,10],[4,4,1,3,2],[]]
+private noncomputable def vg7 : List (List ℕ) := [[],[11,0,0,0,0,0],[10,0,0,0,0,0,0],[9,0,1,0,0],[7,0,1,0,0,0,0,0,0,2,1,0],[1,0,0,0,0,0,3,0,0,0,0,0,0,0,0],[9],[12,0,0,0],[8,0,0,4,0,0,1,0,0,0,0,0],[12,0,0,0,0,0,0,0,0],[14,0,1,0],[]]
+private theorem geom7 : SqPack.T5.Cell19.NineGeometry.S7f3779703e123bcb.fees.valid 0 (1/128) r7 = true := by rw [panel_eq (a := r7) (b := SqPack.T5.Cell19.NineGeometry.S7f3779703e123bcb.region) (by decide +kernel)]; exact SqPack.T5.Cell19.NineGeometry.S7f3779703e123bcb.valid
+private theorem cents7 : SqPack.T5.Cell19.NineGeometry.S7f3779703e123bcb.fees.pass 30 54 (select hg7 hw) (select vg7 vw) = true := by decide +kernel
+private theorem g7 : At table 30 54 0 (1/128) r7 := windowAt SqPack.T5.Layer19.same 30 54 hx vy (by decide +kernel) (by decide +kernel) geom7 hg7 vg7 cents7
+private theorem f7 : Paid table 19 30 54 .right .middle 0 (1/128) := fit (wall := (16255/16384)) (by decide +kernel) (by decide +kernel) g7
+private noncomputable def r8 : Panel := relative .right .right 0 0
+private noncomputable def hg8 : List (List ℕ) := [[],[2,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0],[5,2],[9,1,5],[6,0,2,0,1,2,1,0],[8,1,0,4,2,0,1],[5,0,0,1,2,2,1,0,1],[9,1,4,2,0,1],[5,1,0,0,0,0,0,0,1,0,0,0],[5,1,0,0,0,1,10],[4,4,0,0,3,2],[2,10,0,0,0,0,0,0,0,0]]
+private noncomputable def vg8 : List (List ℕ) := [[],[11,0,0,0,0,0],[10,0,0,0,0,0,0],[9,0,1,0,0,0],[6,0,0,1,0,0,1,0,0,2,1,0],[1,0,0,0,0,0,3,0,0,0,0,0,0,0,0],[9],[12,0,0,0],[8,0,0,4,0,0,1,0,0,0,0,0],[12,0,0,0,0,0,0,0,0],[14,0,1,0,0],[17,2]]
+private theorem geom8 : SqPack.T5.Cell19.NineGeometry.S92d81f8543999c21.fees.valid 0 (1/128) r8 = true := by rw [panel_eq (a := r8) (b := SqPack.T5.Cell19.NineGeometry.S92d81f8543999c21.region) (by decide +kernel)]; exact SqPack.T5.Cell19.NineGeometry.S92d81f8543999c21.valid
+private theorem cents8 : SqPack.T5.Cell19.NineGeometry.S92d81f8543999c21.fees.pass 30 54 (select hg8 hw) (select vg8 vw) = true := by decide +kernel
+private theorem g8 : At table 30 54 0 (1/128) r8 := windowAt SqPack.T5.Layer19.same 30 54 hx vy (by decide +kernel) (by decide +kernel) geom8 hg8 vg8 cents8
+private theorem f8 : Paid table 19 30 54 .right .right 0 (1/128) := fit (wall := (16255/16384)) (by decide +kernel) (by decide +kernel) g8
+theorem paidCell : Cell table 19 30 54 0 (1/128) := by
+  apply SqPack.T5.FittedPhase.cell
+  intro horizontal vertical
+  cases horizontal <;> cases vertical
+  · exact f0
+  · exact f1
+  · exact f2
+  · exact f3
+  · exact f4
+  · exact f5
+  · exact f6
+  · exact f7
+  · exact f8
+#print axioms paidCell
+end SqPack.T5.Cell19.NineC30N54B0
