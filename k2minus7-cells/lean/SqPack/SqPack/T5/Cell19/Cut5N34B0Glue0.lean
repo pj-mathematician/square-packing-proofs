@@ -1,0 +1,139 @@
+import SqPack.T5.Cell19.Cut5N34B0Frame0
+import SqPack.T5.Cell19.Cut5N34B0Part2a
+import SqPack.T5.Cell19.Cut5N34B0Part2b
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaaaaaaaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaaaaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaaaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaaaaaba
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaaaaabb
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaaabaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaaabab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaaabb
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaabaaaaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaabaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaabaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaabaaba
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaabaabb
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaabab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaabbaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaabbab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaaabbb
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabaaaaaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabaaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabaaaba
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabaaabb
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaababaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aaababab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaababb
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabbaaaaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabbaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabbaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabbaaba
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabbaabb
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabbab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabbbaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabbbab
+import SqPack.T5.Cell19.Cut5N34B0Part5aaabbbb
+import SqPack.T5.Cell19.Cut5N34B0Part5aabaaaaaaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aabaaaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aabaaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aabaaaaba
+import SqPack.T5.Cell19.Cut5N34B0Part5aabaaaabb
+import SqPack.T5.Cell19.Cut5N34B0Part5aabaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aabaabaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aabaabab
+import SqPack.T5.Cell19.Cut5N34B0Part5aabaabb
+import SqPack.T5.Cell19.Cut5N34B0Part5aababaaaaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aababaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aababaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aababaaba
+import SqPack.T5.Cell19.Cut5N34B0Part5aababaabb
+import SqPack.T5.Cell19.Cut5N34B0Part5aababab
+import SqPack.T5.Cell19.Cut5N34B0Part5aababbaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aababbab
+import SqPack.T5.Cell19.Cut5N34B0Part5aababbb
+import SqPack.T5.Cell19.Cut5N34B0Part5aabbaaaaaaa
+import SqPack.T5.Cell19.Cut5N34B0Part5aabbaaaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aabbaaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aabbaaaab
+import SqPack.T5.Cell19.Cut5N34B0Part5aabbaaaba
+import SqPack.T5.Cell19.Cut5N34B0Part5aabbaaabb
+import SqPack.T5.Cell19.TickCuts
+import SqPack.T5.Layer19.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell19.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell19.Cut5N34B0
+theorem f2 : Paid table 19 5 34 .left .right 0 (1/128) := SqPack.T5.FittedPhase.time f2a f2b
+theorem g5aaaaaaaaa : At table 5 34 0 (1/131072) r5aaaaaaaaa := cutX (region := r5aaaaaaaaa) g5aaaaaaaaaa g5aaaaaaaaab
+theorem g5aaaaaaaa : At table 5 34 0 (1/131072) r5aaaaaaaa := cutY (region := r5aaaaaaaa) g5aaaaaaaaa g5aaaaaaaab
+theorem g5aaaaaaab : At table 5 34 0 (1/131072) r5aaaaaaab := cutY (region := r5aaaaaaab) g5aaaaaaaba g5aaaaaaabb
+theorem g5aaaaaaa : At table 5 34 0 (1/131072) r5aaaaaaa := cutX (region := r5aaaaaaa) g5aaaaaaaa g5aaaaaaab
+theorem g5aaaaaa : At table 5 34 0 (1/131072) r5aaaaaa := cutY (region := r5aaaaaa) g5aaaaaaa g5aaaaaab
+theorem g5aaaaaba : At table 5 34 0 (1/131072) r5aaaaaba := cutX (region := r5aaaaaba) g5aaaaabaa g5aaaaabab
+theorem g5aaaaab : At table 5 34 0 (1/131072) r5aaaaab := cutY (region := r5aaaaab) g5aaaaaba g5aaaaabb
+theorem g5aaaaa : At table 5 34 0 (1/131072) r5aaaaa := cutX (region := r5aaaaa) g5aaaaaa g5aaaaab
+theorem f5aaaaa : Paid table 19 5 34 .middle .right 0 (1/131072) := fit (wall := (262141/262144)) (by decide +kernel) (by decide +kernel) g5aaaaa
+theorem g5aaaabaaaa : At table 5 34 (1/131072) (1/65536) r5aaaabaaaa := cutX (region := r5aaaabaaaa) g5aaaabaaaaa g5aaaabaaaab
+theorem g5aaaabaaa : At table 5 34 (1/131072) (1/65536) r5aaaabaaa := cutY (region := r5aaaabaaa) g5aaaabaaaa g5aaaabaaab
+theorem g5aaaabaab : At table 5 34 (1/131072) (1/65536) r5aaaabaab := cutY (region := r5aaaabaab) g5aaaabaaba g5aaaabaabb
+theorem g5aaaabaa : At table 5 34 (1/131072) (1/65536) r5aaaabaa := cutX (region := r5aaaabaa) g5aaaabaaa g5aaaabaab
+theorem g5aaaaba : At table 5 34 (1/131072) (1/65536) r5aaaaba := cutY (region := r5aaaaba) g5aaaabaa g5aaaabab
+theorem g5aaaabba : At table 5 34 (1/131072) (1/65536) r5aaaabba := cutX (region := r5aaaabba) g5aaaabbaa g5aaaabbab
+theorem g5aaaabb : At table 5 34 (1/131072) (1/65536) r5aaaabb := cutY (region := r5aaaabb) g5aaaabba g5aaaabbb
+theorem g5aaaab : At table 5 34 (1/131072) (1/65536) r5aaaab := cutX (region := r5aaaab) g5aaaaba g5aaaabb
+theorem f5aaaab : Paid table 19 5 34 .middle .right (1/131072) (1/65536) := fit (wall := (262139/262144)) (by decide +kernel) (by decide +kernel) g5aaaab
+theorem f5aaaa : Paid table 19 5 34 .middle .right 0 (1/65536) := SqPack.T5.FittedPhase.time f5aaaaa f5aaaab
+theorem g5aaabaaaaa : At table 5 34 (1/65536) (3/131072) r5aaabaaaaa := cutX (region := r5aaabaaaaa) g5aaabaaaaaa g5aaabaaaaab
+theorem g5aaabaaaa : At table 5 34 (1/65536) (3/131072) r5aaabaaaa := cutY (region := r5aaabaaaa) g5aaabaaaaa g5aaabaaaab
+theorem g5aaabaaab : At table 5 34 (1/65536) (3/131072) r5aaabaaab := cutY (region := r5aaabaaab) g5aaabaaaba g5aaabaaabb
+theorem g5aaabaaa : At table 5 34 (1/65536) (3/131072) r5aaabaaa := cutX (region := r5aaabaaa) g5aaabaaaa g5aaabaaab
+theorem g5aaabaa : At table 5 34 (1/65536) (3/131072) r5aaabaa := cutY (region := r5aaabaa) g5aaabaaa g5aaabaab
+theorem g5aaababa : At table 5 34 (1/65536) (3/131072) r5aaababa := cutX (region := r5aaababa) g5aaababaa g5aaababab
+theorem g5aaabab : At table 5 34 (1/65536) (3/131072) r5aaabab := cutY (region := r5aaabab) g5aaababa g5aaababb
+theorem g5aaaba : At table 5 34 (1/65536) (3/131072) r5aaaba := cutX (region := r5aaaba) g5aaabaa g5aaabab
+theorem f5aaaba : Paid table 19 5 34 .middle .right (1/65536) (3/131072) := fit (wall := (262137/262144)) (by decide +kernel) (by decide +kernel) g5aaaba
+theorem g5aaabbaaaa : At table 5 34 (3/131072) (1/32768) r5aaabbaaaa := cutX (region := r5aaabbaaaa) g5aaabbaaaaa g5aaabbaaaab
+theorem g5aaabbaaa : At table 5 34 (3/131072) (1/32768) r5aaabbaaa := cutY (region := r5aaabbaaa) g5aaabbaaaa g5aaabbaaab
+theorem g5aaabbaab : At table 5 34 (3/131072) (1/32768) r5aaabbaab := cutY (region := r5aaabbaab) g5aaabbaaba g5aaabbaabb
+theorem g5aaabbaa : At table 5 34 (3/131072) (1/32768) r5aaabbaa := cutX (region := r5aaabbaa) g5aaabbaaa g5aaabbaab
+theorem g5aaabba : At table 5 34 (3/131072) (1/32768) r5aaabba := cutY (region := r5aaabba) g5aaabbaa g5aaabbab
+theorem g5aaabbba : At table 5 34 (3/131072) (1/32768) r5aaabbba := cutX (region := r5aaabbba) g5aaabbbaa g5aaabbbab
+theorem g5aaabbb : At table 5 34 (3/131072) (1/32768) r5aaabbb := cutY (region := r5aaabbb) g5aaabbba g5aaabbbb
+theorem g5aaabb : At table 5 34 (3/131072) (1/32768) r5aaabb := cutX (region := r5aaabb) g5aaabba g5aaabbb
+theorem f5aaabb : Paid table 19 5 34 .middle .right (3/131072) (1/32768) := fit (wall := (262135/262144)) (by decide +kernel) (by decide +kernel) g5aaabb
+theorem f5aaab : Paid table 19 5 34 .middle .right (1/65536) (1/32768) := SqPack.T5.FittedPhase.time f5aaaba f5aaabb
+theorem f5aaa : Paid table 19 5 34 .middle .right 0 (1/32768) := SqPack.T5.FittedPhase.time f5aaaa f5aaab
+theorem g5aabaaaaaa : At table 5 34 (1/32768) (5/131072) r5aabaaaaaa := cutX (region := r5aabaaaaaa) g5aabaaaaaaa g5aabaaaaaab
+theorem g5aabaaaaa : At table 5 34 (1/32768) (5/131072) r5aabaaaaa := cutY (region := r5aabaaaaa) g5aabaaaaaa g5aabaaaaab
+theorem g5aabaaaab : At table 5 34 (1/32768) (5/131072) r5aabaaaab := cutY (region := r5aabaaaab) g5aabaaaaba g5aabaaaabb
+theorem g5aabaaaa : At table 5 34 (1/32768) (5/131072) r5aabaaaa := cutX (region := r5aabaaaa) g5aabaaaaa g5aabaaaab
+theorem g5aabaaa : At table 5 34 (1/32768) (5/131072) r5aabaaa := cutY (region := r5aabaaa) g5aabaaaa g5aabaaab
+theorem g5aabaaba : At table 5 34 (1/32768) (5/131072) r5aabaaba := cutX (region := r5aabaaba) g5aabaabaa g5aabaabab
+theorem g5aabaab : At table 5 34 (1/32768) (5/131072) r5aabaab := cutY (region := r5aabaab) g5aabaaba g5aabaabb
+theorem g5aabaa : At table 5 34 (1/32768) (5/131072) r5aabaa := cutX (region := r5aabaa) g5aabaaa g5aabaab
+theorem f5aabaa : Paid table 19 5 34 .middle .right (1/32768) (5/131072) := fit (wall := (262133/262144)) (by decide +kernel) (by decide +kernel) g5aabaa
+theorem g5aababaaaa : At table 5 34 (5/131072) (3/65536) r5aababaaaa := cutX (region := r5aababaaaa) g5aababaaaaa g5aababaaaab
+theorem g5aababaaa : At table 5 34 (5/131072) (3/65536) r5aababaaa := cutY (region := r5aababaaa) g5aababaaaa g5aababaaab
+theorem g5aababaab : At table 5 34 (5/131072) (3/65536) r5aababaab := cutY (region := r5aababaab) g5aababaaba g5aababaabb
+theorem g5aababaa : At table 5 34 (5/131072) (3/65536) r5aababaa := cutX (region := r5aababaa) g5aababaaa g5aababaab
+theorem g5aababa : At table 5 34 (5/131072) (3/65536) r5aababa := cutY (region := r5aababa) g5aababaa g5aababab
+theorem g5aababba : At table 5 34 (5/131072) (3/65536) r5aababba := cutX (region := r5aababba) g5aababbaa g5aababbab
+theorem g5aababb : At table 5 34 (5/131072) (3/65536) r5aababb := cutY (region := r5aababb) g5aababba g5aababbb
+theorem g5aabab : At table 5 34 (5/131072) (3/65536) r5aabab := cutX (region := r5aabab) g5aababa g5aababb
+theorem f5aabab : Paid table 19 5 34 .middle .right (5/131072) (3/65536) := fit (wall := (262131/262144)) (by decide +kernel) (by decide +kernel) g5aabab
+theorem f5aaba : Paid table 19 5 34 .middle .right (1/32768) (3/65536) := SqPack.T5.FittedPhase.time f5aabaa f5aabab
+theorem g5aabbaaaaaa : At table 5 34 (3/65536) (7/131072) r5aabbaaaaaa := cutY (region := r5aabbaaaaaa) g5aabbaaaaaaa g5aabbaaaaaab
+theorem g5aabbaaaaa : At table 5 34 (3/65536) (7/131072) r5aabbaaaaa := cutX (region := r5aabbaaaaa) g5aabbaaaaaa g5aabbaaaaab
+theorem g5aabbaaaa : At table 5 34 (3/65536) (7/131072) r5aabbaaaa := cutY (region := r5aabbaaaa) g5aabbaaaaa g5aabbaaaab
+theorem g5aabbaaab : At table 5 34 (3/65536) (7/131072) r5aabbaaab := cutY (region := r5aabbaaab) g5aabbaaaba g5aabbaaabb
+theorem g5aabbaaa : At table 5 34 (3/65536) (7/131072) r5aabbaaa := cutX (region := r5aabbaaa) g5aabbaaaa g5aabbaaab
+#print axioms g5aabbaaa
+end SqPack.T5.Cell19.Cut5N34B0
