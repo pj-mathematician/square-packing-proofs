@@ -1,0 +1,1 @@
+STOCK CHECK PASS: literal last line CHECK PASS, BUILD rc=0, scan 0, 3 reports, each exactly on [propext, Classical.choice, Quot.sound] ['SqPack.isOptimal_354', 'SqPack.isOptimal_393', 'SqPack.isOptimal_434']

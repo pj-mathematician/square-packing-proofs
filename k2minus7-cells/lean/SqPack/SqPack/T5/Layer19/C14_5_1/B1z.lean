@@ -1,0 +1,14 @@
+import SqPack.T5.RunPrice
+import SqPack.T5.FittedPhase
+set_option linter.style.longLine false
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+set_option Elab.async false
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.R12Near SqPack.T2.D7Side18.Moving SqPack.T5.RunMass SqPack.T5.RunPrice
+namespace SqPack.T5.Layer19.C14_5_1.B1z
+noncomputable def hor : List (List GridLayer) := [[],[],[],[],[],[],[],[],[],[⟨9,14,3,16782711⟩],[⟨10,5,5,22304121⟩,⟨10,9,1,185701298⟩,⟨10,11,9,5535303⟩,⟨10,12,8,10756152⟩,⟨10,13,7,8691582⟩,⟨10,13,3,9888811⟩,⟨10,13,1,16175970⟩,⟨10,17,3,11489789⟩,⟨10,18,2,29135975⟩],[]]
+noncomputable def ver : List (List GridLayer) := [[],[⟨10,3,7,5353125⟩,⟨10,4,6,8813136⟩,⟨10,5,5,22304121⟩,⟨10,6,4,10165860⟩,⟨10,6,2,18009836⟩,⟨10,6,1,19863601⟩,⟨10,9,1,185701298⟩],[],[],[],[⟨14,9,1,22718358⟩],[],[],[],[],[],[]]
+noncomputable def region : Panel := (SqPack.T5.FittedPhase.panel 14 5 .left .middle (31713/32768))
+theorem bill : paidFast (1/128) (1/32) region (rational hor) (rational ver) = true := by decide +kernel
+#print axioms bill
+end SqPack.T5.Layer19.C14_5_1.B1z

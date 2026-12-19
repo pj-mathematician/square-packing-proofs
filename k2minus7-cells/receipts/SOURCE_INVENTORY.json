@@ -1,0 +1,12 @@
+{
+ "scope": "Offline physical sources and import graph; not a terminal or publication approval.",
+ "modules_scanned": 288964,
+ "closure": 283807,
+ "extra": 5157,
+ "bytes_scanned": 34027813211,
+ "selection": "e762add0596e4abeebe79a365506d816f1d21fbc8acb7265b37045aede260055",
+ "project_import_edges": 2259854,
+ "hits": [],
+ "cache": "work/r20_astra/source_cache",
+ "cache_complete": true
+}

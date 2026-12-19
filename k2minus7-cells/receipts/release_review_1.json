@@ -1,0 +1,53 @@
+{
+  "archive": "b42cf350f357f7e38355b8b35f7220b16ec528e8cf367191ba92f75f2bd7f324",
+  "facets": [
+    ".lake/build/lib/lean/SqPack/Audit.ilean",
+    ".lake/build/lib/lean/SqPack/Audit.ilean.hash",
+    ".lake/build/lib/lean/SqPack/Audit.olean",
+    ".lake/build/lib/lean/SqPack/Audit.olean.hash",
+    ".lake/build/lib/lean/SqPack/Audit.trace",
+    ".lake/build/ir/SqPack/Audit.c",
+    ".lake/build/ir/SqPack/Audit.c.hash",
+    ".lake/build/lib/lean/SqPack/T5/K2Minus7Cells.ilean",
+    ".lake/build/lib/lean/SqPack/T5/K2Minus7Cells.ilean.hash",
+    ".lake/build/lib/lean/SqPack/T5/K2Minus7Cells.olean",
+    ".lake/build/lib/lean/SqPack/T5/K2Minus7Cells.olean.hash",
+    ".lake/build/lib/lean/SqPack/T5/K2Minus7Cells.trace",
+    ".lake/build/ir/SqPack/T5/K2Minus7Cells.c",
+    ".lake/build/ir/SqPack/T5/K2Minus7Cells.c.hash",
+    ".lake/build/lib/lean/SqPack.olean",
+    ".lake/build/lib/lean/SqPack.olean.hash",
+    ".lake/build/lib/lean/SqPack.ilean",
+    ".lake/build/lib/lean/SqPack.ilean.hash",
+    ".lake/build/lib/lean/SqPack.trace",
+    ".lake/build/ir/SqPack.c",
+    ".lake/build/ir/SqPack.c.hash"
+  ],
+  "main": "5692d31a7e8571e867aac9d7b24017599dacdc1ebf2c5d925a7bc3eed2f02d2b",
+  "prior": "f9a383f0ff502b488486707b59e6f541bb946841f54e0aa40a0aa9fcd4b36079",
+  "project_import_fields": 10,
+  "reports": [
+    "'SqPack.isOptimal_354' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SqPack.isOptimal_393' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SqPack.isOptimal_434' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "seal": "16961df501f748cfbc2781da4ec82d9217e7e1d2861a43554df1779a3a72fb4e",
+  "service": "SFM3-20261218-210248-977-0",
+  "source_manifest": "4eaf8a11789aeea56c3f25438530850d211eb2b285cd636cca3bf68d1d51aeb8",
+  "stages": [
+    "release kit",
+    "mounted origins",
+    "source scan",
+    "installed facets",
+    "endpoints up to date",
+    "build",
+    "stock check",
+    "stock reading",
+    "canonical parent",
+    "output gate",
+    "root module"
+  ],
+  "status": "Completed",
+  "stock": "c90943e976fe5222f0a50adf38e091cf543b458f23ba8d68d78f553dd0fb002e",
+  "verdict": "Team 1 terminal review PASS for this triple only; no posting or Team 5 signoff implied."
+}

@@ -1,0 +1,18 @@
+{
+  "theorems": [
+    "'SqPack.isOptimal_354' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SqPack.isOptimal_393' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SqPack.isOptimal_434' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "service": "SFM3-20261218-210248-977-0 Completed 2026-12-18T22:32:40Z",
+  "input_manifest": "4eaf8a11789aeea56c3f25438530850d211eb2b285cd636cca3bf68d1d51aeb8",
+  "returned_seal": "16961df501f748cfbc2781da4ec82d9217e7e1d2861a43554df1779a3a72fb4e",
+  "raw_stock": "c90943e976fe5222f0a50adf38e091cf543b458f23ba8d68d78f553dd0fb002e",
+  "raw_main": "5692d31a7e8571e867aac9d7b24017599dacdc1ebf2c5d925a7bc3eed2f02d2b",
+  "released_sources": 283807,
+  "project_parent_selection": "e762add0596e4abeebe79a365506d816f1d21fbc8acb7265b37045aede260055",
+  "map_limit": 262144,
+  "max_maps_sampled": 171950,
+  "max_pss_kib_sampled": 248751768,
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+}

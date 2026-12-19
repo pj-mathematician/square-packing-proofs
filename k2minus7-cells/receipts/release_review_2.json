@@ -1,0 +1,30 @@
+{
+ "scope": "T5 TERMINAL JOINT RELEASE PASS for the named triple only; team 1 release authority and packaging remain separate.",
+ "service": "SFM3-20261218-210248-977-0 Completed 2026-12-18T22:32:40Z",
+ "manifest": "4eaf8a11789aeea56c3f25438530850d211eb2b285cd636cca3bf68d1d51aeb8",
+ "retained": "16961df501f748cfbc2781da4ec82d9217e7e1d2861a43554df1779a3a72fb4e",
+ "inputs": "2fe6c745e95db598a6c336cc12822afa4ddef019fbb016a4072038025f0eb348",
+ "sources": {
+  "SqPack": "4a32a3931dc94d1eeeccda787a2ba5823ea6abe81a0abd66168306b209bdcf33",
+  "SqPack.Audit": "2856ebba66b3ea8d4db3e6a61197b1725f166c254a6ec283c55713364b2f4c3d",
+  "SqPack.T5.K2Minus7Cells": "a9482fa6eab473114460485412c93e68818c2bb1d86b0346c100b1113f08ffa8"
+ },
+ "original_endpoints": [
+  "SqPack.T5.Cell19.Tail140760eb34bd.Endpoint",
+  "SqPack.T5.Cell20.Front11x2b3953bff80c.Endpoint",
+  "SqPack.T5.Cell21.Front11xbfbfd48b8e5a.Endpoint"
+ ],
+ "field_count": 10,
+ "reports": [
+  "'SqPack.isOptimal_354' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'SqPack.isOptimal_393' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'SqPack.isOptimal_434' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ ],
+ "main": "5692d31a7e8571e867aac9d7b24017599dacdc1ebf2c5d925a7bc3eed2f02d2b",
+ "stock": "c90943e976fe5222f0a50adf38e091cf543b458f23ba8d68d78f553dd0fb002e",
+ "fresh": "b42cf350f357f7e38355b8b35f7220b16ec528e8cf367191ba92f75f2bd7f324",
+ "map_limit": 262144,
+ "max_maps_sampled": 171950,
+ "max_pss_kib_sampled": 248751768,
+ "stock_last": "CHECK PASS"
+}
