@@ -1,0 +1,216 @@
+import SqPack.T2.WindowSelect
+import SqPack.T2.FlatPieces
+import SqPack.T5.Cell21.Regional
+set_option linter.style.longLine false
+set_option Elab.async false
+namespace SqPack.T5.F21m.R_16_36_1
+
+open SqPack.Funded.Tree (Box Lines split)
+open SqPack.T2 SqPack.T2.LineTree
+
+noncomputable def hGaps : List ℕ := [4, 0, 3, 3, 5, 0, 0, 0, 0, 4, 2, 0, 0, 0, 0, 6, 0, 0, 0, 7, 1, 0, 0, 0, 0, 6, 0, 0, 0, 4, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 2, 0, 0, 11]
+noncomputable def vGaps : List ℕ := [8, 4, 3, 1, 7, 0, 1, 10, 2, 2, 0, 1, 0, 2, 0, 4, 0, 0, 2, 2, 0, 0, 0, 0, 4, 1, 0, 0, 2, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 2]
+noncomputable def hs : Lines := [(16777216, [(7340032, 7864320, 8124420)]), (16777216, [(7864320, 8388608, 17085920)]), (16777216, [(9961472, 10485760, 132320280)]), (17301504, [(5767168, 6291456, 7162340)]), (17301504, [(8912896, 9437184, 20686030)]), (17301504, [(9437184, 9961472, 57131780)]), (17301504, [(9961472, 10485760, 145282880)]), (17301504, [(10485760, 11010048, 4504570)]), (17301504, [(11010048, 11534336, 23734730)]), (17825792, [(7340032, 7864320, 42046070)]), (17825792, [(8912896, 9437184, 106088610)]), (17825792, [(9437184, 9961472, 14833640)]), (17825792, [(9961472, 10485760, 13005040)]), (17825792, [(10485760, 11010048, 1451430)]), (17825792, [(11010048, 11534336, 4676710)]), (18350080, [(8388608, 8912896, 145789860)]), (18350080, [(8912896, 9437184, 6856510)]), (18350080, [(9437184, 9961472, 154606050)]), (18350080, [(9961472, 10485760, 59882880)]), (18874368, [(7864320, 8388608, 930640)]), (18874368, [(8912896, 9437184, 139023850)]), (18874368, [(9437184, 9961472, 40979880)]), (18874368, [(9961472, 10485760, 33800500)]), (18874368, [(10485760, 11010048, 12134740)]), (18874368, [(11010048, 11534336, 12680340)]), (19398656, [(8388608, 8912896, 128071200)]), (19398656, [(8912896, 9437184, 29978290)]), (19398656, [(9437184, 9961472, 36671250)]), (19398656, [(9961472, 10485760, 239708850)]), (19922944, [(6291456, 6815744, 11003800)]), (19922944, [(6815744, 7340032, 14971340)]), (19922944, [(7864320, 8388608, 131531200)]), (19922944, [(8388608, 8912896, 5285430)]), (19922944, [(8912896, 9437184, 45591540)]), (19922944, [(9437184, 9961472, 35339490)]), (19922944, [(9961472, 10485760, 82569190)]), (19922944, [(10485760, 11010048, 26648790)]), (19922944, [(11010048, 11534336, 16202630)]), (20447232, [(5767168, 6291456, 9231100)]), (20447232, [(6291456, 6815744, 24072670)]), (20447232, [(6815744, 7340032, 38873200)]), (20447232, [(7340032, 7864320, 37190780)]), (20447232, [(8388608, 8912896, 719320)]), (20447232, [(8912896, 9437184, 13892450)]), (20447232, [(9437184, 9961472, 64580390)]), (20447232, [(9961472, 10485760, 81257570)]), (20447232, [(10485760, 11010048, 6293160)]), (20971520, [(5242880, 5767168, 19552170)]), (20971520, [(5767168, 6291456, 82258370)]), (20971520, [(6291456, 6815744, 154506070)]), (20971520, [(6815744, 7340032, 325818330)]), (20971520, [(7340032, 7864320, 467695730)]), (20971520, [(7864320, 8388608, 349316970)]), (20971520, [(8388608, 8912896, 283314020)]), (20971520, [(8912896, 9437184, 339066110)]), (20971520, [(9437184, 9961472, 383006350)]), (20971520, [(9961472, 10485760, 393597390)]), (20971520, [(10485760, 11010048, 22650300)]), (20971520, [(11010048, 11534336, 112887870)]), (21495808, [(7340032, 7864320, 3842080)]), (21495808, [(8912896, 9437184, 1861200)]), (21495808, [(9437184, 9961472, 1935740)]), (21495808, [(9961472, 10485760, 68861420)]), (22020096, [(9961472, 10485760, 131933930)])]
+noncomputable def vs : Lines := [(5767168, [(20447232, 20971520, 7558420)]), (6291456, [(17301504, 17825792, 448280)]), (6291456, [(19398656, 19922944, 1042150)]), (6291456, [(20447232, 20971520, 16437080)]), (6815744, [(18874368, 19398656, 34413070)]), (6815744, [(19398656, 19922944, 54624470)]), (6815744, [(20447232, 20971520, 62767220)]), (7340032, [(20447232, 20971520, 127700850)]), (7864320, [(16252928, 16777216, 19218670)]), (7864320, [(17825792, 18350080, 3373900)]), (7864320, [(18350080, 18874368, 2993140)]), (7864320, [(19398656, 19922944, 2397690)]), (7864320, [(19922944, 20447232, 165734090)]), (7864320, [(21495808, 22020096, 85855030)]), (8388608, [(16252928, 16777216, 31616050)]), (8388608, [(18874368, 19398656, 2664940)]), (8388608, [(19398656, 19922944, 164075780)]), (8388608, [(19922944, 20447232, 12196400)]), (8388608, [(21495808, 22020096, 186470)]), (8912896, [(17301504, 17825792, 153728810)]), (8912896, [(17825792, 18350080, 90400990)]), (8912896, [(18350080, 18874368, 59827680)]), (8912896, [(18874368, 19398656, 488950770)]), (8912896, [(19398656, 19922944, 579000)]), (9437184, [(16252928, 16777216, 15015720)]), (9437184, [(17301504, 17825792, 93100960)]), (9437184, [(17825792, 18350080, 241719220)]), (9437184, [(18350080, 18874368, 347049850)]), (9437184, [(19922944, 20447232, 58006870)]), (9437184, [(20447232, 20971520, 1153860)]), (9437184, [(21495808, 22020096, 51249730)]), (9961472, [(16252928, 16777216, 32843760)]), (9961472, [(16777216, 17301504, 59935010)]), (9961472, [(17301504, 17825792, 96371630)]), (9961472, [(17825792, 18350080, 41901550)]), (9961472, [(18350080, 18874368, 37103810)]), (9961472, [(19398656, 19922944, 44257560)]), (9961472, [(19922944, 20447232, 50219040)]), (9961472, [(20447232, 20971520, 130238450)]), (9961472, [(20971520, 21495808, 54195010)]), (9961472, [(21495808, 22020096, 63223180)]), (10485760, [(16252928, 16777216, 156168100)]), (10485760, [(16777216, 17301504, 202683520)]), (10485760, [(17301504, 17825792, 218172190)]), (10485760, [(17825792, 18350080, 321577990)]), (10485760, [(18350080, 18874368, 336992220)]), (10485760, [(18874368, 19398656, 323171310)]), (10485760, [(19398656, 19922944, 246495490)]), (10485760, [(19922944, 20447232, 156749100)]), (10485760, [(20447232, 20971520, 130225020)]), (10485760, [(20971520, 21495808, 62343460)]), (10485760, [(21495808, 22020096, 119740440)]), (11010048, [(17301504, 17825792, 1904570)]), (11010048, [(17825792, 18350080, 2645610)]), (11010048, [(18350080, 18874368, 4787530)]), (11010048, [(18874368, 19398656, 8818300)]), (11010048, [(20447232, 20971520, 22917910)])]
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem hs_eq : hs = SqPack.T2.WindowSelect.select SqPack.T5.Cell21.Literal.table 32 11 10 12 hGaps := by decide +kernel
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem vs_eq : vs = SqPack.T2.WindowSelect.select SqPack.T5.Cell21.Literal.table 11 11 31 11 vGaps := by decide +kernel
+theorem hsPart : BoardPart SqPack.T5.Cell21.Literal.table hs := by rw [hs_eq]; apply SqPack.T2.WindowSelect.select_part
+theorem vsPart : BoardPart SqPack.T5.Cell21.Literal.table vs := by rw [vs_eq]; apply SqPack.T2.WindowSelect.select_part
+
+noncomputable def box0 : Box := ⟨8388608,8650752,18874368,19136512,131072,524288⟩
+noncomputable def cert0 : PieceCert := ⟨[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3],
+  [3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
+  "XLL"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok0 : PieceCert.flat 21 hs vs cert0 box0 = true := by decide +kernel
+theorem good0 : RootGood SqPack.T5.Cell21.Literal.table 21 box0 := PieceCert.flat_good hsPart vsPart cert0 box0 ok0
+
+noncomputable def box1 : Box := ⟨8388608,8519680,19136512,19267584,131072,524288⟩
+noncomputable def cert1 : PieceCert := ⟨[0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4],
+  [3, 0, 0, 0, 0, 0, 3, 0, 0, 1, 0, 1, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3],
+  "L"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok1 : PieceCert.flat 21 hs vs cert1 box1 = true := by decide +kernel
+theorem good1 : RootGood SqPack.T5.Cell21.Literal.table 21 box1 := PieceCert.flat_good hsPart vsPart cert1 box1 ok1
+
+noncomputable def box2 : Box := ⟨8388608,8454144,19267584,19333120,131072,327680⟩
+noncomputable def cert2 : PieceCert := ⟨[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0],
+  [3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "L"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok2 : PieceCert.flat 21 hs vs cert2 box2 = true := by decide +kernel
+theorem good2 : RootGood SqPack.T5.Cell21.Literal.table 21 box2 := PieceCert.flat_good hsPart vsPart cert2 box2 ok2
+
+noncomputable def box3 : Box := ⟨8388608,8421376,19333120,19365888,131072,229376⟩
+noncomputable def cert3 : PieceCert := ⟨[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0],
+  [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "TXYLLYLTLXLLXYLTLLYLTLL"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok3 : PieceCert.flat 21 hs vs cert3 box3 = true := by decide +kernel
+theorem good3 : RootGood SqPack.T5.Cell21.Literal.table 21 box3 := PieceCert.flat_good hsPart vsPart cert3 box3 ok3
+
+noncomputable def box4 : Box := ⟨8388608,8421376,19365888,19398656,131072,229376⟩
+noncomputable def cert4 : PieceCert := ⟨[0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0],
+  [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "TXYTXYLLYLLLLYTLLLL"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok4 : PieceCert.flat 21 hs vs cert4 box4 = true := by decide +kernel
+theorem good4 : RootGood SqPack.T5.Cell21.Literal.table 21 box4 := PieceCert.flat_good hsPart vsPart cert4 box4 ok4
+
+noncomputable def box5 : Box := ⟨8388608,8421376,19333120,19398656,131072,229376⟩
+theorem cut5 : split 'Y' box5 = some (box3, box4) := by decide +kernel
+theorem good5 : RootGood SqPack.T5.Cell21.Literal.table 21 box5 := RootGood.of_split cut5 good3 good4
+
+noncomputable def box6 : Box := ⟨8421376,8454144,19333120,19398656,131072,229376⟩
+noncomputable def cert6 : PieceCert := ⟨[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+  [3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0],
+  "YTLXYLLYLLTLL"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok6 : PieceCert.flat 21 hs vs cert6 box6 = true := by decide +kernel
+theorem good6 : RootGood SqPack.T5.Cell21.Literal.table 21 box6 := PieceCert.flat_good hsPart vsPart cert6 box6 ok6
+
+noncomputable def box7 : Box := ⟨8388608,8454144,19333120,19398656,131072,229376⟩
+theorem cut7 : split 'X' box7 = some (box5, box6) := by decide +kernel
+theorem good7 : RootGood SqPack.T5.Cell21.Literal.table 21 box7 := RootGood.of_split cut7 good5 good6
+
+noncomputable def box8 : Box := ⟨8388608,8454144,19333120,19398656,229376,327680⟩
+noncomputable def cert8 : PieceCert := ⟨[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 0],
+  [0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0],
+  "XYTXYLLYLLLLYTXYTLLLLLL"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok8 : PieceCert.flat 21 hs vs cert8 box8 = true := by decide +kernel
+theorem good8 : RootGood SqPack.T5.Cell21.Literal.table 21 box8 := PieceCert.flat_good hsPart vsPart cert8 box8 ok8
+
+noncomputable def box9 : Box := ⟨8388608,8454144,19333120,19398656,131072,327680⟩
+theorem cut9 : split 'T' box9 = some (box7, box8) := by decide +kernel
+theorem good9 : RootGood SqPack.T5.Cell21.Literal.table 21 box9 := RootGood.of_split cut9 good7 good8
+
+noncomputable def box10 : Box := ⟨8388608,8454144,19267584,19398656,131072,327680⟩
+theorem cut10 : split 'Y' box10 = some (box2, box9) := by decide +kernel
+theorem good10 : RootGood SqPack.T5.Cell21.Literal.table 21 box10 := RootGood.of_split cut10 good2 good9
+
+noncomputable def box11 : Box := ⟨8454144,8519680,19267584,19398656,131072,327680⟩
+noncomputable def cert11 : PieceCert := ⟨[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  [3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "YLTLXYTLLLYTLLL"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok11 : PieceCert.flat 21 hs vs cert11 box11 = true := by decide +kernel
+theorem good11 : RootGood SqPack.T5.Cell21.Literal.table 21 box11 := PieceCert.flat_good hsPart vsPart cert11 box11 ok11
+
+noncomputable def box12 : Box := ⟨8388608,8519680,19267584,19398656,131072,327680⟩
+theorem cut12 : split 'X' box12 = some (box10, box11) := by decide +kernel
+theorem good12 : RootGood SqPack.T5.Cell21.Literal.table 21 box12 := RootGood.of_split cut12 good10 good11
+
+noncomputable def box13 : Box := ⟨8388608,8454144,19267584,19398656,327680,524288⟩
+noncomputable def cert13 : PieceCert := ⟨[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0],
+  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "YTXYLLYLLLL"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok13 : PieceCert.flat 21 hs vs cert13 box13 = true := by decide +kernel
+theorem good13 : RootGood SqPack.T5.Cell21.Literal.table 21 box13 := PieceCert.flat_good hsPart vsPart cert13 box13 ok13
+
+noncomputable def box14 : Box := ⟨8454144,8519680,19267584,19398656,327680,524288⟩
+noncomputable def cert14 : PieceCert := ⟨[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 0],
+  [3, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0],
+  "YTXYLTLLYLTLLXYLLYLLL"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok14 : PieceCert.flat 21 hs vs cert14 box14 = true := by decide +kernel
+theorem good14 : RootGood SqPack.T5.Cell21.Literal.table 21 box14 := PieceCert.flat_good hsPart vsPart cert14 box14 ok14
+
+noncomputable def box15 : Box := ⟨8388608,8519680,19267584,19398656,327680,524288⟩
+theorem cut15 : split 'X' box15 = some (box13, box14) := by decide +kernel
+theorem good15 : RootGood SqPack.T5.Cell21.Literal.table 21 box15 := RootGood.of_split cut15 good13 good14
+
+noncomputable def box16 : Box := ⟨8388608,8519680,19267584,19398656,131072,524288⟩
+theorem cut16 : split 'T' box16 = some (box12, box15) := by decide +kernel
+theorem good16 : RootGood SqPack.T5.Cell21.Literal.table 21 box16 := RootGood.of_split cut16 good12 good15
+
+noncomputable def box17 : Box := ⟨8388608,8519680,19136512,19398656,131072,524288⟩
+theorem cut17 : split 'Y' box17 = some (box1, box16) := by decide +kernel
+theorem good17 : RootGood SqPack.T5.Cell21.Literal.table 21 box17 := RootGood.of_split cut17 good1 good16
+
+noncomputable def box18 : Box := ⟨8519680,8650752,19136512,19267584,131072,524288⟩
+noncomputable def cert18 : PieceCert := ⟨[1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 2, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 1, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3],
+  [3, 0, 0, 0, 0, 0, 3, 0, 0, 1, 0, 1, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0],
+  "L"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok18 : PieceCert.flat 21 hs vs cert18 box18 = true := by decide +kernel
+theorem good18 : RootGood SqPack.T5.Cell21.Literal.table 21 box18 := PieceCert.flat_good hsPart vsPart cert18 box18 ok18
+
+noncomputable def box19 : Box := ⟨8519680,8650752,19267584,19398656,131072,327680⟩
+noncomputable def cert19 : PieceCert := ⟨[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  [2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "XYLLYLL"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok19 : PieceCert.flat 21 hs vs cert19 box19 = true := by decide +kernel
+theorem good19 : RootGood SqPack.T5.Cell21.Literal.table 21 box19 := PieceCert.flat_good hsPart vsPart cert19 box19 ok19
+
+noncomputable def box20 : Box := ⟨8519680,8650752,19267584,19398656,327680,524288⟩
+noncomputable def cert20 : PieceCert := ⟨[0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "XYTXYLLLXYLLYLLLYTLXYLLYLLL"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok20 : PieceCert.flat 21 hs vs cert20 box20 = true := by decide +kernel
+theorem good20 : RootGood SqPack.T5.Cell21.Literal.table 21 box20 := PieceCert.flat_good hsPart vsPart cert20 box20 ok20
+
+noncomputable def box21 : Box := ⟨8519680,8650752,19267584,19398656,131072,524288⟩
+theorem cut21 : split 'T' box21 = some (box19, box20) := by decide +kernel
+theorem good21 : RootGood SqPack.T5.Cell21.Literal.table 21 box21 := RootGood.of_split cut21 good19 good20
+
+noncomputable def box22 : Box := ⟨8519680,8650752,19136512,19398656,131072,524288⟩
+theorem cut22 : split 'Y' box22 = some (box18, box21) := by decide +kernel
+theorem good22 : RootGood SqPack.T5.Cell21.Literal.table 21 box22 := RootGood.of_split cut22 good18 good21
+
+noncomputable def box23 : Box := ⟨8388608,8650752,19136512,19398656,131072,524288⟩
+theorem cut23 : split 'X' box23 = some (box17, box22) := by decide +kernel
+theorem good23 : RootGood SqPack.T5.Cell21.Literal.table 21 box23 := RootGood.of_split cut23 good17 good22
+
+noncomputable def box24 : Box := ⟨8388608,8650752,18874368,19398656,131072,524288⟩
+theorem cut24 : split 'Y' box24 = some (box0, box23) := by decide +kernel
+theorem good24 : RootGood SqPack.T5.Cell21.Literal.table 21 box24 := RootGood.of_split cut24 good0 good23
+
+noncomputable def box25 : Box := ⟨8650752,8912896,18874368,19398656,131072,524288⟩
+noncomputable def cert25 : PieceCert := ⟨[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "YLXYLTLXYTLXYLLLLLYLL"⟩
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 1000000 in
+theorem ok25 : PieceCert.flat 21 hs vs cert25 box25 = true := by decide +kernel
+theorem good25 : RootGood SqPack.T5.Cell21.Literal.table 21 box25 := PieceCert.flat_good hsPart vsPart cert25 box25 ok25
+
+noncomputable def box26 : Box := ⟨8388608,8912896,18874368,19398656,131072,524288⟩
+theorem cut26 : split 'X' box26 = some (box24, box25) := by decide +kernel
+theorem good26 : RootGood SqPack.T5.Cell21.Literal.table 21 box26 := RootGood.of_split cut26 good24 good25
+
+theorem top : box26 = rootBox 16 36 131072 524288 := by decide +kernel
+
+theorem good : RootGood SqPack.T5.Cell21.Literal.table 21 (rootBox 16 36 131072 524288) := top ▸ good26
+
+#print axioms good
+
+end SqPack.T5.F21m.R_16_36_1
+
+open SqPack.T5.Cell21.Regional
+namespace SqPack.T5.F21m.Q_16_36_1
+def rows : List Address := [(16,36,131072,524288)]
+theorem paid : Paid rows := consPaid R_16_36_1.good (nilPaid)
+#print axioms paid
+end SqPack.T5.F21m.Q_16_36_1
