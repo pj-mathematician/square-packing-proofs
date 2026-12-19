@@ -1,0 +1,83 @@
+import SqPack.T5.Cell19.PanelEq
+import SqPack.T5.Cell21.Alt5N24B0Frame0
+import SqPack.T5.Cell21.Alt5N24B0Part5aaaaa
+import SqPack.T5.Cell21.Alt5N24B0Part5aaaab
+import SqPack.T5.Cell21.Alt5N24B0Part5aaaba
+import SqPack.T5.Cell21.Alt5N24B0Part5aaabb
+import SqPack.T5.Cell21.Alt5N24B0Part5aabaa
+import SqPack.T5.Cell21.Alt5N24B0Part5aabab
+import SqPack.T5.Cell21.Alt5N24B0Part5aabba
+import SqPack.T5.Cell21.Alt5N24B0Part5aabbb
+import SqPack.T5.Cell21.Alt5N24B0Part5abaaa
+import SqPack.T5.Cell21.Alt5N24B0Part5abaab
+import SqPack.T5.Cell21.Alt5N24B0Part5ababa
+import SqPack.T5.Cell21.Alt5N24B0Part5ababb
+import SqPack.T5.Cell21.Alt5N24B0Part5abbaa
+import SqPack.T5.Cell21.Alt5N24B0Part5abbab
+import SqPack.T5.Cell21.Alt5N24B0Part5abbba
+import SqPack.T5.Cell21.Alt5N24B0Part5abbbb
+import SqPack.T5.Cell21.Alt5N24B0Part5baaaa
+import SqPack.T5.Cell21.Alt5N24B0Part5baaab
+import SqPack.T5.Cell21.Alt5N24B0Part5baaba
+import SqPack.T5.Cell21.Alt5N24B0Part5baabb
+import SqPack.T5.Cell21.Alt5N24B0Part5babaa
+import SqPack.T5.Cell21.Alt5N24B0Part5babab
+import SqPack.T5.Cell21.Alt5N24B0Part5babba
+import SqPack.T5.Cell21.Alt5N24B0Part5babbb
+import SqPack.T5.Cell21.Alt5N24B0Part5bbaaa
+import SqPack.T5.Cell21.Alt5N24B0Part5bbaab
+import SqPack.T5.Cell21.Alt5N24B0Part5bbab
+import SqPack.T5.Cell21.Alt5N24B0Part5bbba
+import SqPack.T5.Cell21.Alt5N24B0Part5bbbb
+import SqPack.T5.Cell21.Runs10.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell21.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell21.Alt5N24B0
+theorem g5aaaa : At table 5 24 0 (1/65536) r5aaaa := cutX (region := r5aaaa) g5aaaaa g5aaaab
+theorem f5aaaa : Paid table 21 5 24 .middle .right 0 (1/65536) := fit (wall := (262139/262144)) (by decide +kernel) (by decide +kernel) g5aaaa
+theorem g5aaab : At table 5 24 (1/65536) (1/32768) r5aaab := cutX (region := r5aaab) g5aaaba g5aaabb
+theorem f5aaab : Paid table 21 5 24 .middle .right (1/65536) (1/32768) := fit (wall := (262135/262144)) (by decide +kernel) (by decide +kernel) g5aaab
+theorem f5aaa : Paid table 21 5 24 .middle .right 0 (1/32768) := SqPack.T5.FittedPhase.time f5aaaa f5aaab
+theorem g5aaba : At table 5 24 (1/32768) (3/65536) r5aaba := cutX (region := r5aaba) g5aabaa g5aabab
+theorem f5aaba : Paid table 21 5 24 .middle .right (1/32768) (3/65536) := fit (wall := (262131/262144)) (by decide +kernel) (by decide +kernel) g5aaba
+theorem g5aabb : At table 5 24 (3/65536) (1/16384) r5aabb := cutX (region := r5aabb) g5aabba g5aabbb
+theorem f5aabb : Paid table 21 5 24 .middle .right (3/65536) (1/16384) := fit (wall := (262127/262144)) (by decide +kernel) (by decide +kernel) g5aabb
+theorem f5aab : Paid table 21 5 24 .middle .right (1/32768) (1/16384) := SqPack.T5.FittedPhase.time f5aaba f5aabb
+theorem f5aa : Paid table 21 5 24 .middle .right 0 (1/16384) := SqPack.T5.FittedPhase.time f5aaa f5aab
+theorem g5abaa : At table 5 24 (1/16384) (3/32768) r5abaa := cutX (region := r5abaa) g5abaaa g5abaab
+theorem f5abaa : Paid table 21 5 24 .middle .right (1/16384) (3/32768) := fit (wall := (262119/262144)) (by decide +kernel) (by decide +kernel) g5abaa
+theorem g5abab : At table 5 24 (3/32768) (1/8192) r5abab := cutX (region := r5abab) g5ababa g5ababb
+theorem f5abab : Paid table 21 5 24 .middle .right (3/32768) (1/8192) := fit (wall := (262111/262144)) (by decide +kernel) (by decide +kernel) g5abab
+theorem f5aba : Paid table 21 5 24 .middle .right (1/16384) (1/8192) := SqPack.T5.FittedPhase.time f5abaa f5abab
+theorem g5abba : At table 5 24 (1/8192) (3/16384) r5abba := cutX (region := r5abba) g5abbaa g5abbab
+theorem f5abba : Paid table 21 5 24 .middle .right (1/8192) (3/16384) := fit (wall := (262095/262144)) (by decide +kernel) (by decide +kernel) g5abba
+theorem g5abbb : At table 5 24 (3/16384) (1/4096) r5abbb := cutX (region := r5abbb) g5abbba g5abbbb
+theorem f5abbb : Paid table 21 5 24 .middle .right (3/16384) (1/4096) := fit (wall := (262079/262144)) (by decide +kernel) (by decide +kernel) g5abbb
+theorem f5abb : Paid table 21 5 24 .middle .right (1/8192) (1/4096) := SqPack.T5.FittedPhase.time f5abba f5abbb
+theorem f5ab : Paid table 21 5 24 .middle .right (1/16384) (1/4096) := SqPack.T5.FittedPhase.time f5aba f5abb
+theorem f5a : Paid table 21 5 24 .middle .right 0 (1/4096) := SqPack.T5.FittedPhase.time f5aa f5ab
+theorem g5baaa : At table 5 24 (1/4096) (3/8192) r5baaa := cutX (region := r5baaa) g5baaaa g5baaab
+theorem f5baaa : Paid table 21 5 24 .middle .right (1/4096) (3/8192) := fit (wall := (262047/262144)) (by decide +kernel) (by decide +kernel) g5baaa
+theorem g5baab : At table 5 24 (3/8192) (1/2048) r5baab := cutX (region := r5baab) g5baaba g5baabb
+theorem f5baab : Paid table 21 5 24 .middle .right (3/8192) (1/2048) := fit (wall := (262015/262144)) (by decide +kernel) (by decide +kernel) g5baab
+theorem f5baa : Paid table 21 5 24 .middle .right (1/4096) (1/2048) := SqPack.T5.FittedPhase.time f5baaa f5baab
+theorem g5baba : At table 5 24 (1/2048) (3/4096) r5baba := cutX (region := r5baba) g5babaa g5babab
+theorem f5baba : Paid table 21 5 24 .middle .right (1/2048) (3/4096) := fit (wall := (261951/262144)) (by decide +kernel) (by decide +kernel) g5baba
+theorem g5babb : At table 5 24 (3/4096) (1/1024) r5babb := cutX (region := r5babb) g5babba g5babbb
+theorem f5babb : Paid table 21 5 24 .middle .right (3/4096) (1/1024) := fit (wall := (261887/262144)) (by decide +kernel) (by decide +kernel) g5babb
+theorem f5bab : Paid table 21 5 24 .middle .right (1/2048) (1/1024) := SqPack.T5.FittedPhase.time f5baba f5babb
+theorem f5ba : Paid table 21 5 24 .middle .right (1/4096) (1/1024) := SqPack.T5.FittedPhase.time f5baa f5bab
+theorem g5bbaa : At table 5 24 (1/1024) (3/2048) r5bbaa := cutX (region := r5bbaa) g5bbaaa g5bbaab
+theorem f5bbaa : Paid table 21 5 24 .middle .right (1/1024) (3/2048) := fit (wall := (261759/262144)) (by decide +kernel) (by decide +kernel) g5bbaa
+theorem f5bba : Paid table 21 5 24 .middle .right (1/1024) (1/512) := SqPack.T5.FittedPhase.time f5bbaa f5bbab
+theorem f5bbb : Paid table 21 5 24 .middle .right (1/512) (1/128) := SqPack.T5.FittedPhase.time f5bbba f5bbbb
+theorem f5bb : Paid table 21 5 24 .middle .right (1/1024) (1/128) := SqPack.T5.FittedPhase.time f5bba f5bbb
+theorem f5b : Paid table 21 5 24 .middle .right (1/4096) (1/128) := SqPack.T5.FittedPhase.time f5ba f5bb
+theorem f5 : Paid table 21 5 24 .middle .right 0 (1/128) := SqPack.T5.FittedPhase.time f5a f5b
+#print axioms f5
+end SqPack.T5.Cell21.Alt5N24B0
