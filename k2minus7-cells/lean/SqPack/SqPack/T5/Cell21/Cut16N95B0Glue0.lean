@@ -1,0 +1,36 @@
+import SqPack.T5.Cell19.PanelEq
+import SqPack.T5.Cell21.Cut16N95B0Frame0
+import SqPack.T5.Cell21.Cut16N95B0Part3aaa
+import SqPack.T5.Cell21.Cut16N95B0Part3aab
+import SqPack.T5.Cell21.Cut16N95B0Part3aba
+import SqPack.T5.Cell21.Cut16N95B0Part3abb
+import SqPack.T5.Cell21.Cut16N95B0Part3baa
+import SqPack.T5.Cell21.Cut16N95B0Part3bab
+import SqPack.T5.Cell21.Cut16N95B0Part3bba
+import SqPack.T5.Cell21.Cut16N95B0Part3bbbaa
+import SqPack.T5.Cell21.Cut16N95B0Part3bbbab
+import SqPack.T5.Cell21.Cut16N95B0Part3bbbba
+import SqPack.T5.Cell21.Cut16N95B0Part3bbbbb
+import SqPack.T5.Cell21.Runs10.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell21.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell21.Cut16N95B0
+theorem f3aa : Paid table 21 16 95 .middle .left 0 (1/16384) := SqPack.T5.FittedPhase.time f3aaa f3aab
+theorem f3ab : Paid table 21 16 95 .middle .left (1/16384) (1/4096) := SqPack.T5.FittedPhase.time f3aba f3abb
+theorem f3a : Paid table 21 16 95 .middle .left 0 (1/4096) := SqPack.T5.FittedPhase.time f3aa f3ab
+theorem f3ba : Paid table 21 16 95 .middle .left (1/4096) (1/1024) := SqPack.T5.FittedPhase.time f3baa f3bab
+theorem g3bbba : At table 16 95 (1/512) (1/256) r3bbba := cutX (region := r3bbba) g3bbbaa g3bbbab
+theorem f3bbba : Paid table 21 16 95 .middle .left (1/512) (1/256) := fit (wall := (65279/65536)) (by decide +kernel) (by decide +kernel) g3bbba
+theorem g3bbbb : At table 16 95 (1/256) (1/128) r3bbbb := cutX (region := r3bbbb) g3bbbba g3bbbbb
+theorem f3bbbb : Paid table 21 16 95 .middle .left (1/256) (1/128) := fit (wall := (16255/16384)) (by decide +kernel) (by decide +kernel) g3bbbb
+theorem f3bbb : Paid table 21 16 95 .middle .left (1/512) (1/128) := SqPack.T5.FittedPhase.time f3bbba f3bbbb
+theorem f3bb : Paid table 21 16 95 .middle .left (1/1024) (1/128) := SqPack.T5.FittedPhase.time f3bba f3bbb
+theorem f3b : Paid table 21 16 95 .middle .left (1/4096) (1/128) := SqPack.T5.FittedPhase.time f3ba f3bb
+theorem f3 : Paid table 21 16 95 .middle .left 0 (1/128) := SqPack.T5.FittedPhase.time f3a f3b
+#print axioms f3
+end SqPack.T5.Cell21.Cut16N95B0

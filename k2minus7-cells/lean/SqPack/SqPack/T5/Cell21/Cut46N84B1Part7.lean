@@ -1,0 +1,47 @@
+import SqPack.T5.Geo12.P11129
+import SqPack.T5.Geo12.P11153
+import SqPack.T5.Geo12.P11154
+import SqPack.T5.Cell19.PanelEq
+import SqPack.T5.Cell21.Cut46N84B1Window
+import SqPack.T5.Cell21.Runs10.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell21.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell21.Cut46N84B1
+noncomputable def r7a : Panel := relative .right .middle 0 0
+noncomputable def r7aa : Panel := {r7a with xr := r7a.xl.mid r7a.xr}
+noncomputable def hg7aa : List (List ℕ) := [[],[1,0,0,0,0,0,0,0,0,0,0,0,0,0],[5,0,1,0,1],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,1],[2,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[1,3,0,0,0,0,0,0,0,0,0],[2,0,0,0,0,3,0,0,0,0,0,0,0,0],[2,0,2,0,0,0,0,0,0,0,0],[4,0,0,1,0,1,0,0,0,0,0,0,0,0,0],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,1,0,0,0,0,0,1],[]]
+noncomputable def vg7aa : List (List ℕ) := [[],[3,1,1,0,0,0,0,0,0,0,1],[3,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,0,0,0,0,0],[3,0,2,0,0,0,0,0,0,0,0,0,0,0],[8,0,0,0,0,0,0,0],[5,0,0,0,0,3,0,0,0,0,0,0,0,0],[3,0,1,0,0,0,0,0,0,0,0,0,0,0,1],[4,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[8,0,1,2,2,0,0,0,0],[8,0]]
+theorem geom7aa : SqPack.T5.Geo12.S574eb9d26c0bd857.fees.valid (1/128) (5/256) r7aa = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S574eb9d26c0bd857.valid
+theorem cents7aa : SqPack.T5.Geo12.S574eb9d26c0bd857.fees.pass 46 84 (select hg7aa hw) (select vg7aa vw) = true := by decide +kernel
+theorem g7aa : At table 46 84 (1/128) (5/256) r7aa := windowAt SqPack.T5.Cell21.Runs10.same 46 84 hx vy (by decide +kernel) (by decide +kernel) geom7aa hg7aa vg7aa cents7aa
+noncomputable def r7ab : Panel := {r7a with xl := r7a.xl.mid r7a.xr}
+noncomputable def hg7ab : List (List ℕ) := [[],[1,0,0,0,0,0,0,0,0,0,0,0,0,0],[6,1,0,1],[5,0,0,0,0,1,0,0,0,0,0,0,1],[2,0,0,0,0,0,0,0,4,1,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0,0,0],[2,0,0,0,4,0,0,0,0,0,0,0,0],[3,2,0,0,0,0,0,0,0,0],[4,0,2,0,1,0,0,0,0,0,0,0,0],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,1,0,1,0,0,1],[]]
+noncomputable def vg7ab : List (List ℕ) := [[],[3,4,0,0,0,0,0,0,1],[3,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,0,0,0,0,0],[3,0,2,0,0,0,0,0,0,0,0,0,0,0],[8,0,0,0,0,0,0,0],[6,0,0,0,4,0,0,0,0,0,0,0],[3,0,1,0,0,0,0,0,0,0,0,0,0,0,1],[5,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[9,1,5,0,0,0],[5,0,1,0,5]]
+theorem geom7ab : SqPack.T5.Geo12.S4bb3310f8782e45e.fees.valid (1/128) (5/256) r7ab = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S4bb3310f8782e45e.valid
+theorem cents7ab : SqPack.T5.Geo12.S4bb3310f8782e45e.fees.pass 46 84 (select hg7ab hw) (select vg7ab vw) = true := by decide +kernel
+theorem g7ab : At table 46 84 (1/128) (5/256) r7ab := windowAt SqPack.T5.Cell21.Runs10.same 46 84 hx vy (by decide +kernel) (by decide +kernel) geom7ab hg7ab vg7ab cents7ab
+theorem g7a : At table 46 84 (1/128) (5/256) r7a := cutX (region := r7a) g7aa g7ab
+theorem f7a : Paid table 21 46 84 .right .middle (1/128) (5/256) := fit (wall := (256925/262144)) (by decide +kernel) (by decide +kernel) g7a
+noncomputable def r7b : Panel := relative .right .middle 0 0
+noncomputable def r7ba : Panel := {r7b with xr := r7b.xl.mid r7b.xr}
+noncomputable def hg7ba : List (List ℕ) := [[],[1,0,0,0,0,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,1],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,1],[2,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[1,0,2,0,0,0,0,0,0,0,0,0],[2,0,0,0,0,3,0,0,0,0,0,0,0,0],[2,0,0,1,0,0,0,0,0,0,0,0],[4,0,0,1,0,1,0,0,0,0,0,0,0,0,0],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,1,0,0,0,0,0,0,0],[]]
+noncomputable def vg7ba : List (List ℕ) := [[],[3,0,0,1,0,0,0,0,0,0,0,0,0],[3,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,0,0,0,0,0],[3,0,2,0,0,0,0,0,0,0,0,0,0,0],[8,0,0,0,0,0,0,0],[5,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0],[8,0,0,0,2,0,0,0,0,0,0,0],[8]]
+theorem geom7ba : SqPack.T5.Geo12.Sca6615349dbe30db.fees.valid (5/256) (1/32) r7ba = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.Sca6615349dbe30db.valid
+theorem cents7ba : SqPack.T5.Geo12.Sca6615349dbe30db.fees.pass 46 84 (select hg7ba hw) (select vg7ba vw) = true := by decide +kernel
+theorem g7ba : At table 46 84 (5/256) (1/32) r7ba := windowAt SqPack.T5.Cell21.Runs10.same 46 84 hx vy (by decide +kernel) (by decide +kernel) geom7ba hg7ba vg7ba cents7ba
+noncomputable def r7bb : Panel := {r7b with xl := r7b.xl.mid r7b.xr}
+noncomputable def hg7bb : List (List ℕ) := [[],[1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0],[6,1,0,1],[5,0,0,0,0,1,0,0,0,0,0,0,1],[2,0,0,0,0,0,0,0,4,1,0,0,0,0,0,0],[5,0,0,0,0,0,0,0,0,0],[2,0,0,0,4,0,0,0,0,0,0,0,0],[3,2,0,0,0,0,0,0,0,0],[4,0,0,1,0,1,0,0,0,0,0,0,0,0],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[4,1,0,1,0,0,1],[]]
+noncomputable def vg7bb : List (List ℕ) := [[],[9,0,0,0,0,2],[3,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,0,0,0,0,0],[3,0,2,0,0,0,0,0,0,0,0,0,0,0],[8,0,0,0,0,0,0,0],[6,0,0,0,4,0,0,0,0,0,0,0],[3,0,1,0,0,0,0,0,0,0,0,0,0,0,1],[5,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0],[9,1,5,0,0,0],[5,0,1,0,5]]
+theorem geom7bb : SqPack.T5.Geo12.Scde9bc525a8a0863.fees.valid (5/256) (1/32) r7bb = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.Scde9bc525a8a0863.valid
+theorem cents7bb : SqPack.T5.Geo12.Scde9bc525a8a0863.fees.pass 46 84 (select hg7bb hw) (select vg7bb vw) = true := by decide +kernel
+theorem g7bb : At table 46 84 (5/256) (1/32) r7bb := windowAt SqPack.T5.Cell21.Runs10.same 46 84 hx vy (by decide +kernel) (by decide +kernel) geom7bb hg7bb vg7bb cents7bb
+theorem g7b : At table 46 84 (5/256) (1/32) r7b := cutX (region := r7b) g7ba g7bb
+theorem f7b : Paid table 21 46 84 .right .middle (5/256) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g7b
+theorem f7 : Paid table 21 46 84 .right .middle (1/128) (1/32) := SqPack.T5.FittedPhase.time f7a f7b
+#print axioms f7
+end SqPack.T5.Cell21.Cut46N84B1

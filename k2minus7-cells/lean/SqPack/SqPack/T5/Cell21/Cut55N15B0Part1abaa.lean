@@ -1,0 +1,189 @@
+import SqPack.T5.Geo12.P07478
+import SqPack.T5.Geo12.P07479
+import SqPack.T5.Geo12.P07480
+import SqPack.T5.Geo12.P08172
+import SqPack.T5.Geo12.P08466
+import SqPack.T5.Geo12.P09203
+import SqPack.T5.Geo12.P09220
+import SqPack.T5.Geo12.P10297
+import SqPack.T5.Geo12.P10609
+import SqPack.T5.Cell19.PanelEq
+import SqPack.T5.Cell21.Cut55N15B0Frame0
+import SqPack.T5.Cell21.Cut55N15B0Window
+import SqPack.T5.Cell21.Runs10.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell21.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell21.Cut55N15B0
+noncomputable def r1abaa : Panel := {r1aba with xr := r1aba.xl.mid r1aba.xr}
+noncomputable def r1abaaa : Panel := {r1abaa with yr := r1abaa.yl.mid r1abaa.yr}
+noncomputable def r1abaaaa : Panel := {r1abaaa with xr := r1abaaa.xl.mid r1abaaa.xr}
+noncomputable def r1abaaaaa : Panel := {r1abaaaa with yr := r1abaaaa.yl.mid r1abaaaa.yr}
+noncomputable def r1abaaaaaa : Panel := {r1abaaaaa with xr := r1abaaaaa.xl.mid r1abaaaaa.xr}
+noncomputable def hg1abaaaaaa : List (List ℕ) := [[],[9,1],[10],[12,0,0,0],[11,0,0,0],[10,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaaaaa : List (List ℕ) := [[0,0,8,0,0,0,2,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,1,1,0,0,0],[2,0,4,1,0,0,0,0,0],[3,8,0,0,0,1,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[5,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaaaaaa : SqPack.T5.Geo12.S4145a744076c9962.fees.valid (1/16384) (1/8192) r1abaaaaaa = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S4145a744076c9962.valid
+theorem cents1abaaaaaa : SqPack.T5.Geo12.S4145a744076c9962.fees.pass 55 15 (select hg1abaaaaaa hw) (select vg1abaaaaaa vw) = true := by decide +kernel
+theorem g1abaaaaaa : At table 55 15 (1/16384) (1/8192) r1abaaaaaa := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaaaaa hg1abaaaaaa vg1abaaaaaa cents1abaaaaaa
+noncomputable def r1abaaaaab : Panel := {r1abaaaaa with xl := r1abaaaaa.xl.mid r1abaaaaa.xr}
+noncomputable def r1abaaaaaba : Panel := {r1abaaaaab with yr := r1abaaaaab.yl.mid r1abaaaaab.yr}
+noncomputable def r1abaaaaabaa : Panel := {r1abaaaaaba with xr := r1abaaaaaba.xl.mid r1abaaaaaba.xr}
+noncomputable def hg1abaaaaabaa : List (List ℕ) := [[],[9,1],[10],[12,0,0,0],[11,0,0,0],[10,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaaaabaa : List (List ℕ) := [[0,0,8,0,0,0,2,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,1,1,0,0,0],[2,0,4,1,0,0,0,0,0],[3,8,0,0,0,1,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaaaaabaa : SqPack.T5.Geo12.S7ef84a36a7c91ee4.fees.valid (1/16384) (1/8192) r1abaaaaabaa = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S7ef84a36a7c91ee4.valid
+theorem cents1abaaaaabaa : SqPack.T5.Geo12.S7ef84a36a7c91ee4.fees.pass 55 15 (select hg1abaaaaabaa hw) (select vg1abaaaaabaa vw) = true := by decide +kernel
+theorem g1abaaaaabaa : At table 55 15 (1/16384) (1/8192) r1abaaaaabaa := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaaaabaa hg1abaaaaabaa vg1abaaaaabaa cents1abaaaaabaa
+noncomputable def r1abaaaaabab : Panel := {r1abaaaaaba with xl := r1abaaaaaba.xl.mid r1abaaaaaba.xr}
+noncomputable def hg1abaaaaabab : List (List ℕ) := [[],[7,1,1],[10],[12,0,0,0],[11,0,0,0],[10,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaaaabab : List (List ℕ) := [[0,0,8,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,1,1,0,0,0,0],[2,0,4,1,0,0,0,0,0],[3,8,0,0,0,1,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaaaaabab : SqPack.T5.Geo12.Sac34792dcb8553f5.fees.valid (1/16384) (1/8192) r1abaaaaabab = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.Sac34792dcb8553f5.valid
+theorem cents1abaaaaabab : SqPack.T5.Geo12.Sac34792dcb8553f5.fees.pass 55 15 (select hg1abaaaaabab hw) (select vg1abaaaaabab vw) = true := by decide +kernel
+theorem g1abaaaaabab : At table 55 15 (1/16384) (1/8192) r1abaaaaabab := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaaaabab hg1abaaaaabab vg1abaaaaabab cents1abaaaaabab
+theorem g1abaaaaaba : At table 55 15 (1/16384) (1/8192) r1abaaaaaba := cutX (region := r1abaaaaaba) g1abaaaaabaa g1abaaaaabab
+noncomputable def r1abaaaaabb : Panel := {r1abaaaaab with yl := r1abaaaaab.yl.mid r1abaaaaab.yr}
+noncomputable def hg1abaaaaabb : List (List ℕ) := [[],[7,0,0,1],[10],[12,0,0,0],[10,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaaaabb : List (List ℕ) := [[0,0,7,0,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,3,3,0,0,0,0,0],[3,6,3,0,0,1,0,0,0,0],[2,0,4,1,0,0,0,0,0],[2,0,0,7,0,0,0,0,0,0,0,0],[3,0,4,0,0,0,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaaaaabb : SqPack.T5.Geo12.S613550cf083eba74.fees.valid (1/16384) (1/8192) r1abaaaaabb = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S613550cf083eba74.valid
+theorem cents1abaaaaabb : SqPack.T5.Geo12.S613550cf083eba74.fees.pass 55 15 (select hg1abaaaaabb hw) (select vg1abaaaaabb vw) = true := by decide +kernel
+theorem g1abaaaaabb : At table 55 15 (1/16384) (1/8192) r1abaaaaabb := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaaaabb hg1abaaaaabb vg1abaaaaabb cents1abaaaaabb
+theorem g1abaaaaab : At table 55 15 (1/16384) (1/8192) r1abaaaaab := cutY (region := r1abaaaaab) g1abaaaaaba g1abaaaaabb
+theorem g1abaaaaa : At table 55 15 (1/16384) (1/8192) r1abaaaaa := cutX (region := r1abaaaaa) g1abaaaaaa g1abaaaaab
+noncomputable def r1abaaaab : Panel := {r1abaaaa with yl := r1abaaaa.yl.mid r1abaaaa.yr}
+noncomputable def r1abaaaaba : Panel := {r1abaaaab with xr := r1abaaaab.xl.mid r1abaaaab.xr}
+noncomputable def hg1abaaaaba : List (List ℕ) := [[],[9,1],[10],[12,0,0,0],[11,0,0,0],[10,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaaaba : List (List ℕ) := [[0,0,8,0,0,0,2,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,1,1,0,0,0],[2,0,4,1,0,0,0,0,0],[3,8,0,0,0,1,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[5,4,2,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaaaaba : SqPack.T5.Geo12.S133d1d0d7ba1f1c3.fees.valid (1/16384) (1/8192) r1abaaaaba = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S133d1d0d7ba1f1c3.valid
+theorem cents1abaaaaba : SqPack.T5.Geo12.S133d1d0d7ba1f1c3.fees.pass 55 15 (select hg1abaaaaba hw) (select vg1abaaaaba vw) = true := by decide +kernel
+theorem g1abaaaaba : At table 55 15 (1/16384) (1/8192) r1abaaaaba := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaaaba hg1abaaaaba vg1abaaaaba cents1abaaaaba
+noncomputable def r1abaaaabb : Panel := {r1abaaaab with xl := r1abaaaab.xl.mid r1abaaaab.xr}
+noncomputable def hg1abaaaabb : List (List ℕ) := [[],[7,1,1],[10],[12,0,0,0],[11,0,0,0],[10,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaaabb : List (List ℕ) := [[0,0,8,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,1,1,0,0,0],[2,0,4,1,0,0,0,0,0],[3,8,0,0,0,1,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaaaabb : SqPack.T5.Geo12.S72cecd173c0c4473.fees.valid (1/16384) (1/8192) r1abaaaabb = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S72cecd173c0c4473.valid
+theorem cents1abaaaabb : SqPack.T5.Geo12.S72cecd173c0c4473.fees.pass 55 15 (select hg1abaaaabb hw) (select vg1abaaaabb vw) = true := by decide +kernel
+theorem g1abaaaabb : At table 55 15 (1/16384) (1/8192) r1abaaaabb := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaaabb hg1abaaaabb vg1abaaaabb cents1abaaaabb
+theorem g1abaaaab : At table 55 15 (1/16384) (1/8192) r1abaaaab := cutX (region := r1abaaaab) g1abaaaaba g1abaaaabb
+theorem g1abaaaa : At table 55 15 (1/16384) (1/8192) r1abaaaa := cutY (region := r1abaaaa) g1abaaaaa g1abaaaab
+noncomputable def r1abaaab : Panel := {r1abaaa with xl := r1abaaa.xl.mid r1abaaa.xr}
+noncomputable def r1abaaaba : Panel := {r1abaaab with yr := r1abaaab.yl.mid r1abaaab.yr}
+noncomputable def r1abaaabaa : Panel := {r1abaaaba with xr := r1abaaaba.xl.mid r1abaaaba.xr}
+noncomputable def hg1abaaabaa : List (List ℕ) := [[],[1,5,0,0,1],[10],[5,6,0,0,0],[3,6,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaabaa : List (List ℕ) := [[0,0,7,0,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,3,3,0,0,0,0,0],[3,6,3,0,0,1,0,0,0,0],[2,0,4,0,0,0,0,0,0,0],[2,0,0,7,0,0,0,0,0,0,0,0],[3,0,4,0,0,0,0,0,0,0,0,0],[3,0,0,4,0,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaaabaa : SqPack.T5.Geo12.Sae2085726fde5bb1.fees.valid (1/16384) (1/8192) r1abaaabaa = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.Sae2085726fde5bb1.valid
+theorem cents1abaaabaa : SqPack.T5.Geo12.Sae2085726fde5bb1.fees.pass 55 15 (select hg1abaaabaa hw) (select vg1abaaabaa vw) = true := by decide +kernel
+theorem g1abaaabaa : At table 55 15 (1/16384) (1/8192) r1abaaabaa := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaabaa hg1abaaabaa vg1abaaabaa cents1abaaabaa
+noncomputable def r1abaaabab : Panel := {r1abaaaba with xl := r1abaaaba.xl.mid r1abaaaba.xr}
+noncomputable def r1abaaababa : Panel := {r1abaaabab with yr := r1abaaabab.yl.mid r1abaaabab.yr}
+noncomputable def r1abaaababaa : Panel := {r1abaaababa with xr := r1abaaababa.xl.mid r1abaaababa.xr}
+noncomputable def r1abaaababaaa : Panel := {r1abaaababaa with yr := r1abaaababaa.yl.mid r1abaaababaa.yr}
+noncomputable def r1abaaababaaaa : Panel := {r1abaaababaaa with xr := r1abaaababaaa.xl.mid r1abaaababaaa.xr}
+noncomputable def hg1abaaababaaaa : List (List ℕ) := [[],[1,3,1,0,0,1],[10],[5,6,0,0,0],[3,6,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaababaaaa : List (List ℕ) := [[0,0,7,0,0,0,3,0,0],[2,5,0,1,0],[3,0,3,0,0,0,0,0],[1,0,3,3,0,0,0,0,0],[2,0,6,3,0,0,0,0,0,0,0,0],[2,0,4,0,0,0,0,0,0,0],[2,0,0,6,0,0,0,0,0,0,0,0,0],[3,0,4,0,0,0,0,0,0,0,0,0],[3,0,0,4,0,1,0,0,0,0,0,0],[4,0,4,0,0,0,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaaababaaaa : SqPack.T5.Geo12.S0bdab3281e1a289d.fees.valid (1/16384) (1/8192) r1abaaababaaaa = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S0bdab3281e1a289d.valid
+theorem cents1abaaababaaaa : SqPack.T5.Geo12.S0bdab3281e1a289d.fees.pass 55 15 (select hg1abaaababaaaa hw) (select vg1abaaababaaaa vw) = true := by decide +kernel
+theorem g1abaaababaaaa : At table 55 15 (1/16384) (1/8192) r1abaaababaaaa := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaababaaaa hg1abaaababaaaa vg1abaaababaaaa cents1abaaababaaaa
+noncomputable def r1abaaababaaab : Panel := {r1abaaababaaa with xl := r1abaaababaaa.xl.mid r1abaaababaaa.xr}
+noncomputable def hg1abaaababaaab : List (List ℕ) := [[],[7,0,0,1],[10],[12,0,0,0],[10,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaababaaab : List (List ℕ) := [[0,0,7,0,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,0,0,1,0,0,0,0],[2,0,4,1,0,0,0,0,0],[2,0,0,7,0,0,0,0,0,0,0,0],[3,0,4,0,0,0,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0,0],[]]
+theorem geom1abaaababaaab : SqPack.T5.Geo12.S70f33a740c85828b.fees.valid (1/16384) (1/8192) r1abaaababaaab = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S70f33a740c85828b.valid
+theorem cents1abaaababaaab : SqPack.T5.Geo12.S70f33a740c85828b.fees.pass 55 15 (select hg1abaaababaaab hw) (select vg1abaaababaaab vw) = true := by decide +kernel
+theorem g1abaaababaaab : At table 55 15 (1/16384) (1/8192) r1abaaababaaab := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaababaaab hg1abaaababaaab vg1abaaababaaab cents1abaaababaaab
+theorem g1abaaababaaa : At table 55 15 (1/16384) (1/8192) r1abaaababaaa := cutX (region := r1abaaababaaa) g1abaaababaaaa g1abaaababaaab
+noncomputable def r1abaaababaab : Panel := {r1abaaababaa with yl := r1abaaababaa.yl.mid r1abaaababaa.yr}
+noncomputable def hg1abaaababaab : List (List ℕ) := [[],[1,5,0,0,1],[10],[12,0,0,0],[10,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaababaab : List (List ℕ) := [[0,0,7,0,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,3,3,0,0,0,0,0],[3,6,3,0,0,1,0,0,0,0],[2,0,4,0,0,0,0,0,0,0],[2,0,0,7,0,0,0,0,0,0,0,0],[3,0,4,0,0,0,0,0,0,0,0,0],[3,0,0,4,0,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0,0],[]]
+theorem geom1abaaababaab : SqPack.T5.Geo12.S5174f8a2133a3d97.fees.valid (1/16384) (1/8192) r1abaaababaab = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S5174f8a2133a3d97.valid
+theorem cents1abaaababaab : SqPack.T5.Geo12.S5174f8a2133a3d97.fees.pass 55 15 (select hg1abaaababaab hw) (select vg1abaaababaab vw) = true := by decide +kernel
+theorem g1abaaababaab : At table 55 15 (1/16384) (1/8192) r1abaaababaab := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaababaab hg1abaaababaab vg1abaaababaab cents1abaaababaab
+theorem g1abaaababaa : At table 55 15 (1/16384) (1/8192) r1abaaababaa := cutY (region := r1abaaababaa) g1abaaababaaa g1abaaababaab
+noncomputable def r1abaaababab : Panel := {r1abaaababa with xl := r1abaaababa.xl.mid r1abaaababa.xr}
+noncomputable def hg1abaaababab : List (List ℕ) := [[],[7,1,1],[10],[12,0,0,0],[10,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaababab : List (List ℕ) := [[0,0,8,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,0,0,1,0,0,0,0],[2,0,4,1,0,0,0,0,0],[2,0,0,7,0,0,0,0,0,0,0,0],[3,0,4,0,0,0,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0,0],[]]
+theorem geom1abaaababab : SqPack.T5.Geo12.S6f4da7f8ae61df7d.fees.valid (1/16384) (1/8192) r1abaaababab = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S6f4da7f8ae61df7d.valid
+theorem cents1abaaababab : SqPack.T5.Geo12.S6f4da7f8ae61df7d.fees.pass 55 15 (select hg1abaaababab hw) (select vg1abaaababab vw) = true := by decide +kernel
+theorem g1abaaababab : At table 55 15 (1/16384) (1/8192) r1abaaababab := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaababab hg1abaaababab vg1abaaababab cents1abaaababab
+theorem g1abaaababa : At table 55 15 (1/16384) (1/8192) r1abaaababa := cutX (region := r1abaaababa) g1abaaababaa g1abaaababab
+noncomputable def r1abaaababb : Panel := {r1abaaabab with yl := r1abaaabab.yl.mid r1abaaabab.yr}
+noncomputable def hg1abaaababb : List (List ℕ) := [[],[7,1,1],[10],[12,0,0,0],[11,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaababb : List (List ℕ) := [[0,0,8,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,0,0,1,0,0,0,0],[2,0,4,1,0,0,0,0,0],[2,0,0,7,0,0,0,0,0,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0,0],[]]
+theorem geom1abaaababb : SqPack.T5.Geo12.Sa723b68bdcf2df24.fees.valid (1/16384) (1/8192) r1abaaababb = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.Sa723b68bdcf2df24.valid
+theorem cents1abaaababb : SqPack.T5.Geo12.Sa723b68bdcf2df24.fees.pass 55 15 (select hg1abaaababb hw) (select vg1abaaababb vw) = true := by decide +kernel
+theorem g1abaaababb : At table 55 15 (1/16384) (1/8192) r1abaaababb := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaababb hg1abaaababb vg1abaaababb cents1abaaababb
+theorem g1abaaabab : At table 55 15 (1/16384) (1/8192) r1abaaabab := cutY (region := r1abaaabab) g1abaaababa g1abaaababb
+theorem g1abaaaba : At table 55 15 (1/16384) (1/8192) r1abaaaba := cutX (region := r1abaaaba) g1abaaabaa g1abaaabab
+noncomputable def r1abaaabb : Panel := {r1abaaab with yl := r1abaaab.yl.mid r1abaaab.yr}
+noncomputable def r1abaaabba : Panel := {r1abaaabb with xr := r1abaaabb.xl.mid r1abaaabb.xr}
+noncomputable def r1abaaabbaa : Panel := {r1abaaabba with yr := r1abaaabba.yl.mid r1abaaabba.yr}
+noncomputable def r1abaaabbaaa : Panel := {r1abaaabbaa with xr := r1abaaabbaa.xl.mid r1abaaabbaa.xr}
+noncomputable def hg1abaaabbaaa : List (List ℕ) := [[],[7,1,1],[10],[12,0,0,0],[11,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaabbaaa : List (List ℕ) := [[0,0,8,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,1,1,0,0,0,0],[2,0,4,1,0,0,0,0,0],[3,8,0,0,0,1,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaaabbaaa : SqPack.T5.Geo12.S4ad7f218f810967f.fees.valid (1/16384) (1/8192) r1abaaabbaaa = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S4ad7f218f810967f.valid
+theorem cents1abaaabbaaa : SqPack.T5.Geo12.S4ad7f218f810967f.fees.pass 55 15 (select hg1abaaabbaaa hw) (select vg1abaaabbaaa vw) = true := by decide +kernel
+theorem g1abaaabbaaa : At table 55 15 (1/16384) (1/8192) r1abaaabbaaa := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaabbaaa hg1abaaabbaaa vg1abaaabbaaa cents1abaaabbaaa
+noncomputable def r1abaaabbaab : Panel := {r1abaaabbaa with xl := r1abaaabbaa.xl.mid r1abaaabbaa.xr}
+noncomputable def hg1abaaabbaab : List (List ℕ) := [[],[1,3,0,0,0,0,0,0,0],[10],[5,6,0,0,0],[3,6,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaabbaab : List (List ℕ) := [[0,0,7,0,0,0,3,0,0],[2,5,0,0,0,0],[3,0,3,0,0,0,0,0],[1,0,3,3,0,0,0,0,0],[2,0,6,1,0,0,0,0,0,0,0,0,0,0],[1,0,0,4,0,0,0,0,0,0,0],[2,0,0,5,0,0,0,0,0,0,0,0,0,0],[2,0,0,4,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,4,0,1,0,0,0,0,0,0],[2,1,0,4,0,0,0,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0,0],[]]
+theorem geom1abaaabbaab : SqPack.T5.Geo12.S4c68528375679334.fees.valid (1/16384) (1/8192) r1abaaabbaab = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S4c68528375679334.valid
+theorem cents1abaaabbaab : SqPack.T5.Geo12.S4c68528375679334.fees.pass 55 15 (select hg1abaaabbaab hw) (select vg1abaaabbaab vw) = true := by decide +kernel
+theorem g1abaaabbaab : At table 55 15 (1/16384) (1/8192) r1abaaabbaab := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaabbaab hg1abaaabbaab vg1abaaabbaab cents1abaaabbaab
+theorem g1abaaabbaa : At table 55 15 (1/16384) (1/8192) r1abaaabbaa := cutX (region := r1abaaabbaa) g1abaaabbaaa g1abaaabbaab
+noncomputable def r1abaaabbab : Panel := {r1abaaabba with yl := r1abaaabba.yl.mid r1abaaabba.yr}
+noncomputable def r1abaaabbaba : Panel := {r1abaaabbab with xr := r1abaaabbab.xl.mid r1abaaabbab.xr}
+noncomputable def hg1abaaabbaba : List (List ℕ) := [[],[7,1,1],[10],[12,0,0,0],[11,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaabbaba : List (List ℕ) := [[0,0,8,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,0,0,1,0,0,0,0],[2,0,4,1,0,0,0,0,0],[3,8,0,0,0,1,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaaabbaba : SqPack.T5.Geo12.S89dc6559b1602a57.fees.valid (1/16384) (1/8192) r1abaaabbaba = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S89dc6559b1602a57.valid
+theorem cents1abaaabbaba : SqPack.T5.Geo12.S89dc6559b1602a57.fees.pass 55 15 (select hg1abaaabbaba hw) (select vg1abaaabbaba vw) = true := by decide +kernel
+theorem g1abaaabbaba : At table 55 15 (1/16384) (1/8192) r1abaaabbaba := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaabbaba hg1abaaabbaba vg1abaaabbaba cents1abaaabbaba
+noncomputable def r1abaaabbabb : Panel := {r1abaaabbab with xl := r1abaaabbab.xl.mid r1abaaabbab.xr}
+noncomputable def hg1abaaabbabb : List (List ℕ) := [[],[7,1,1],[10],[12,0,0,0],[11,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaabbabb : List (List ℕ) := [[0,0,8,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,0,0,1,0,0,0,0],[2,0,4,1,0,0,0,0,0],[3,8,0,0,0,0,0,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0,0],[]]
+theorem geom1abaaabbabb : SqPack.T5.Geo12.See17add90380e690.fees.valid (1/16384) (1/8192) r1abaaabbabb = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.See17add90380e690.valid
+theorem cents1abaaabbabb : SqPack.T5.Geo12.See17add90380e690.fees.pass 55 15 (select hg1abaaabbabb hw) (select vg1abaaabbabb vw) = true := by decide +kernel
+theorem g1abaaabbabb : At table 55 15 (1/16384) (1/8192) r1abaaabbabb := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaabbabb hg1abaaabbabb vg1abaaabbabb cents1abaaabbabb
+theorem g1abaaabbab : At table 55 15 (1/16384) (1/8192) r1abaaabbab := cutX (region := r1abaaabbab) g1abaaabbaba g1abaaabbabb
+theorem g1abaaabba : At table 55 15 (1/16384) (1/8192) r1abaaabba := cutY (region := r1abaaabba) g1abaaabbaa g1abaaabbab
+noncomputable def r1abaaabbb : Panel := {r1abaaabb with xl := r1abaaabb.xl.mid r1abaaabb.xr}
+noncomputable def hg1abaaabbb : List (List ℕ) := [[],[7,1,1],[10],[12,0,0,0],[11,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaaabbb : List (List ℕ) := [[0,0,8,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,0,0,1,0,0,0,0],[2,0,4,1,0,0,0,0,0],[3,8,0,0,0,1,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0,0],[]]
+theorem geom1abaaabbb : SqPack.T5.Geo12.Sbd23b5104c506b14.fees.valid (1/16384) (1/8192) r1abaaabbb = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.Sbd23b5104c506b14.valid
+theorem cents1abaaabbb : SqPack.T5.Geo12.Sbd23b5104c506b14.fees.pass 55 15 (select hg1abaaabbb hw) (select vg1abaaabbb vw) = true := by decide +kernel
+theorem g1abaaabbb : At table 55 15 (1/16384) (1/8192) r1abaaabbb := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaaabbb hg1abaaabbb vg1abaaabbb cents1abaaabbb
+theorem g1abaaabb : At table 55 15 (1/16384) (1/8192) r1abaaabb := cutX (region := r1abaaabb) g1abaaabba g1abaaabbb
+theorem g1abaaab : At table 55 15 (1/16384) (1/8192) r1abaaab := cutY (region := r1abaaab) g1abaaaba g1abaaabb
+theorem g1abaaa : At table 55 15 (1/16384) (1/8192) r1abaaa := cutX (region := r1abaaa) g1abaaaa g1abaaab
+noncomputable def r1abaab : Panel := {r1abaa with yl := r1abaa.yl.mid r1abaa.yr}
+noncomputable def r1abaaba : Panel := {r1abaab with xr := r1abaab.xl.mid r1abaab.xr}
+noncomputable def r1abaabaa : Panel := {r1abaaba with yr := r1abaaba.yl.mid r1abaaba.yr}
+noncomputable def r1abaabaaa : Panel := {r1abaabaa with xr := r1abaabaa.xl.mid r1abaabaa.xr}
+noncomputable def hg1abaabaaa : List (List ℕ) := [[],[7,0,0,1],[10],[12,0,0,0],[10,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaabaaa : List (List ℕ) := [[0,0,7,0,0,0,0,2,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,3,3,0,0,0,0,0],[3,6,3,0,0,1,0,0,0,0],[2,0,4,1,0,0,0,0,0],[2,0,8,0,0,0,0,0,0,0,0],[3,0,4,0,0,0,0,0,0,0,0,0],[3,0,0,5,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaabaaa : SqPack.T5.Geo12.S711c8c9dc9cf481b.fees.valid (1/16384) (1/8192) r1abaabaaa = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S711c8c9dc9cf481b.valid
+theorem cents1abaabaaa : SqPack.T5.Geo12.S711c8c9dc9cf481b.fees.pass 55 15 (select hg1abaabaaa hw) (select vg1abaabaaa vw) = true := by decide +kernel
+theorem g1abaabaaa : At table 55 15 (1/16384) (1/8192) r1abaabaaa := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaabaaa hg1abaabaaa vg1abaabaaa cents1abaabaaa
+noncomputable def r1abaabaab : Panel := {r1abaabaa with xl := r1abaabaa.xl.mid r1abaabaa.xr}
+noncomputable def hg1abaabaab : List (List ℕ) := [[],[9,1],[10],[12,0,0,0],[11,0,0,0],[10,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaabaab : List (List ℕ) := [[0,0,8,0,0,3,0,0],[2,5,2,0],[3,0,3,0,0,0,0,0],[1,0,7,0,0,0,0,0],[3,6,3,1,1,0,0,0],[2,0,4,1,0,0,0,0,0],[3,8,0,0,0,1,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,1,5,1,0,0,0,0,0,0],[5,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaabaab : SqPack.T5.Geo12.S2acadc35f074de67.fees.valid (1/16384) (1/8192) r1abaabaab = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S2acadc35f074de67.valid
+theorem cents1abaabaab : SqPack.T5.Geo12.S2acadc35f074de67.fees.pass 55 15 (select hg1abaabaab hw) (select vg1abaabaab vw) = true := by decide +kernel
+theorem g1abaabaab : At table 55 15 (1/16384) (1/8192) r1abaabaab := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaabaab hg1abaabaab vg1abaabaab cents1abaabaab
+theorem g1abaabaa : At table 55 15 (1/16384) (1/8192) r1abaabaa := cutX (region := r1abaabaa) g1abaabaaa g1abaabaab
+noncomputable def r1abaabab : Panel := {r1abaaba with yl := r1abaaba.yl.mid r1abaaba.yr}
+noncomputable def hg1abaabab : List (List ℕ) := [[],[7,1,1],[10],[12,0,0,0],[11,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaabab : List (List ℕ) := [[0,0,7,0,0,0,3,0,0],[8,2,0],[8,0,0,0,0,0],[1,0,7,0,0,0,0,0],[10,3,0,0,1,0,0,0,0],[8,1,0,0,0,0,0],[12,0,0,0,1,0,0,0],[3,0,4,0,1,0,0,0,0,0,0],[3,7,1,0,0,0,0,0,0],[4,0,4,0,1,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0],[]]
+theorem geom1abaabab : SqPack.T5.Geo12.S5db789493c41de7e.fees.valid (1/16384) (1/8192) r1abaabab = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S5db789493c41de7e.valid
+theorem cents1abaabab : SqPack.T5.Geo12.S5db789493c41de7e.fees.pass 55 15 (select hg1abaabab hw) (select vg1abaabab vw) = true := by decide +kernel
+theorem g1abaabab : At table 55 15 (1/16384) (1/8192) r1abaabab := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaabab hg1abaabab vg1abaabab cents1abaabab
+theorem g1abaaba : At table 55 15 (1/16384) (1/8192) r1abaaba := cutY (region := r1abaaba) g1abaabaa g1abaabab
+noncomputable def r1abaabb : Panel := {r1abaab with xl := r1abaab.xl.mid r1abaab.xr}
+noncomputable def hg1abaabb : List (List ℕ) := [[],[1,5,0,0,1],[10],[5,6,0,0,0],[3,6,0,0,0,0],[9,0,0,0,0,0,0,0],[6,0,0,0,0,0],[7,0,0,0],[5,0,0,0,0,0,0,0,0],[3,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abaabb : List (List ℕ) := [[0,0,7,0,0,0,3,0,0],[2,5,0,1,0],[3,0,3,0,0,0,0,0],[1,0,3,3,0,0,0,0,0],[3,6,2,0,0,0,0,0,0,0,0,0],[2,0,4,0,0,0,0,0,0,0],[2,0,0,6,0,0,0,0,0,0,0,0,0],[3,0,4,0,0,0,0,0,0,0,0,0],[3,0,0,4,0,1,0,0,0,0,0,0],[4,0,4,0,0,0,0,0,0,0,0],[0,0,0,0,7,0,0,0,0,0,0],[]]
+theorem geom1abaabb : SqPack.T5.Geo12.S6d868a76c306d0c0.fees.valid (1/16384) (1/8192) r1abaabb = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo12.S6d868a76c306d0c0.valid
+theorem cents1abaabb : SqPack.T5.Geo12.S6d868a76c306d0c0.fees.pass 55 15 (select hg1abaabb hw) (select vg1abaabb vw) = true := by decide +kernel
+theorem g1abaabb : At table 55 15 (1/16384) (1/8192) r1abaabb := windowAt SqPack.T5.Cell21.Runs10.same 55 15 hx vy (by decide +kernel) (by decide +kernel) geom1abaabb hg1abaabb vg1abaabb cents1abaabb
+theorem g1abaab : At table 55 15 (1/16384) (1/8192) r1abaab := cutX (region := r1abaab) g1abaaba g1abaabb
+theorem g1abaa : At table 55 15 (1/16384) (1/8192) r1abaa := cutY (region := r1abaa) g1abaaa g1abaab
+#print axioms g1abaa
+end SqPack.T5.Cell21.Cut55N15B0

@@ -1,0 +1,21 @@
+import SqPack.T5.Cell19.PanelEq
+import SqPack.T5.Cell21.Cut45N54B1Part2aaa
+import SqPack.T5.Cell21.Cut45N54B1Part2aaba
+import SqPack.T5.Cell21.Cut45N54B1Part2aabb
+import SqPack.T5.Cell21.Cut45N54B1Part2ab
+import SqPack.T5.Cell21.Cut45N54B1Part2b
+import SqPack.T5.Cell21.Runs10.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell21.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell21.Cut45N54B1
+theorem f2aab : Paid table 21 45 54 .left .right (5/512) (7/512) := SqPack.T5.FittedPhase.time f2aaba f2aabb
+theorem f2aa : Paid table 21 45 54 .left .right (1/128) (7/512) := SqPack.T5.FittedPhase.time f2aaa f2aab
+theorem f2a : Paid table 21 45 54 .left .right (1/128) (5/256) := SqPack.T5.FittedPhase.time f2aa f2ab
+theorem f2 : Paid table 21 45 54 .left .right (1/128) (1/32) := SqPack.T5.FittedPhase.time f2a f2b
+#print axioms f2
+end SqPack.T5.Cell21.Cut45N54B1
