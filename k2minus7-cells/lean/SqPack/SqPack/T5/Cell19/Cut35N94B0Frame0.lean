@@ -1,0 +1,18 @@
+import SqPack.T5.Cell19.TickCuts
+import SqPack.T5.Layer19.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell19.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell19.Cut35N94B0
+noncomputable def r2bbba : Panel := relative .left .right 0 0
+noncomputable def r2bbbab : Panel := {r2bbba with xl := r2bbba.xl.mid r2bbba.xr}
+noncomputable def r2bbbba : Panel := relative .left .right 0 0
+noncomputable def r5bbba : Panel := relative .middle .right 0 0
+noncomputable def r5bbbb : Panel := relative .middle .right 0 0
+noncomputable def r5bbbba : Panel := {r5bbbb with xr := r5bbbb.xl.mid r5bbbb.xr}
+#print axioms r5bbbba
+end SqPack.T5.Cell19.Cut35N94B0
