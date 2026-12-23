@@ -1,0 +1,21 @@
+import SqPack.T5.Geo22.P00218
+import SqPack.T5.Cell19.PanelEq
+import SqPack.T5.Cell22.Cut5N96B1Window
+import SqPack.T5.Cell22.Runs10.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell22.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell22.Cut5N96B1
+noncomputable def r6 : Panel := relative .right .left (31713/32768) 0
+noncomputable def hg6 : List (List ℕ) := [[],[5,0,0,0,0,0,0],[3,0,0,0,0],[5,0,0,0,0],[3,0,0,0,0],[5,0,0,0,0],[4,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0],[6,0,0,0,0,0],[1,0,0,0,0,0,0,0,0,0],[4,0,0,0,0],[]]
+noncomputable def vg6 : List (List ℕ) := [[],[],[],[],[],[],[],[7,3,0,2],[11,0,0,0,2,0],[3,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2],[]]
+theorem geom6 : SqPack.T5.Geo22.Sb5deecece713ca53.fees.valid (1/128) (1/32) r6 = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo22.Sb5deecece713ca53.valid
+theorem cents6 : SqPack.T5.Geo22.Sb5deecece713ca53.fees.pass 5 96 (select hg6 hw) (select vg6 vw) = true := by decide +kernel
+theorem g6 : At table 5 96 (1/128) (1/32) r6 := windowAt SqPack.T5.Cell22.Runs10.same 5 96 hx vy (by decide +kernel) (by decide +kernel) geom6 hg6 vg6 cents6
+theorem f6 : Paid table 22 5 96 .right .left (1/128) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g6
+#print axioms f6
+end SqPack.T5.Cell22.Cut5N96B1
