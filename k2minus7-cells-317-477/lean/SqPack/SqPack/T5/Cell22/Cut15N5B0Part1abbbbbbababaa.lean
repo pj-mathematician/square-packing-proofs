@@ -1,0 +1,21 @@
+import SqPack.T5.Geo22.P00955
+import SqPack.T5.Cell19.PanelEq
+import SqPack.T5.Cell22.Cut15N5B0Frame10
+import SqPack.T5.Cell22.Cut15N5B0Window
+import SqPack.T5.Cell22.Runs10.Same
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell22.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell22.Cut15N5B0
+noncomputable def r1abbbbbbababaa : Panel := {r1abbbbbbababa with xr := r1abbbbbbababa.xl.mid r1abbbbbbababa.xr}
+noncomputable def hg1abbbbbbababaa : List (List ℕ) := [[],[],[],[],[],[],[],[],[10],[7,0,0,0],[3,5,0,0,0,0,0,0,0,0,0],[]]
+noncomputable def vg1abbbbbbababaa : List (List ℕ) := [[4,0,0,3],[],[],[],[2],[1,0],[2,0],[],[],[],[2,0,0,0,0,0,0,0],[]]
+theorem geom1abbbbbbababaa : SqPack.T5.Geo22.S8c7579b1dbb9710d.fees.valid (15/65536) (1/4096) r1abbbbbbababaa = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo22.S8c7579b1dbb9710d.valid
+theorem cents1abbbbbbababaa : SqPack.T5.Geo22.S8c7579b1dbb9710d.fees.pass 15 5 (select hg1abbbbbbababaa hw) (select vg1abbbbbbababaa vw) = true := by decide +kernel
+theorem g1abbbbbbababaa : At table 15 5 (15/65536) (1/4096) r1abbbbbbababaa := windowAt SqPack.T5.Cell22.Runs10.same 15 5 hx vy (by decide +kernel) (by decide +kernel) geom1abbbbbbababaa hg1abbbbbbababaa vg1abbbbbbababaa cents1abbbbbbababaa
+#print axioms g1abbbbbbababaa
+end SqPack.T5.Cell22.Cut15N5B0
