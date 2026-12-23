@@ -1,0 +1,33 @@
+import SqPack.T5.F1b.S_60_25_3_0
+import SqPack.T5.F1b.S_60_25_3_1
+import SqPack.T5.F1b.S_60_25_3_2
+import SqPack.T2.D7Side18.Regional
+set_option linter.style.longLine false
+set_option Elab.async false
+namespace SqPack.T5.F1b.R_60_25_3
+
+open SqPack.Funded.Tree (Box Lines split)
+open SqPack.T2 SqPack.T2.LineTree
+
+theorem good0 : RootGood SqPack.T2.D7Side18.table 18 (⟨31457280,31981568,13107200,13631488,2097152,3145728⟩ : Box) := S_60_25_3_0.good
+theorem good1 : RootGood SqPack.T2.D7Side18.table 18 (⟨31457280,31981568,13107200,13631488,3145728,3670016⟩ : Box) := S_60_25_3_1.good
+theorem good2 : RootGood SqPack.T2.D7Side18.table 18 (⟨31457280,31981568,13107200,13631488,3670016,4194304⟩ : Box) := S_60_25_3_2.good
+theorem cut3 : split 'T' (⟨31457280,31981568,13107200,13631488,3145728,4194304⟩ : Box) = some ((⟨31457280,31981568,13107200,13631488,3145728,3670016⟩ : Box), (⟨31457280,31981568,13107200,13631488,3670016,4194304⟩ : Box)) := by decide +kernel
+theorem good3 : RootGood SqPack.T2.D7Side18.table 18 (⟨31457280,31981568,13107200,13631488,3145728,4194304⟩ : Box) := RootGood.of_split cut3 good1 good2
+theorem cut4 : split 'T' (⟨31457280,31981568,13107200,13631488,2097152,4194304⟩ : Box) = some ((⟨31457280,31981568,13107200,13631488,2097152,3145728⟩ : Box), (⟨31457280,31981568,13107200,13631488,3145728,4194304⟩ : Box)) := by decide +kernel
+theorem good4 : RootGood SqPack.T2.D7Side18.table 18 (⟨31457280,31981568,13107200,13631488,2097152,4194304⟩ : Box) := RootGood.of_split cut4 good0 good3
+
+theorem top : (⟨31457280,31981568,13107200,13631488,2097152,4194304⟩ : Box) = rootBox 60 25 2097152 4194304 := by decide +kernel
+
+theorem good : RootGood SqPack.T2.D7Side18.table 18 (rootBox 60 25 2097152 4194304) := top ▸ good4
+
+#print axioms good
+
+end SqPack.T5.F1b.R_60_25_3
+
+open SqPack.T2.D7Side18.Regional
+namespace SqPack.T5.F1b.Q_60_25_3
+def rows : List Address := [(60,25,2097152,4194304)]
+theorem paid : Paid rows := consPaid R_60_25_3.good (nilPaid)
+#print axioms paid
+end SqPack.T5.F1b.Q_60_25_3
