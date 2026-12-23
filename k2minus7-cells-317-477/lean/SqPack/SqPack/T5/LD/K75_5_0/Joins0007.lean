@@ -1,0 +1,190 @@
+import SqPack.T5.LD.K75_5_0.Board
+import SqPack.T5.FittedPhase
+import SqPack.T5.LD.K75_5_0.Joins0006
+import SqPack.T5.LD.K75_5_0.Bills0019
+import SqPack.T5.LD.K75_5_0.Bills0020
+import SqPack.T5.LD.K75_5_0.Bills0021
+import SqPack.T5.LD.K75_5_0.Bills0022
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.R12Near SqPack.T2.D7Side18.Moving
+open SqPack.T5.RunMass SqPack.T5.RunPrice
+namespace SqPack.T5.LD.K75_5_0
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option linter.style.longLine false
+theorem gp1s0x1097 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (23/64)⟩, ⟨(15/2), (3/8)⟩, ⟨(41/80), (3/4)⟩, ⟨(21/40), (1/2)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (23/64)⟩, ⟨(15/2), (3/8)⟩, ⟨(41/80), (3/4)⟩, ⟨(21/40), (1/2)⟩⟩) gp1s0x212e gp1s0x212f
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (23/64)⟩, ⟨(15/2), (3/8)⟩, ⟨(41/80), (3/4)⟩, ⟨(21/40), (1/2)⟩⟩)
+          · convert gp1s0x212e using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x212f using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x1097
+
+theorem gp1s0x84b : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (11/32)⟩, ⟨(15/2), (3/8)⟩, ⟨(41/80), (3/4)⟩, ⟨(21/40), (1/2)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (11/32)⟩, ⟨(15/2), (3/8)⟩, ⟨(41/80), (3/4)⟩, ⟨(21/40), (1/2)⟩⟩) gp1s0x1096 gp1s0x1097
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (11/32)⟩, ⟨(15/2), (3/8)⟩, ⟨(41/80), (3/4)⟩, ⟨(21/40), (1/2)⟩⟩)
+          · convert gp1s0x1096 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x1097 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x84b
+
+theorem gp1s0x425 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(41/80), (3/4)⟩, ⟨(21/40), (1/2)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(41/80), (3/4)⟩, ⟨(21/40), (1/2)⟩⟩) gp1s0x84a gp1s0x84b
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(41/80), (3/4)⟩, ⟨(21/40), (1/2)⟩⟩)
+          · convert gp1s0x84a using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x84b using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x425
+
+theorem gp1s0x212 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(21/40), (1/2)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(21/40), (1/2)⟩⟩) gp1s0x424 gp1s0x425
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(21/40), (1/2)⟩⟩)
+          · convert gp1s0x424 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x425 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x212
+
+theorem gp1s0x426 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(21/40), (1/2)⟩, ⟨(43/80), (1/4)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(21/40), (1/2)⟩, ⟨(43/80), (1/4)⟩⟩) gp1s0x84c gp1s0x84d
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(21/40), (1/2)⟩, ⟨(43/80), (1/4)⟩⟩)
+          · convert gp1s0x84c using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x84d using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x426
+
+theorem gp1s0x213 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(21/40), (1/2)⟩, ⟨(11/20), 0⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(21/40), (1/2)⟩, ⟨(11/20), 0⟩⟩) gp1s0x426 gp1s0x427
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(21/40), (1/2)⟩, ⟨(11/20), 0⟩⟩)
+          · convert gp1s0x426 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x427 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x213
+
+theorem gp1s0x109 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩) gp1s0x212 gp1s0x213
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (5/16)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩)
+          · convert gp1s0x212 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x213 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x109
+
+theorem gp1s0x84 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩) gp1s0x108 gp1s0x109
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩)
+          · convert gp1s0x108 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x109 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x84
+
+theorem gp1s0x214 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (5/16)⟩, ⟨(11/20), 0⟩, ⟨(23/40), (-1/2)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (5/16)⟩, ⟨(11/20), 0⟩, ⟨(23/40), (-1/2)⟩⟩) gp1s0x428 gp1s0x429
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (5/16)⟩, ⟨(11/20), 0⟩, ⟨(23/40), (-1/2)⟩⟩)
+          · convert gp1s0x428 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x429 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x214
+
+theorem gp1s0x10a : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(11/20), 0⟩, ⟨(23/40), (-1/2)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(11/20), 0⟩, ⟨(23/40), (-1/2)⟩⟩) gp1s0x214 gp1s0x215
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(11/20), 0⟩, ⟨(23/40), (-1/2)⟩⟩)
+          · convert gp1s0x214 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x215 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x10a
+
+theorem gp1s0x85 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(11/20), 0⟩, ⟨(3/5), (-1/1)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(11/20), 0⟩, ⟨(3/5), (-1/1)⟩⟩) gp1s0x10a gp1s0x10b
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(11/20), 0⟩, ⟨(3/5), (-1/1)⟩⟩)
+          · convert gp1s0x10a using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x10b using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x85
+
+theorem gp1s0x42 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(3/5), (-1/1)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(3/5), (-1/1)⟩⟩) gp1s0x84 gp1s0x85
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (1/4)⟩, ⟨(15/2), (3/8)⟩, ⟨(1/2), 1⟩, ⟨(3/5), (-1/1)⟩⟩)
+          · convert gp1s0x84 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x85 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x42
+
+theorem gp1s0x2181 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (25/64)⟩, ⟨(81/160), (7/8)⟩, ⟨(41/80), (3/4)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (25/64)⟩, ⟨(81/160), (7/8)⟩, ⟨(41/80), (3/4)⟩⟩) gp1s0x4302 gp1s0x4303
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (25/64)⟩, ⟨(81/160), (7/8)⟩, ⟨(41/80), (3/4)⟩⟩)
+          · convert gp1s0x4302 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x4303 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x2181
+
+theorem gp1s0x10c0 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (25/64)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (25/64)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩) gp1s0x2180 gp1s0x2181
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (25/64)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩)
+          · convert gp1s0x2180 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x2181 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x10c0
+
+theorem gp1s0x10c11 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(321/640), (31/32)⟩, ⟨(161/320), (15/16)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(321/640), (31/32)⟩, ⟨(161/320), (15/16)⟩⟩) gp1s0x21822 gp1s0x21823
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(321/640), (31/32)⟩, ⟨(161/320), (15/16)⟩⟩)
+          · convert gp1s0x21822 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x21823 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x10c11
+
+theorem gp1s0x8608 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(1/2), 1⟩, ⟨(161/320), (15/16)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(1/2), 1⟩, ⟨(161/320), (15/16)⟩⟩) gp1s0x10c10 gp1s0x10c11
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(1/2), 1⟩, ⟨(161/320), (15/16)⟩⟩)
+          · convert gp1s0x10c10 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x10c11 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x8608
+
+theorem gp1s0x4304 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(1/2), 1⟩, ⟨(81/160), (7/8)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(1/2), 1⟩, ⟨(81/160), (7/8)⟩⟩) gp1s0x8608 gp1s0x8609
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(1/2), 1⟩, ⟨(81/160), (7/8)⟩⟩)
+          · convert gp1s0x8608 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x8609 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x4304
+
+theorem gp1s0x2182 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩) gp1s0x4304 gp1s0x4305
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (51/128)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩)
+          · convert gp1s0x4304 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x4305 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x2182
+
+theorem gp1s0x10c1 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩) gp1s0x2182 gp1s0x2183
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (25/64)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩)
+          · convert gp1s0x2182 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x2183 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x10c1
+
+theorem gp1s0x860 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩) gp1s0x10c0 gp1s0x10c1
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(41/80), (3/4)⟩⟩)
+          · convert gp1s0x10c0 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x10c1 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x860
+
+theorem gp1s0x430 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(21/40), (1/2)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(21/40), (1/2)⟩⟩) gp1s0x860 gp1s0x861
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(21/40), (1/2)⟩⟩)
+          · convert gp1s0x860 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x861 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x430
+
+theorem gp1s0x218 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩) gp1s0x430 gp1s0x431
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (13/32)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩)
+          · convert gp1s0x430 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x431 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x218
+
+theorem gp1s0x10c : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (7/16)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (7/16)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩) gp1s0x218 gp1s0x219
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (7/16)⟩, ⟨(1/2), 1⟩, ⟨(11/20), 0⟩⟩)
+          · convert gp1s0x218 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x219 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x10c
+
+theorem gp1s0x86 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (7/16)⟩, ⟨(1/2), 1⟩, ⟨(3/5), (-1/1)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (7/16)⟩, ⟨(1/2), 1⟩, ⟨(3/5), (-1/1)⟩⟩) gp1s0x10c gp1s0x10d
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (7/16)⟩, ⟨(1/2), 1⟩, ⟨(3/5), (-1/1)⟩⟩)
+          · convert gp1s0x10c using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x10d using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x86
+
+theorem gp1s0x43 : Good SqPack.T2.D7Side18.table 0 (1/1024) ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (1/2)⟩, ⟨(1/2), 1⟩, ⟨(3/5), (-1/1)⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (1/2)⟩, ⟨(1/2), 1⟩, ⟨(3/5), (-1/1)⟩⟩) gp1s0x86 gp1s0x87
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(15/2), (3/8)⟩, ⟨(15/2), (1/2)⟩, ⟨(1/2), 1⟩, ⟨(3/5), (-1/1)⟩⟩)
+          · convert gp1s0x86 using 1 <;> norm_num [Rail.mid]
+          · convert gp1s0x87 using 1 <;> norm_num [Rail.mid]
+#print axioms gp1s0x43
+
+end SqPack.T5.LD.K75_5_0
