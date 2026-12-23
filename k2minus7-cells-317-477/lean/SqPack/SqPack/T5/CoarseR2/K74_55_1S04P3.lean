@@ -1,0 +1,47 @@
+import SqPack.T5.CoarseR2.K74_55_1Board
+import SqPack.T5.NearJoin
+import SqPack.T5.FittedPhase
+import SqPack.T5.CoarseR2.K74_55_1Pack008
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.R12Near SqPack.T2.D7Side18.Moving
+open SqPack.T5.RunMass SqPack.T5.RunPrice
+namespace SqPack.T5.CoarseR2
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option linter.style.longLine false
+private theorem K74_55_1S04P3_xGood : Good SqPack.T2.D7Side18.table (1/64) (9/512) ⟨⟨(37/5), 1⟩, ⟨(149/20), 0⟩, ⟨(11/2), 0⟩, ⟨(11/2), 1⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(37/5), 1⟩, ⟨(149/20), 0⟩, ⟨(11/2), 0⟩, ⟨(11/2), 1⟩⟩) K74_55_1L0100 K74_55_1L0101
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(37/5), 1⟩, ⟨(149/20), 0⟩, ⟨(11/2), 0⟩, ⟨(11/2), 1⟩⟩)
+          · convert K74_55_1L0100 using 1 <;> norm_num [Rail.mid]
+          · convert K74_55_1L0101 using 1 <;> norm_num [Rail.mid]
+private theorem K74_55_1S04P3_XYxGood : Good SqPack.T2.D7Side18.table (1/64) (9/512) ⟨⟨(149/20), 0⟩, ⟨(299/40), (-1/2)⟩, ⟨(11/2), (1/2)⟩, ⟨(11/2), 1⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(149/20), 0⟩, ⟨(299/40), (-1/2)⟩, ⟨(11/2), (1/2)⟩, ⟨(11/2), 1⟩⟩) K74_55_1L0103 K74_55_1L0104
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(149/20), 0⟩, ⟨(299/40), (-1/2)⟩, ⟨(11/2), (1/2)⟩, ⟨(11/2), 1⟩⟩)
+          · convert K74_55_1L0103 using 1 <;> norm_num [Rail.mid]
+          · convert K74_55_1L0104 using 1 <;> norm_num [Rail.mid]
+private theorem K74_55_1S04P3_XYXGood : Good SqPack.T2.D7Side18.table (1/64) (9/512) ⟨⟨(299/40), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), (1/2)⟩, ⟨(11/2), 1⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(299/40), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), (1/2)⟩, ⟨(11/2), 1⟩⟩) K74_55_1L0105 K74_55_1L0106
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(299/40), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), (1/2)⟩, ⟨(11/2), 1⟩⟩)
+          · convert K74_55_1L0105 using 1 <;> norm_num [Rail.mid]
+          · convert K74_55_1L0106 using 1 <;> norm_num [Rail.mid]
+private theorem K74_55_1S04P3_XYGood : Good SqPack.T2.D7Side18.table (1/64) (9/512) ⟨⟨(149/20), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), (1/2)⟩, ⟨(11/2), 1⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(149/20), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), (1/2)⟩, ⟨(11/2), 1⟩⟩) K74_55_1S04P3_XYxGood K74_55_1S04P3_XYXGood
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(149/20), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), (1/2)⟩, ⟨(11/2), 1⟩⟩)
+          · convert K74_55_1S04P3_XYxGood using 1 <;> norm_num [Rail.mid]
+          · convert K74_55_1S04P3_XYXGood using 1 <;> norm_num [Rail.mid]
+private theorem K74_55_1S04P3_XGood : Good SqPack.T2.D7Side18.table (1/64) (9/512) ⟨⟨(149/20), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), 0⟩, ⟨(11/2), 1⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(149/20), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), 0⟩, ⟨(11/2), 1⟩⟩) K74_55_1L0102 K74_55_1S04P3_XYGood
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(149/20), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), 0⟩, ⟨(11/2), 1⟩⟩)
+          · convert K74_55_1L0102 using 1 <;> norm_num [Rail.mid]
+          · convert K74_55_1S04P3_XYGood using 1 <;> norm_num [Rail.mid]
+private theorem K74_55_1S04P3_rootGood : Good SqPack.T2.D7Side18.table (1/64) (9/512) ⟨⟨(37/5), 1⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), 0⟩, ⟨(11/2), 1⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(37/5), 1⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), 0⟩, ⟨(11/2), 1⟩⟩) K74_55_1S04P3_xGood K74_55_1S04P3_XGood
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(37/5), 1⟩, ⟨(15/2), (-1/1)⟩, ⟨(11/2), 0⟩, ⟨(11/2), 1⟩⟩)
+          · convert K74_55_1S04P3_xGood using 1 <;> norm_num [Rail.mid]
+          · convert K74_55_1S04P3_XGood using 1 <;> norm_num [Rail.mid]
+private theorem K74_55_1S04P3_root : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 74 55 .middle .left (1/64) (9/512) := by
+  apply SqPack.T5.FittedPhase.of_good (wall := (16091/16384)) (by norm_num) (by norm_num [inset])
+  convert K74_55_1S04P3_rootGood using 1 <;> norm_num [SqPack.T5.FittedPhase.panel,SqPack.T5.FittedPhase.edges]
+theorem paidK74_55_1S04P3 : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 74 55 .middle .left (1/64) (9/512) := K74_55_1S04P3_root
+#print axioms paidK74_55_1S04P3
+end SqPack.T5.CoarseR2

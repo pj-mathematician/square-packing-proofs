@@ -1,0 +1,93 @@
+import SqPack.T5.F1a.S_62_51_4_0
+import SqPack.T5.F1a.S_62_51_4_1
+import SqPack.T5.F1a.S_62_51_4_2
+import SqPack.T5.F1a.S_62_51_4_3
+import SqPack.T5.F1a.S_62_51_4_4
+import SqPack.T5.F1a.S_62_51_4_5
+import SqPack.T5.F1a.S_62_51_4_6
+import SqPack.T5.F1a.S_62_51_4_7
+import SqPack.T5.F1a.S_62_51_4_8
+import SqPack.T5.F1a.S_62_51_4_9
+import SqPack.T5.F1a.S_62_51_4_10
+import SqPack.T5.F1a.S_62_51_4_11
+import SqPack.T5.F1a.S_62_51_4_12
+import SqPack.T5.F1a.S_62_51_4_13
+import SqPack.T5.F1a.S_62_51_4_14
+import SqPack.T5.F1a.S_62_51_4_15
+import SqPack.T5.F1a.S_62_51_4_16
+import SqPack.T5.F1a.S_62_51_4_17
+import SqPack.T2.D7Side18.Regional
+set_option linter.style.longLine false
+set_option Elab.async false
+namespace SqPack.T5.F1a.R_62_51_4
+
+open SqPack.Funded.Tree (Box Lines split)
+open SqPack.T2 SqPack.T2.LineTree
+
+theorem good0 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,33030144,26738688,27262976,4194304,5767168⟩ : Box) := S_62_51_4_0.good
+theorem good1 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,32768000,26738688,27262976,5767168,6553600⟩ : Box) := S_62_51_4_1.good
+theorem good2 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,26738688,27000832,5767168,6553600⟩ : Box) := S_62_51_4_2.good
+theorem good3 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,27000832,27262976,5767168,6160384⟩ : Box) := S_62_51_4_3.good
+theorem good4 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,32899072,27000832,27262976,6160384,6553600⟩ : Box) := S_62_51_4_4.good
+theorem good5 : RootGood SqPack.T2.D7Side18.table 18 (⟨32899072,33030144,27000832,27131904,6160384,6553600⟩ : Box) := S_62_51_4_5.good
+theorem good6 : RootGood SqPack.T2.D7Side18.table 18 (⟨32899072,33030144,27131904,27262976,6160384,6356992⟩ : Box) := S_62_51_4_6.good
+theorem good7 : RootGood SqPack.T2.D7Side18.table 18 (⟨32899072,33030144,27131904,27262976,6356992,6553600⟩ : Box) := S_62_51_4_7.good
+theorem cut8 : split 'T' (⟨32899072,33030144,27131904,27262976,6160384,6553600⟩ : Box) = some ((⟨32899072,33030144,27131904,27262976,6160384,6356992⟩ : Box), (⟨32899072,33030144,27131904,27262976,6356992,6553600⟩ : Box)) := by decide +kernel
+theorem good8 : RootGood SqPack.T2.D7Side18.table 18 (⟨32899072,33030144,27131904,27262976,6160384,6553600⟩ : Box) := RootGood.of_split cut8 good6 good7
+theorem cut9 : split 'Y' (⟨32899072,33030144,27000832,27262976,6160384,6553600⟩ : Box) = some ((⟨32899072,33030144,27000832,27131904,6160384,6553600⟩ : Box), (⟨32899072,33030144,27131904,27262976,6160384,6553600⟩ : Box)) := by decide +kernel
+theorem good9 : RootGood SqPack.T2.D7Side18.table 18 (⟨32899072,33030144,27000832,27262976,6160384,6553600⟩ : Box) := RootGood.of_split cut9 good5 good8
+theorem cut10 : split 'X' (⟨32768000,33030144,27000832,27262976,6160384,6553600⟩ : Box) = some ((⟨32768000,32899072,27000832,27262976,6160384,6553600⟩ : Box), (⟨32899072,33030144,27000832,27262976,6160384,6553600⟩ : Box)) := by decide +kernel
+theorem good10 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,27000832,27262976,6160384,6553600⟩ : Box) := RootGood.of_split cut10 good4 good9
+theorem cut11 : split 'T' (⟨32768000,33030144,27000832,27262976,5767168,6553600⟩ : Box) = some ((⟨32768000,33030144,27000832,27262976,5767168,6160384⟩ : Box), (⟨32768000,33030144,27000832,27262976,6160384,6553600⟩ : Box)) := by decide +kernel
+theorem good11 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,27000832,27262976,5767168,6553600⟩ : Box) := RootGood.of_split cut11 good3 good10
+theorem cut12 : split 'Y' (⟨32768000,33030144,26738688,27262976,5767168,6553600⟩ : Box) = some ((⟨32768000,33030144,26738688,27000832,5767168,6553600⟩ : Box), (⟨32768000,33030144,27000832,27262976,5767168,6553600⟩ : Box)) := by decide +kernel
+theorem good12 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,26738688,27262976,5767168,6553600⟩ : Box) := RootGood.of_split cut12 good2 good11
+theorem cut13 : split 'X' (⟨32505856,33030144,26738688,27262976,5767168,6553600⟩ : Box) = some ((⟨32505856,32768000,26738688,27262976,5767168,6553600⟩ : Box), (⟨32768000,33030144,26738688,27262976,5767168,6553600⟩ : Box)) := by decide +kernel
+theorem good13 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,33030144,26738688,27262976,5767168,6553600⟩ : Box) := RootGood.of_split cut13 good1 good12
+theorem good14 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,32636928,26738688,27000832,6553600,6946816⟩ : Box) := S_62_51_4_8.good
+theorem good15 : RootGood SqPack.T2.D7Side18.table 18 (⟨32636928,32768000,26738688,26869760,6553600,6946816⟩ : Box) := S_62_51_4_9.good
+theorem good16 : RootGood SqPack.T2.D7Side18.table 18 (⟨32636928,32768000,26869760,27000832,6553600,6946816⟩ : Box) := S_62_51_4_10.good
+theorem cut17 : split 'Y' (⟨32636928,32768000,26738688,27000832,6553600,6946816⟩ : Box) = some ((⟨32636928,32768000,26738688,26869760,6553600,6946816⟩ : Box), (⟨32636928,32768000,26869760,27000832,6553600,6946816⟩ : Box)) := by decide +kernel
+theorem good17 : RootGood SqPack.T2.D7Side18.table 18 (⟨32636928,32768000,26738688,27000832,6553600,6946816⟩ : Box) := RootGood.of_split cut17 good15 good16
+theorem cut18 : split 'X' (⟨32505856,32768000,26738688,27000832,6553600,6946816⟩ : Box) = some ((⟨32505856,32636928,26738688,27000832,6553600,6946816⟩ : Box), (⟨32636928,32768000,26738688,27000832,6553600,6946816⟩ : Box)) := by decide +kernel
+theorem good18 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,32768000,26738688,27000832,6553600,6946816⟩ : Box) := RootGood.of_split cut18 good14 good17
+theorem good19 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,32768000,26738688,27000832,6946816,7340032⟩ : Box) := S_62_51_4_11.good
+theorem cut20 : split 'T' (⟨32505856,32768000,26738688,27000832,6553600,7340032⟩ : Box) = some ((⟨32505856,32768000,26738688,27000832,6553600,6946816⟩ : Box), (⟨32505856,32768000,26738688,27000832,6946816,7340032⟩ : Box)) := by decide +kernel
+theorem good20 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,32768000,26738688,27000832,6553600,7340032⟩ : Box) := RootGood.of_split cut20 good18 good19
+theorem good21 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,32768000,27000832,27262976,6553600,7340032⟩ : Box) := S_62_51_4_12.good
+theorem cut22 : split 'Y' (⟨32505856,32768000,26738688,27262976,6553600,7340032⟩ : Box) = some ((⟨32505856,32768000,26738688,27000832,6553600,7340032⟩ : Box), (⟨32505856,32768000,27000832,27262976,6553600,7340032⟩ : Box)) := by decide +kernel
+theorem good22 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,32768000,26738688,27262976,6553600,7340032⟩ : Box) := RootGood.of_split cut22 good20 good21
+theorem good23 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,32899072,26738688,27000832,6553600,6946816⟩ : Box) := S_62_51_4_13.good
+theorem good24 : RootGood SqPack.T2.D7Side18.table 18 (⟨32899072,33030144,26738688,27000832,6553600,6946816⟩ : Box) := S_62_51_4_14.good
+theorem cut25 : split 'X' (⟨32768000,33030144,26738688,27000832,6553600,6946816⟩ : Box) = some ((⟨32768000,32899072,26738688,27000832,6553600,6946816⟩ : Box), (⟨32899072,33030144,26738688,27000832,6553600,6946816⟩ : Box)) := by decide +kernel
+theorem good25 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,26738688,27000832,6553600,6946816⟩ : Box) := RootGood.of_split cut25 good23 good24
+theorem good26 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,26738688,27000832,6946816,7340032⟩ : Box) := S_62_51_4_15.good
+theorem cut27 : split 'T' (⟨32768000,33030144,26738688,27000832,6553600,7340032⟩ : Box) = some ((⟨32768000,33030144,26738688,27000832,6553600,6946816⟩ : Box), (⟨32768000,33030144,26738688,27000832,6946816,7340032⟩ : Box)) := by decide +kernel
+theorem good27 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,26738688,27000832,6553600,7340032⟩ : Box) := RootGood.of_split cut27 good25 good26
+theorem good28 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,27000832,27262976,6553600,6946816⟩ : Box) := S_62_51_4_16.good
+theorem good29 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,27000832,27262976,6946816,7340032⟩ : Box) := S_62_51_4_17.good
+theorem cut30 : split 'T' (⟨32768000,33030144,27000832,27262976,6553600,7340032⟩ : Box) = some ((⟨32768000,33030144,27000832,27262976,6553600,6946816⟩ : Box), (⟨32768000,33030144,27000832,27262976,6946816,7340032⟩ : Box)) := by decide +kernel
+theorem good30 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,27000832,27262976,6553600,7340032⟩ : Box) := RootGood.of_split cut30 good28 good29
+theorem cut31 : split 'Y' (⟨32768000,33030144,26738688,27262976,6553600,7340032⟩ : Box) = some ((⟨32768000,33030144,26738688,27000832,6553600,7340032⟩ : Box), (⟨32768000,33030144,27000832,27262976,6553600,7340032⟩ : Box)) := by decide +kernel
+theorem good31 : RootGood SqPack.T2.D7Side18.table 18 (⟨32768000,33030144,26738688,27262976,6553600,7340032⟩ : Box) := RootGood.of_split cut31 good27 good30
+theorem cut32 : split 'X' (⟨32505856,33030144,26738688,27262976,6553600,7340032⟩ : Box) = some ((⟨32505856,32768000,26738688,27262976,6553600,7340032⟩ : Box), (⟨32768000,33030144,26738688,27262976,6553600,7340032⟩ : Box)) := by decide +kernel
+theorem good32 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,33030144,26738688,27262976,6553600,7340032⟩ : Box) := RootGood.of_split cut32 good22 good31
+theorem cut33 : split 'T' (⟨32505856,33030144,26738688,27262976,5767168,7340032⟩ : Box) = some ((⟨32505856,33030144,26738688,27262976,5767168,6553600⟩ : Box), (⟨32505856,33030144,26738688,27262976,6553600,7340032⟩ : Box)) := by decide +kernel
+theorem good33 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,33030144,26738688,27262976,5767168,7340032⟩ : Box) := RootGood.of_split cut33 good13 good32
+theorem cut34 : split 'T' (⟨32505856,33030144,26738688,27262976,4194304,7340032⟩ : Box) = some ((⟨32505856,33030144,26738688,27262976,4194304,5767168⟩ : Box), (⟨32505856,33030144,26738688,27262976,5767168,7340032⟩ : Box)) := by decide +kernel
+theorem good34 : RootGood SqPack.T2.D7Side18.table 18 (⟨32505856,33030144,26738688,27262976,4194304,7340032⟩ : Box) := RootGood.of_split cut34 good0 good33
+
+theorem top : (⟨32505856,33030144,26738688,27262976,4194304,7340032⟩ : Box) = rootBox 62 51 4194304 7340032 := by decide +kernel
+
+theorem good : RootGood SqPack.T2.D7Side18.table 18 (rootBox 62 51 4194304 7340032) := top ▸ good34
+
+#print axioms good
+
+end SqPack.T5.F1a.R_62_51_4
+
+open SqPack.T2.D7Side18.Regional
+namespace SqPack.T5.F1a.Q_62_51_4
+def rows : List Address := [(62,51,4194304,7340032)]
+theorem paid : Paid rows := consPaid R_62_51_4.good (nilPaid)
+#print axioms paid
+end SqPack.T5.F1a.Q_62_51_4

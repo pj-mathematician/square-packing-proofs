@@ -1,0 +1,105 @@
+import SqPack.T5.Geo22.P00026
+import SqPack.T5.Geo22.P00060
+import SqPack.T5.Geo22.P00130
+import SqPack.T5.Geo22.P00152
+import SqPack.T5.Geo22.P00177
+import SqPack.T5.Geo22.P00218
+import SqPack.T5.Geo22.P00243
+import SqPack.T5.Geo22.P00246
+import SqPack.T5.Geo22.P00293
+import SqPack.T5.Cell19.PanelEq
+import SqPack.T5.Cell22.Runs10.Same
+section
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.D7Side18.Moving
+open SqPack.T5.FittedPhase SqPack.T5.RunMass SqPack.T5.RunPrice SqPack.T5.Cell19.TickPrice SqPack.T5.Cell22.Literal
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T5.Cell22.M90N12B1
+private noncomputable def hw : List (List GridLayer) := [[⟨7,21,178,1⟩,⟨7,31,158,1⟩,⟨7,51,118,2⟩,⟨7,71,78,1⟩,⟨7,81,9,2⟩,⟨7,81,8,1047⟩,⟨7,81,5,3173⟩,⟨7,84,2,26502⟩,⟨7,84,1,49440⟩,⟨7,87,2,1256257⟩,⟨7,88,1,4651095⟩,⟨7,91,9,3⟩,⟨7,91,8,312⟩,⟨7,91,2,4952⟩,⟨7,91,1,3372504⟩,⟨7,94,5,538⟩,⟨7,94,2,57723⟩,⟨7,95,1,287⟩],[⟨8,13,194,1⟩,⟨8,22,176,1⟩,⟨8,31,158,2⟩,⟨8,32,156,1⟩,⟨8,51,118,1⟩,⟨8,52,116,8⟩,⟨8,72,76,5⟩,⟨8,82,19,2⟩,⟨8,82,16,60⟩,⟨8,82,9,32⟩,⟨8,82,6,4473783⟩,⟨8,82,5,137073⟩,⟨8,84,3,1832608⟩,⟨8,85,2,273732⟩,⟨8,85,1,49817⟩,⟨8,89,2,796455⟩,⟨8,89,1,1468408⟩,⟨8,92,6,4186175⟩,⟨8,92,5,552145⟩,⟨8,92,1,206344⟩,⟨8,94,3,1136052⟩,⟨8,95,2,55344⟩,⟨8,96,1,135359⟩],[⟨9,11,198,1⟩,⟨9,12,196,11⟩,⟨9,19,182,8⟩,⟨9,22,176,25986⟩,⟨9,41,138,491659⟩,⟨9,51,118,934902⟩,⟨9,61,98,977432⟩,⟨9,61,47,21790⟩,⟨9,71,37,68477⟩,⟨9,71,27,398843⟩,⟨9,81,17,189834⟩,⟨9,81,9,231589⟩,⟨9,81,7,800370⟩,⟨9,82,6,4511067⟩,⟨9,82,5,243515⟩,⟨9,83,4,629922⟩,⟨9,83,3,1852497⟩,⟨9,84,2,838280⟩,⟨9,84,1,104474⟩,⟨9,89,1,435656⟩,⟨9,91,7,411428⟩,⟨9,92,6,5199925⟩,⟨9,93,5,97567⟩,⟨9,93,4,980300⟩,⟨9,93,3,1294487⟩,⟨9,94,2,1464920⟩,⟨9,95,1,35870⟩],[⟨10,0,220,40374⟩,⟨10,1,218,65635⟩,⟨10,2,216,215489⟩,⟨10,3,214,1631065⟩,⟨10,11,198,737429⟩,⟨10,21,178,3039477⟩,⟨10,31,158,3073819⟩,⟨10,41,138,1098087⟩,⟨10,51,118,128772⟩,⟨10,61,98,278262⟩,⟨10,71,78,259168⟩,⟨10,81,58,440447⟩,⟨10,81,9,262035⟩,⟨10,81,8,2491171⟩,⟨10,82,7,286405⟩,⟨10,82,6,1416058⟩,⟨10,83,5,870132⟩,⟨10,83,4,617736⟩,⟨10,84,3,1294463⟩,⟨10,84,2,867645⟩,⟨10,85,1,65237⟩,⟨10,91,38,357054⟩,⟨10,91,9,35784⟩,⟨10,91,8,2599878⟩,⟨10,92,7,261928⟩,⟨10,92,6,1445820⟩,⟨10,93,5,233031⟩,⟨10,93,4,1184773⟩,⟨10,94,3,573990⟩,⟨10,94,2,1306463⟩,⟨10,94,1,66818⟩],[⟨11,29,162,1⟩,⟨11,42,136,1⟩,⟨11,52,116,1⟩,⟨11,62,96,2⟩,⟨11,62,39,1⟩,⟨11,82,9,40157⟩,⟨11,82,8,6834⟩,⟨11,84,6,24010⟩,⟨11,84,4,47825⟩,⟨11,84,2,262557⟩,⟨11,84,1,323146⟩,⟨11,87,1,143474⟩,⟨11,89,1,91233⟩,⟨11,92,9,20449⟩,⟨11,92,4,14802⟩,⟨11,92,1,318504⟩,⟨11,94,2,554315⟩,⟨11,94,1,45073⟩],[⟨12,41,138,1⟩,⟨12,42,62,1⟩,⟨12,86,8,1⟩,⟨12,86,7,8⟩,⟨12,87,6,9⟩,⟨12,87,5,151⟩,⟨12,87,4,118300⟩,⟨12,88,3,93077⟩,⟨12,88,2,35101⟩,⟨12,89,1,669937⟩,⟨12,96,8,2⟩,⟨12,96,7,43⟩,⟨12,96,6,2⟩],[⟨13,21,178,1⟩,⟨13,43,134,1⟩,⟨13,54,112,2⟩,⟨13,63,94,2⟩,⟨13,73,21,1⟩,⟨13,85,9,3⟩,⟨13,86,8,3⟩,⟨13,86,5,164⟩,⟨13,86,2,92635⟩,⟨13,87,1,1017422⟩,⟨13,89,2,3147073⟩,⟨13,89,1,3334722⟩,⟨13,92,2,131⟩,⟨13,92,1,46064⟩,⟨13,95,9,4⟩,⟨13,96,5,7⟩,⟨13,96,2,43857⟩],[⟨14,13,194,1⟩,⟨14,31,158,1⟩,⟨14,52,116,1⟩,⟨14,62,96,1⟩,⟨14,62,39,1⟩,⟨14,82,9,6⟩,⟨14,82,6,17⟩,⟨14,84,4,22927⟩,⟨14,85,3,1049747⟩,⟨14,85,1,1750123⟩,⟨14,87,1,888877⟩,⟨14,89,2,5676127⟩,⟨14,89,1,4205333⟩,⟨14,92,9,2⟩,⟨14,92,6,178⟩,⟨14,92,1,70563⟩,⟨14,94,4,30792⟩,⟨14,95,3,302240⟩,⟨14,95,1,1525514⟩],[⟨15,12,196,1⟩,⟨15,21,178,2⟩,⟨15,31,158,1⟩,⟨15,71,78,1⟩,⟨15,81,58,2⟩,⟨15,81,9,2769⟩,⟨15,81,5,907936⟩,⟨15,84,2,738647⟩,⟨15,84,1,1996046⟩,⟨15,87,3,772071⟩,⟨15,87,2,7115558⟩,⟨15,88,1,5365625⟩,⟨15,91,9,83107⟩,⟨15,91,2,8988886⟩,⟨15,91,1,3298273⟩,⟨15,94,6,4387⟩,⟨15,94,2,299004⟩,⟨15,94,1,2602659⟩],[⟨16,11,198,1⟩,⟨16,31,158,1⟩,⟨16,81,58,1⟩,⟨16,81,9,2⟩,⟨16,81,8,140⟩,⟨16,82,7,1542241⟩,⟨16,82,6,2686869⟩,⟨16,82,4,4104929⟩,⟨16,84,2,635071⟩,⟨16,85,1,176531⟩,⟨16,87,1,10150790⟩,⟨16,91,9,3⟩,⟨16,91,8,394⟩,⟨16,92,7,685302⟩,⟨16,92,6,8281276⟩,⟨16,92,4,565476⟩,⟨16,93,3,797240⟩,⟨16,94,2,2506733⟩,⟨16,95,1,673960⟩],[⟨17,11,198,1⟩,⟨17,21,178,1⟩,⟨17,61,98,1⟩,⟨17,81,9,3⟩,⟨17,81,8,35⟩,⟨17,83,6,128⟩,⟨17,83,5,13144⟩,⟨17,83,4,4767116⟩,⟨17,83,2,129810⟩,⟨17,86,1,9304955⟩,⟨17,91,38,1⟩,⟨17,91,9,4⟩,⟨17,91,8,2⟩,⟨17,92,7,146⟩,⟨17,92,6,74⟩,⟨17,93,5,19727⟩,⟨17,93,4,1644268⟩,⟨17,93,1,9758877⟩,⟨17,95,2,417692⟩,⟨17,96,1,9237360⟩],[⟨18,11,198,1⟩,⟨18,18,184,2⟩,⟨18,61,98,2⟩,⟨18,71,78,1⟩,⟨18,81,9,8483⟩,⟨18,81,8,1305026⟩,⟨18,82,7,784509⟩,⟨18,82,6,948872⟩,⟨18,82,4,1638411⟩,⟨18,84,2,7632934⟩,⟨18,85,1,1620724⟩,⟨18,87,1,3557255⟩,⟨18,91,38,2⟩,⟨18,91,9,167776⟩,⟨18,91,8,1417505⟩,⟨18,92,7,869321⟩,⟨18,92,6,680486⟩,⟨18,92,4,1037447⟩,⟨18,92,1,3977740⟩,⟨18,94,2,8228154⟩,⟨18,95,1,1374564⟩]]
+private noncomputable def vw : List (List GridLayer) := [[⟨85,2,216,2⟩,⟨85,6,6,29⟩,⟨85,6,5,1005946⟩,⟨85,6,4,121284⟩,⟨85,7,3,1520208⟩,⟨85,8,2,1663406⟩,⟨85,9,1,24478999⟩,⟨85,13,194,16⟩,⟨85,13,18,130⟩,⟨85,13,8,419310⟩,⟨85,13,1,76332⟩,⟨85,15,6,1496979⟩,⟨85,15,5,1070784⟩,⟨85,16,4,1429339⟩,⟨85,16,1,6338056⟩,⟨85,18,2,3777924⟩,⟨85,18,1,3567625⟩],[⟨86,2,216,1⟩,⟨86,3,214,1⟩,⟨86,4,212,1⟩,⟨86,6,208,3⟩,⟨86,6,6,6826⟩,⟨86,6,5,741638⟩,⟨86,7,4,166856⟩,⟨86,7,3,1300165⟩,⟨86,8,2,1417712⟩,⟨86,9,1,22008393⟩,⟨86,13,194,19617⟩,⟨86,13,20,225857⟩,⟨86,13,9,160920⟩,⟨86,13,8,1902377⟩,⟨86,13,7,1361408⟩,⟨86,13,1,201902⟩,⟨86,15,5,159518⟩,⟨86,16,4,546043⟩,⟨86,17,3,2986426⟩,⟨86,17,1,2449666⟩],[⟨87,2,216,1⟩,⟨87,4,212,1⟩,⟨87,5,210,8⟩,⟨87,6,208,968⟩,⟨87,6,16,772446⟩,⟨87,6,7,66027⟩,⟨87,6,4,461309⟩,⟨87,7,3,1774981⟩,⟨87,8,2,2138012⟩,⟨87,9,1,28735830⟩,⟨87,11,2,68469⟩,⟨87,12,1,37943⟩,⟨87,14,8,637744⟩,⟨87,15,7,190875⟩,⟨87,15,6,578852⟩,⟨87,15,5,416246⟩,⟨87,16,4,1688330⟩,⟨87,16,1,908175⟩,⟨87,18,2,1784664⟩],[⟨88,2,216,1⟩,⟨88,4,212,1⟩,⟨88,5,210,383⟩,⟨88,5,19,4156⟩,⟨88,5,9,333900⟩,⟨88,7,7,62750⟩,⟨88,7,6,84441⟩,⟨88,7,5,111601⟩,⟨88,7,4,280937⟩,⟨88,7,3,1158713⟩,⟨88,8,2,725217⟩,⟨88,9,1,17366307⟩,⟨88,15,9,188⟩,⟨88,15,8,129291⟩,⟨88,15,6,407373⟩,⟨88,15,5,801014⟩,⟨88,15,2,39130⟩,⟨88,15,1,4367912⟩,⟨88,18,2,1715467⟩],[⟨89,3,214,1⟩,⟨89,4,17,1⟩,⟨89,5,16,6⟩,⟨89,5,10,465⟩,⟨89,6,9,9788⟩,⟨89,6,6,337456⟩,⟨89,6,5,605882⟩,⟨89,6,4,493402⟩,⟨89,7,3,233175⟩,⟨89,8,2,1165795⟩,⟨89,9,1,21748502⟩,⟨89,13,2,358854⟩,⟨89,14,1,1314258⟩,⟨89,16,5,102706⟩,⟨89,16,4,2879⟩,⟨89,17,3,1141125⟩,⟨89,18,2,749483⟩],[⟨90,2,216,1666⟩,⟨90,3,214,867511⟩,⟨90,3,27,329091⟩,⟨90,3,17,160650⟩,⟨90,3,7,5764285⟩,⟨90,4,6,8178768⟩,⟨90,5,5,13185985⟩,⟨90,6,4,14395246⟩,⟨90,7,3,23811962⟩,⟨90,8,2,23404372⟩,⟨90,9,1,87637713⟩,⟨90,11,9,1992505⟩,⟨90,12,8,11289498⟩,⟨90,13,7,4215806⟩,⟨90,13,3,16125403⟩,⟨90,13,2,3157056⟩,⟨90,14,1,10522906⟩,⟨90,17,3,13954984⟩,⟨90,17,2,4760991⟩,⟨90,18,1,5074487⟩],[⟨91,3,214,1⟩,⟨91,5,16,1⟩,⟨91,5,15,1⟩,⟨91,6,14,6⟩,⟨91,6,5,599379⟩,⟨91,6,4,6509⟩,⟨91,7,3,1149794⟩,⟨91,7,1,1302602⟩,⟨91,9,1,20932682⟩,⟨91,12,8,10⟩,⟨91,12,3,107⟩,⟨91,13,2,256974⟩,⟨91,14,1,813897⟩,⟨91,16,4,529⟩,⟨91,17,3,499868⟩,⟨91,18,2,728042⟩],[⟨92,3,214,1⟩,⟨92,4,212,1⟩,⟨92,5,210,13⟩,⟨92,5,16,171⟩,⟨92,5,8,356⟩,⟨92,5,7,44681⟩,⟨92,5,6,268981⟩,⟨92,6,5,428953⟩,⟨92,7,4,688641⟩,⟨92,7,3,617111⟩,⟨92,8,2,763177⟩,⟨92,9,1,17734936⟩,⟨92,14,7,416530⟩,⟨92,15,6,3651⟩,⟨92,15,1,6570290⟩,⟨92,17,4,11277⟩,⟨92,17,3,1512387⟩,⟨92,18,2,1980946⟩],[⟨93,2,216,1⟩,⟨93,5,210,4⟩,⟨93,6,208,4⟩,⟨93,6,6,907716⟩,⟨93,6,4,421571⟩,⟨93,7,3,1608807⟩,⟨93,8,2,2076970⟩,⟨93,9,1,27392291⟩,⟨93,11,1,482140⟩,⟨93,13,194,21651⟩,⟨93,14,192,43901⟩,⟨93,15,190,343004⟩,⟨93,15,7,698101⟩,⟨93,15,6,995803⟩,⟨93,16,5,498702⟩,⟨93,16,4,369498⟩,⟨93,16,1,79218⟩,⟨93,18,2,1593359⟩],[⟨94,2,216,1⟩,⟨94,3,214,1⟩,⟨94,4,212,1⟩,⟨94,5,7,1⟩,⟨94,6,6,9452⟩,⟨94,6,5,718390⟩,⟨94,7,4,183895⟩,⟨94,7,3,1225787⟩,⟨94,8,2,1346683⟩,⟨94,9,1,21232507⟩,⟨94,13,194,11993⟩,⟨94,13,29,15251⟩,⟨94,13,19,814539⟩,⟨94,13,8,477953⟩,⟨94,14,7,1131894⟩,⟨94,14,6,74761⟩,⟨94,14,1,2419383⟩,⟨94,16,4,1849776⟩,⟨94,17,3,3247384⟩,⟨94,17,1,942647⟩],[⟨95,2,216,2⟩,⟨95,6,6,209⟩,⟨95,6,5,906828⟩,⟨95,6,4,321217⟩,⟨95,7,3,1480429⟩,⟨95,8,2,1696017⟩,⟨95,9,1,24481599⟩,⟨95,13,194,12⟩,⟨95,13,18,12241⟩,⟨95,13,8,369388⟩,⟨95,13,1,415028⟩,⟨95,15,6,1260311⟩,⟨95,15,5,1464640⟩,⟨95,16,4,1766556⟩,⟨95,16,1,6157434⟩,⟨95,18,2,3325837⟩,⟨95,18,1,3370537⟩],[⟨96,2,216,1⟩,⟨96,3,214,1⟩,⟨96,4,212,1⟩,⟨96,6,208,2⟩,⟨96,6,6,1946⟩,⟨96,6,5,959449⟩,⟨96,7,4,196976⟩,⟨96,7,3,1126604⟩,⟨96,8,2,1528497⟩,⟨96,9,1,21719915⟩,⟨96,13,194,15051⟩,⟨96,13,20,73904⟩,⟨96,13,19,102599⟩,⟨96,13,9,411393⟩,⟨96,13,8,1719897⟩,⟨96,13,7,423828⟩,⟨96,14,6,340321⟩,⟨96,14,1,1353112⟩,⟨96,16,4,1611372⟩,⟨96,17,3,3521632⟩,⟨96,17,1,510697⟩]]
+private theorem hx : window SqPack.T5.Cell22.Runs10.atlas 90 12 = hw := by decide +kernel
+private theorem vy : window SqPack.T5.Cell22.Runs10.atlas 12 90 = vw := by decide +kernel
+private noncomputable def r0 : Panel := relative .left .left 0 0
+private noncomputable def hg0 : List (List ℕ) := [[],[10,6],[5,0,6,7],[3,0,0,0,0,5,9],[],[],[10],[11],[10,0,1],[5,0,3,3],[17],[]]
+private noncomputable def vg0 : List (List ℕ) := [[],[9,3,0],[4,2,1],[11],[10],[1,2,0,0,0,0,0,0,0,0,0,0,0,0],[8],[11,2],[7],[9],[6],[]]
+private theorem geom0 : SqPack.T5.Geo22.S16e0e5ee3ce5e678.fees.valid (1/128) (1/32) r0 = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo22.S16e0e5ee3ce5e678.valid
+private theorem cents0 : SqPack.T5.Geo22.S16e0e5ee3ce5e678.fees.pass 90 12 (select hg0 hw) (select vg0 vw) = true := by decide +kernel
+private theorem g0 : At table 90 12 (1/128) (1/32) r0 := windowAt SqPack.T5.Cell22.Runs10.same 90 12 hx vy (by decide +kernel) (by decide +kernel) geom0 hg0 vg0 cents0
+private theorem f0 : Paid table 22 90 12 .left .left (1/128) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g0
+private noncomputable def r1 : Panel := relative .left .middle 0 0
+private noncomputable def hg1 : List (List ℕ) := [[],[10,6],[4,0,0,6,7],[3,0,0,0,0,5,9,1],[],[],[10],[11],[10,0,1],[5,0,3,3],[7,1,7],[]]
+private noncomputable def vg1 : List (List ℕ) := [[],[9,3,0],[4,2,1],[11],[10],[1,2,0,0,0,0,0,0,0,0,0,0,0,0,0],[8],[11],[7],[9],[6],[]]
+private theorem geom1 : SqPack.T5.Geo22.Scaf7fe6da639c860.fees.valid (1/128) (1/32) r1 = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo22.Scaf7fe6da639c860.valid
+private theorem cents1 : SqPack.T5.Geo22.Scaf7fe6da639c860.fees.pass 90 12 (select hg1 hw) (select vg1 vw) = true := by decide +kernel
+private theorem g1 : At table 90 12 (1/128) (1/32) r1 := windowAt SqPack.T5.Cell22.Runs10.same 90 12 hx vy (by decide +kernel) (by decide +kernel) geom1 hg1 vg1 cents1
+private theorem f1 : Paid table 22 90 12 .left .middle (1/128) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g1
+private noncomputable def r2 : Panel := relative .left .right 0 0
+private noncomputable def hg2 : List (List ℕ) := [[],[10,6],[4,0,0,6,7],[3,0,0,0,0,5,9],[],[],[10],[11],[10,0,1],[5,0,3,3],[7,1,7],[14,4]]
+private noncomputable def vg2 : List (List ℕ) := [[],[9,3,0],[4,4],[11],[10],[1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[8],[11,2],[7],[9,4],[6],[]]
+private theorem geom2 : SqPack.T5.Geo22.Scd5244dfbc5a046f.fees.valid (1/128) (1/32) r2 = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo22.Scd5244dfbc5a046f.valid
+private theorem cents2 : SqPack.T5.Geo22.Scd5244dfbc5a046f.fees.pass 90 12 (select hg2 hw) (select vg2 vw) = true := by decide +kernel
+private theorem g2 : At table 90 12 (1/128) (1/32) r2 := windowAt SqPack.T5.Cell22.Runs10.same 90 12 hx vy (by decide +kernel) (by decide +kernel) geom2 hg2 vg2 cents2
+private theorem f2 : Paid table 22 90 12 .left .right (1/128) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g2
+private noncomputable def r3 : Panel := relative .middle .left 0 0
+private noncomputable def hg3 : List (List ℕ) := [[],[10,6],[5,0,6,7],[3,0,0,0,0,5,9,1],[],[],[10],[11],[10,2],[5,0,3,3],[17],[]]
+private noncomputable def vg3 : List (List ℕ) := [[],[9,3,0],[4,4],[11],[10],[1,2,0,0,0,0,0,0,0,0,0,0,0,0],[8],[11,2],[7],[9],[6,7],[]]
+private theorem geom3 : SqPack.T5.Geo22.S33845ee383ff0606.fees.valid (1/128) (1/32) r3 = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo22.S33845ee383ff0606.valid
+private theorem cents3 : SqPack.T5.Geo22.S33845ee383ff0606.fees.pass 90 12 (select hg3 hw) (select vg3 vw) = true := by decide +kernel
+private theorem g3 : At table 90 12 (1/128) (1/32) r3 := windowAt SqPack.T5.Cell22.Runs10.same 90 12 hx vy (by decide +kernel) (by decide +kernel) geom3 hg3 vg3 cents3
+private theorem f3 : Paid table 22 90 12 .middle .left (1/128) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g3
+private noncomputable def r4 : Panel := relative .middle .middle 0 0
+private noncomputable def hg4 : List (List ℕ) := [[],[10,6],[5,0,6,7],[3,0,0,0,0,5,9,1],[],[],[10],[11],[10,2],[5,0,3,3],[7,1,7],[]]
+private noncomputable def vg4 : List (List ℕ) := [[],[9,3,0],[4,4],[11],[10],[1,2,0,0,0,0,0,0,0,0,0,0,0,0,0],[8],[11,2],[7],[9],[6,7],[]]
+private theorem geom4 : SqPack.T5.Geo22.S7e0428cb4083368d.fees.valid (1/128) (1/32) r4 = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo22.S7e0428cb4083368d.valid
+private theorem cents4 : SqPack.T5.Geo22.S7e0428cb4083368d.fees.pass 90 12 (select hg4 hw) (select vg4 vw) = true := by decide +kernel
+private theorem g4 : At table 90 12 (1/128) (1/32) r4 := windowAt SqPack.T5.Cell22.Runs10.same 90 12 hx vy (by decide +kernel) (by decide +kernel) geom4 hg4 vg4 cents4
+private theorem f4 : Paid table 22 90 12 .middle .middle (1/128) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g4
+private noncomputable def r5 : Panel := relative .middle .right 0 0
+private noncomputable def hg5 : List (List ℕ) := [[],[10,6],[5,0,6,7],[3,0,0,0,0,5,9,1],[],[],[10],[11],[10,0,1],[5,0,3,3],[7,1,7],[14,4]]
+private noncomputable def vg5 : List (List ℕ) := [[],[9,3,0],[4,4],[11],[10],[1,2,0,0,0,0,0,0,0,0,0,0,0,0,0],[8],[11,2],[7],[9],[6,7],[]]
+private theorem geom5 : SqPack.T5.Geo22.S6cd226c26c820af4.fees.valid (1/128) (1/32) r5 = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo22.S6cd226c26c820af4.valid
+private theorem cents5 : SqPack.T5.Geo22.S6cd226c26c820af4.fees.pass 90 12 (select hg5 hw) (select vg5 vw) = true := by decide +kernel
+private theorem g5 : At table 90 12 (1/128) (1/32) r5 := windowAt SqPack.T5.Cell22.Runs10.same 90 12 hx vy (by decide +kernel) (by decide +kernel) geom5 hg5 vg5 cents5
+private theorem f5 : Paid table 22 90 12 .middle .right (1/128) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g5
+private noncomputable def r6 : Panel := relative .right .left 0 0
+private noncomputable def hg6 : List (List ℕ) := [[],[10,6],[4,0,0,6,7],[3,0,0,0,0,5,9,1],[],[],[10],[11],[10,0,1],[6,3,3],[17],[]]
+private noncomputable def vg6 : List (List ℕ) := [[],[13,0],[4,2,1],[11],[10],[1,2,0,0,0,0,0,0,0,0,0,0,0,0],[8],[11,2],[7],[9],[6,7],[]]
+private theorem geom6 : SqPack.T5.Geo22.Sb5deecece713ca53.fees.valid (1/128) (1/32) r6 = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo22.Sb5deecece713ca53.valid
+private theorem cents6 : SqPack.T5.Geo22.Sb5deecece713ca53.fees.pass 90 12 (select hg6 hw) (select vg6 vw) = true := by decide +kernel
+private theorem g6 : At table 90 12 (1/128) (1/32) r6 := windowAt SqPack.T5.Cell22.Runs10.same 90 12 hx vy (by decide +kernel) (by decide +kernel) geom6 hg6 vg6 cents6
+private theorem f6 : Paid table 22 90 12 .right .left (1/128) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g6
+private noncomputable def r7 : Panel := relative .right .middle 0 0
+private noncomputable def hg7 : List (List ℕ) := [[],[10,6],[4,0,0,6,7],[3,0,0,0,0,5,9,1],[],[],[10],[11],[10,0,1],[5,0,3,3,2],[7,1,7],[]]
+private noncomputable def vg7 : List (List ℕ) := [[],[13,0],[4,2,1],[11],[10],[1,2,0,0,0,0,0,0,0,0,0,0,0,0,0],[8],[11,2],[7],[9],[6,7],[]]
+private theorem geom7 : SqPack.T5.Geo22.Sf1c20e8d9b0cfcf8.fees.valid (1/128) (1/32) r7 = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo22.Sf1c20e8d9b0cfcf8.valid
+private theorem cents7 : SqPack.T5.Geo22.Sf1c20e8d9b0cfcf8.fees.pass 90 12 (select hg7 hw) (select vg7 vw) = true := by decide +kernel
+private theorem g7 : At table 90 12 (1/128) (1/32) r7 := windowAt SqPack.T5.Cell22.Runs10.same 90 12 hx vy (by decide +kernel) (by decide +kernel) geom7 hg7 vg7 cents7
+private theorem f7 : Paid table 22 90 12 .right .middle (1/128) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g7
+private noncomputable def r8 : Panel := relative .right .right 0 0
+private noncomputable def hg8 : List (List ℕ) := [[],[10,6],[4,0,0,6,7],[3,0,0,0,0,5,9,1],[],[],[10],[11],[10,0,1],[5,0,3,3,2],[7,1,6,0],[19]]
+private noncomputable def vg8 : List (List ℕ) := [[],[13,0],[4,4],[11],[10],[1,2,0,0,0,0,0,0,0,0,0,0,0,0,0],[8],[11,2],[7],[9,4],[6,7],[]]
+private theorem geom8 : SqPack.T5.Geo22.S9492ea61fdb8cf99.fees.valid (1/128) (1/32) r8 = true := Faces.valid_of_samePanel (by decide +kernel) SqPack.T5.Geo22.S9492ea61fdb8cf99.valid
+private theorem cents8 : SqPack.T5.Geo22.S9492ea61fdb8cf99.fees.pass 90 12 (select hg8 hw) (select vg8 vw) = true := by decide +kernel
+private theorem g8 : At table 90 12 (1/128) (1/32) r8 := windowAt SqPack.T5.Cell22.Runs10.same 90 12 hx vy (by decide +kernel) (by decide +kernel) geom8 hg8 vg8 cents8
+private theorem f8 : Paid table 22 90 12 .right .right (1/128) (1/32) := fit (wall := (31713/32768)) (by decide +kernel) (by decide +kernel) g8
+theorem paidCell : Cell table 22 90 12 (1/128) (1/32) := by
+  apply SqPack.T5.FittedPhase.cell
+  intro horizontal vertical
+  cases horizontal <;> cases vertical
+  · exact f0
+  · exact f1
+  · exact f2
+  · exact f3
+  · exact f4
+  · exact f5
+  · exact f6
+  · exact f7
+  · exact f8
+#print axioms paidCell
+theorem root : SqPack.T2.LineTree.RootGood table 22 (SqPack.T2.LineTree.rootBox 90 12 131072 524288) := SqPack.T5.FarMoving.first_band paidCell
+#print axioms root
+end SqPack.T5.Cell22.M90N12B1
+end

@@ -1,0 +1,30 @@
+import SqPack.T5.F1c.Q_8_55_1
+import SqPack.T5.F1d.Pack021
+import SqPack.T5.F1d.Q_8_34_1
+import SqPack.T5.F1d.Q_8_54_1
+import SqPack.T5.F1d.Q_8_85_1
+import SqPack.T5.F1f.Q_8_14_1
+import SqPack.T5.F1f.Q_8_35_1
+import SqPack.T5.F1h.Pack019
+import SqPack.T5.F1h.Pack033
+import SqPack.T5.F1i.Pack013
+import SqPack.T5.F1j.Pack011
+import SqPack.T5.F1j.Pack030
+import SqPack.T5.F1j.Q_8_24_1
+import SqPack.T5.F1j.Q_8_44_1
+import SqPack.T5.F1j.Q_8_64_1
+import SqPack.T5.F1j.Q_8_65_1
+import SqPack.T5.F1k.Pack033
+import SqPack.T5.F1k.Q_8_15_1
+import SqPack.T5.F1k.Q_8_45_1
+import SqPack.T5.F1l.Pack030
+import SqPack.T5.F1l.Q_8_74_1
+import SqPack.T5.F1l.Q_8_84_1
+import SqPack.T5.FarCutR3.C0_03
+namespace SqPack.T5.Close317.FC0_03
+open SqPack.T5 SqPack.T2.D7Side18 SqPack.Funded
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem paid : SqPack.T5.FarCutR3.C0_03.holes := (And.intro (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 0) SqPack.T5.F1h.R_8_5_1.good) (And.intro (Coverage18.join (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 9) (left := 1) (right := 1) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 9) SqPack.T5.F1f.R_8_14_1.good) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 10) SqPack.T5.F1k.R_8_15_1.good)) (And.intro (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 19) SqPack.T5.F1j.R_8_24_1.good) (And.intro (Coverage18.join (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 29) (left := 1) (right := 1) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 29) SqPack.T5.F1d.R_8_34_1.good) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 30) SqPack.T5.F1f.R_8_35_1.good)) (And.intro (Coverage18.join (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 39) (left := 1) (right := 1) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 39) SqPack.T5.F1j.R_8_44_1.good) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 40) SqPack.T5.F1k.R_8_45_1.good)) (And.intro (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 46) SqPack.T5.F1l.R_8_51_1.good) (And.intro (Coverage18.join (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 49) (left := 1) (right := 1) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 49) SqPack.T5.F1d.R_8_54_1.good) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 50) SqPack.T5.F1c.R_8_55_1.good)) (And.intro (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 52) SqPack.T5.F1h.R_8_57_1.good) (And.intro (Coverage18.join (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 59) (left := 1) (right := 1) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 59) SqPack.T5.F1j.R_8_64_1.good) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 60) SqPack.T5.F1j.R_8_65_1.good)) (And.intro (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 62) SqPack.T5.F1j.R_8_67_1.good) (And.intro (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 66) SqPack.T5.F1i.R_8_71_1.good) (And.intro (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 69) SqPack.T5.F1l.R_8_74_1.good) (And.intro (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 72) SqPack.T5.F1j.R_8_77_1.good) (And.intro (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 76) SqPack.T5.F1k.R_8_81_1.good) (And.intro (Coverage18.join (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 79) (left := 1) (right := 1) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 79) SqPack.T5.F1l.R_8_84_1.good) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 80) SqPack.T5.F1d.R_8_85_1.good)) (Coverage18.one (predicate := (fun north : ℕ => Regional.Good (8, (north : ℤ)+5, (Tree.bin (0 : Fin 4)).1, (Tree.bin (0 : Fin 4)).2))) (start := 82) SqPack.T5.F1d.R_8_87_1.good))))))))))))))))
+#print axioms paid
+end SqPack.T5.Close317.FC0_03
