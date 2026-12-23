@@ -1,0 +1,29 @@
+import SqPack.T5.F1g.S_43_32_4_0
+import SqPack.T5.F1g.S_43_32_4_1
+import SqPack.T2.D7Side18.Regional
+set_option linter.style.longLine false
+set_option Elab.async false
+namespace SqPack.T5.F1g.R_43_32_4
+
+open SqPack.Funded.Tree (Box Lines split)
+open SqPack.T2 SqPack.T2.LineTree
+
+theorem good0 : RootGood SqPack.T2.D7Side18.table 18 (⟨22544384,23068672,16777216,17301504,4194304,5767168⟩ : Box) := S_43_32_4_0.good
+theorem good1 : RootGood SqPack.T2.D7Side18.table 18 (⟨22544384,23068672,16777216,17301504,5767168,7340032⟩ : Box) := S_43_32_4_1.good
+theorem cut2 : split 'T' (⟨22544384,23068672,16777216,17301504,4194304,7340032⟩ : Box) = some ((⟨22544384,23068672,16777216,17301504,4194304,5767168⟩ : Box), (⟨22544384,23068672,16777216,17301504,5767168,7340032⟩ : Box)) := by decide +kernel
+theorem good2 : RootGood SqPack.T2.D7Side18.table 18 (⟨22544384,23068672,16777216,17301504,4194304,7340032⟩ : Box) := RootGood.of_split cut2 good0 good1
+
+theorem top : (⟨22544384,23068672,16777216,17301504,4194304,7340032⟩ : Box) = rootBox 43 32 4194304 7340032 := by decide +kernel
+
+theorem good : RootGood SqPack.T2.D7Side18.table 18 (rootBox 43 32 4194304 7340032) := top ▸ good2
+
+#print axioms good
+
+end SqPack.T5.F1g.R_43_32_4
+
+open SqPack.T2.D7Side18.Regional
+namespace SqPack.T5.F1g.Q_43_32_4
+def rows : List Address := [(43,32,4194304,7340032)]
+theorem paid : Paid rows := consPaid R_43_32_4.good (nilPaid)
+#print axioms paid
+end SqPack.T5.F1g.Q_43_32_4
