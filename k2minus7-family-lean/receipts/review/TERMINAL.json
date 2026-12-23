@@ -1,0 +1,70 @@
+{
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "decision": "Terminal proof verification passed",
+  "family": "For every natural k >= 22, IsOptimal (k^2 - 7) (k : Real).",
+  "family_runner_exit": 3,
+  "family_second_reading": "Two separate readings passed on the unchanged original return.",
+  "new_files": 296,
+  "new_modules": 37,
+  "new_objects_sha256": "9f41113f2ec64c46d6372b02bee728fbbb8dcf0e89c67d58913c83ea8140da93",
+  "ordered_audit_size": 25,
+  "proved_heads": 127,
+  "public_rectangles": [
+    "SqPack.rect_sub_seven_side",
+    "SqPack.rect_sub_seven_count",
+    "SqPack.rect_sub_seven_width",
+    "SqPack.rect_sub_seven_whole"
+  ],
+  "public_squares": [
+    [
+      522,
+      23
+    ],
+    [
+      569,
+      24
+    ],
+    [
+      618,
+      25
+    ],
+    [
+      669,
+      26
+    ],
+    [
+      722,
+      27
+    ],
+    [
+      777,
+      28
+    ],
+    [
+      834,
+      29
+    ],
+    [
+      893,
+      30
+    ],
+    [
+      954,
+      31
+    ]
+  ],
+  "release_exit": 0,
+  "release_service": "SFM3-20261223-024504-542-0",
+  "restored_files": 171168,
+  "return_sha256": "4a695d85d5da364ebc5073cf9a1fd83d91c8998de782c0cfae3ec336d0a4b5f5",
+  "scope": "Terminal verification of the recorded proof; no claim of a network publication.",
+  "signed_input_sha256": "2339b0654ce04611353b9163c19ef8fe376be6dde3f8e83e3bbd4824f140c0c3",
+  "source_predicate": "SqPack.IsOptimal in Basic.lean denotes attainment and the least real packable side.",
+  "stock_last_line": "CHECK PASS",
+  "stock_output_sha256": "541bff5ac20f832b3665a3407fc15c2a2d1c453281226da7e37aa3e6429ce34d",
+  "verified_public_family_name": "SqPack.isOptimal_sq_sub_seven_from_twentytwo"
+}

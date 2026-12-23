@@ -1,0 +1,19 @@
+02:51:26 [0 s] stage 0: 192 cores, 695 GB of memory free, at most 131 compile processes
+02:51:31 [5 s] stage 0: 10 archives stand in the store with their signed sizes
+02:53:23 [117 s] stage G: 100 of 100 bands written with their pinned digests
+02:53:29 [123 s] stage G: 20439 generated files have their pinned digests; the tree holds no other Lean file than these and the signed ones
+02:54:30 [184 s] stage 1 done: packages 7.3G
+02:58:09 [403 s] stage R: 10 archives restored, 171168 files, digests written
+02:58:09 [403 s] N: lake build --no-build, 1 targets, 131 processes (limit 3600 s)
+02:58:26 [420 s] N rc=0; built 0, replayed 21274, axiom reports 632
+02:58:43 [437 s] stage N: all targets up to date, 632 axiom reports as the signed sources ask, 103 restored heads replayed on exactly the standard three
+02:58:43 [437 s] H: lake build , 37 targets, 44 processes (limit 3600 s)
+03:00:04 [518 s] H rc=0; built 37, replayed 21274, axiom reports 751
+03:00:04 [518 s] K: tools/check.sh (62e7ad348bab1491), 25 lines of the audit
+03:00:41 [555 s] K rc=0; 25 of 25 audited theorems on exactly the standard three; last line: CHECK PASS
+03:00:41 [555 s] events: exactly the 37 expected modules were built here, each once
+03:01:47 [621 s] VERDICTS: 127 of 127 heads on the standard three axioms; 
+03:01:55 [629 s] restored files: all 171168 have the same bytes as right after stage R
+03:01:56 [630 s] return: 21432 modules, 0 files missing
+03:01:59 [633 s] objects_new.tgz: 296 files, read back
+03:01:59 [633 s] job end: exit 0

@@ -6,7 +6,7 @@ authors:
   - given-names: "Poojan"
     family-names: "Vachharajani"
 date-released: "2026-12-23"
-version: "1.4.0"
+version: "1.5.0"
 license: Apache-2.0
 keywords:
   - square packing
@@ -22,7 +22,7 @@ abstract: >-
   the Lean kernel (decide +kernel); for k >= 15 one periodic board covers every k.
   k2minus6-k9/ (v1.1.1): SqPack.isOptimal_sq_sub_six_from_nine, s(k^2 - 6) = k for every natural k >= 9, joining Lean
   formalizations of the cells s(75) = 9 and s(94) = 10 (certificates and first reports by H. Karakus, jlevy/squares #1309, and
-  J. de Winter, #1290) with the k >= 11 theorem. All depend only on propext, Classical.choice and Quot.sound.
+  J. de Winter, #1290) with the k >= 11 theorem. These depend only on propext, Classical.choice and Quot.sound.
   k2minus7-cells/ (v1.2.0): SqPack.isOptimal_354 : IsOptimal 354 19, isOptimal_393 : IsOptimal 393 20, isOptimal_434 :
   IsOptimal 434 21 (s(k^2 - 7) = k for k = 19, 20, 21), by line measures of saving above seven checked for every pose by the Lean
   kernel.
@@ -33,4 +33,8 @@ abstract: >-
   excluded by a search program written and proved correct in Lean and evaluated by native_decide (12,031 evaluations; trusts Lean's
   compiler). k2minus7-cells-317-477/: SqPack.isOptimal_317 : IsOptimal 317 18 and SqPack.isOptimal_477 : IsOptimal 477 22 (kernel).
   k2minus5/: SqPack.T2.isOptimal_sq_sub_five_from_nine, s(k^2 - 5) = k for every k >= 9, a corollary of the deficit-six theorem (kernel).
-  Developed with AI assistance: Anthropic Claude Fable 5.2 (prover and lead), Anthropic Claude Opus 5.6 (prover) and OpenAI GPT-6.2 Astra (independent reviewer and second prover), directed and reviewed by Poojan Vachharajani. Each folder's README and AUDIT state what its proof rests on.
+  k2minus7-family-lean/ (v1.5.0): SqPack.isOptimal_sq_sub_seven_from_twentytwo, s(k^2 - 7) = k for every natural k >= 22, complete
+  in Lean. The reduction of v1.3.0 leaves one statement: a certain measure gives every unit square inside the square of side 23
+  at least 1. v1.3.0 settled it by a computation outside Lean; here it is proved in Lean too (decide +kernel; no native_decide).
+  Also four theorems about a*b - 7 unit squares in a rectangle (two for a, b >= 22, one for a >= 2, b >= 75, one for a, b >= 75).
+  Developed with AI assistance: Anthropic Claude Fable 5.2 (prover and lead), Anthropic Claude Opus 5.6 (prover) and OpenAI GPT-6.2 Astra (reviewer and second prover), directed and reviewed by Poojan Vachharajani. Each folder's README or AUDIT states what its proof rests on.

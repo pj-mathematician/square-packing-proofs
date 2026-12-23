@@ -1,0 +1,19 @@
+call A: 251 modules with an event, 527 axiom reports, 526 bound to a `#print axioms` line  LOOSE REPORTS
+call B1: 814 modules with an event, 266 axiom reports, 266 bound to a `#print axioms` line
+call C1: 889 modules with an event, 407 axiom reports, 407 bound to a `#print axioms` line
+call B2: 4692 modules with an event, 3 axiom reports, 3 bound to a `#print axioms` line
+call C2: 5449 modules with an event, 330 axiom reports, 329 bound to a `#print axioms` line  LOOSE REPORTS
+call B3: 2509 modules with an event, 3 axiom reports, 3 bound to a `#print axioms` line
+call C3: 2824 modules with an event, 330 axiom reports, 329 bound to a `#print axioms` line  LOOSE REPORTS
+call B4: 1727 modules with an event, 3 axiom reports, 3 bound to a `#print axioms` line
+call C4: 1970 modules with an event, 325 axiom reports, 324 bound to a `#print axioms` line  LOOSE REPORTS
+call B5: 1764 modules with an event, 3 axiom reports, 3 bound to a `#print axioms` line
+call C5: 1954 modules with an event, 325 axiom reports, 324 bound to a `#print axioms` line  LOOSE REPORTS
+call B6: 3267 modules with an event, 3 axiom reports, 3 bound to a `#print axioms` line
+call C6: 3447 modules with an event, 330 axiom reports, 329 bound to a `#print axioms` line  LOOSE REPORTS
+call B7: 1599 modules with an event, 3 axiom reports, 3 bound to a `#print axioms` line
+call C7: 1730 modules with an event, 315 axiom reports, 314 bound to a `#print axioms` line  LOOSE REPORTS
+call B8: 3608 modules with an event, 3 axiom reports, 3 bound to a `#print axioms` line
+call C8: 3742 modules with an event, 315 axiom reports, 314 bound to a `#print axioms` line  LOOSE REPORTS
+call H: 21275 modules with an event, 632 axiom reports, 631 bound to a `#print axioms` line  LOOSE REPORTS
+module SqPack.Draft.R52AstraWallPublic: the object is not the one of the trace

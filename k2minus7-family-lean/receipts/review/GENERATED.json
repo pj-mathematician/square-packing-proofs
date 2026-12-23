@@ -1,0 +1,1020 @@
+{
+  "band_roster": "de5cebe2046d2a805f4eaa18c9bd6efb701bb93fbeca95b6709b7df156582baa",
+  "bands": {
+    "0": {
+      "addresses": 12100,
+      "bytes": 74646498,
+      "claims": 14253,
+      "concatenation": "8e4a39576a6f189dfc8faba35a50956ea62dcde25e4ce387d348908678cd6b08",
+      "headline": "band 0: 108763 nodes, 14253 claims, 3377 top nodes, 1143 row modules, 263 charts in 5 modules; predicted 699189 s = 194.22 CPU-hours; row modules 311 .. 612 s; text 74.6 MB; claims by turn depth [(0, 466), (1, 2977), (2, 7373), (3, 3161), (4, 266), (5, 10)]",
+      "modules": 1151,
+      "rows": 1143,
+      "walk": "55d98f0499d1ad9675ef7eaeb771125975ab526d6f59986bb6e2db2494c9cac5"
+    },
+    "1": {
+      "addresses": 12100,
+      "bytes": 56917324,
+      "claims": 10966,
+      "concatenation": "ada4a4f4811701f37062a42898b37813ce7571e530b8d92316dbd3a4bbd6681f",
+      "headline": "band 1: 82467 nodes, 10966 claims, 2567 top nodes, 847 row modules, 235 charts in 4 modules; predicted 517769 s = 143.82 CPU-hours; row modules 38 .. 612 s; text 56.9 MB; claims by turn depth [(0, 453), (1, 2941), (2, 5651), (3, 1827), (4, 92), (5, 2)]",
+      "modules": 854,
+      "rows": 847,
+      "walk": "47ee499f6774ae24dbe47eb49b8860b8c26b08d944e1216613794a8c186a4106"
+    },
+    "2": {
+      "addresses": 12100,
+      "bytes": 45073443,
+      "claims": 8730,
+      "concatenation": "6ccac8413acb920809e201a554d895b3f0de9f67f260f3d9c2185dbde4b901d8",
+      "headline": "band 2: 68575 nodes, 8730 claims, 2035 top nodes, 668 row modules, 187 charts in 4 modules; predicted 408510 s = 113.47 CPU-hours; row modules 326 .. 612 s; text 45.1 MB; claims by turn depth [(0, 461), (1, 2946), (2, 4206), (3, 1091), (4, 26)]",
+      "modules": 675,
+      "rows": 668,
+      "walk": "d0dd4f2a311b6469a289013e4e87a288a9ed7607737f484c74c09176a173d191"
+    },
+    "3": {
+      "addresses": 12100,
+      "bytes": 36103664,
+      "claims": 7044,
+      "concatenation": "4c635de64f3d23969acb6821aad11d3ee3e85ee5e5591f8049884611881d342c",
+      "headline": "band 3: 55737 nodes, 7044 claims, 1578 top nodes, 514 row modules, 167 charts in 3 modules; predicted 314334 s = 87.31 CPU-hours; row modules 396 .. 612 s; text 36.1 MB; claims by turn depth [(0, 479), (1, 3086), (2, 2905), (3, 558), (4, 16)]",
+      "modules": 520,
+      "rows": 514,
+      "walk": "c574f2d2704eb887007e45832d71b8118145aa1940074d90cf24869ea61b835d"
+    },
+    "4": {
+      "addresses": 12100,
+      "bytes": 29886983,
+      "claims": 5779,
+      "concatenation": "df6ceab05306c32d4ab7618f14909fc5cee1944be3734d694effdfa470c39521",
+      "headline": "band 4: 48189 nodes, 5779 claims, 1288 top nodes, 430 row modules, 121 charts in 3 modules; predicted 262749 s = 72.99 CPU-hours; row modules 217 .. 612 s; text 29.9 MB; claims by turn depth [(0, 472), (1, 2813), (2, 2196), (3, 294), (4, 4)]",
+      "modules": 436,
+      "rows": 430,
+      "walk": "7571c0328c8e31eb12672340929215e2ab207039f53e98d19c0d2f08e1f97108"
+    },
+    "5": {
+      "addresses": 12100,
+      "bytes": 25449874,
+      "claims": 4809,
+      "concatenation": "c9c85a5403a1e420b1795b08596cd794a1b755fef831a9795b2a4b5b52747b98",
+      "headline": "band 5: 41293 nodes, 4809 claims, 1037 top nodes, 367 row modules, 129 charts in 3 modules; predicted 224580 s = 62.38 CPU-hours; row modules 602 .. 612 s; text 25.4 MB; claims by turn depth [(0, 540), (1, 2551), (2, 1538), (3, 176), (4, 4)]",
+      "modules": 373,
+      "rows": 367,
+      "walk": "714e1ba7891acb42c7894c4c6b300f1159fd80495a9ee5ab05de8f07e60d59c7"
+    },
+    "6": {
+      "addresses": 12100,
+      "bytes": 23952195,
+      "claims": 4532,
+      "concatenation": "61908cc0af083636e18dbf5af98f1dfd8553fcb93b86039a265ca83b417597e7",
+      "headline": "band 6: 41565 nodes, 4532 claims, 940 top nodes, 343 row modules, 121 charts in 3 modules; predicted 209325 s = 58.15 CPU-hours; row modules 36 .. 612 s; text 24.0 MB; claims by turn depth [(0, 565), (1, 2349), (2, 1438), (3, 180)]",
+      "modules": 349,
+      "rows": 343,
+      "walk": "76931815a17d16ef9f2d7893868fb5cc273965913e46132a74fbeec4863f8e1a"
+    },
+    "7": {
+      "addresses": 12100,
+      "bytes": 22805775,
+      "claims": 4299,
+      "concatenation": "a5b72183c05b6c0630d354470890198c30b5b4aae25c976b2e701f73948e2fd1",
+      "headline": "band 7: 47143 nodes, 4299 claims, 849 top nodes, 328 row modules, 155 charts in 3 modules; predicted 200230 s = 55.62 CPU-hours; row modules 123 .. 612 s; text 22.8 MB; claims by turn depth [(0, 629), (1, 2270), (2, 1304), (3, 96)]",
+      "modules": 334,
+      "rows": 328,
+      "walk": "134647aecc37573b0fc89aa4bebf151ac9a932c870626f556f3b118fa0a21b5e"
+    },
+    "8": {
+      "addresses": 12100,
+      "bytes": 20488869,
+      "claims": 3911,
+      "concatenation": "bda05a2d3d2ba8f2e3103b7cff8514f0599ff7b5969cb896c36f75be2e205e51",
+      "headline": "band 8: 39585 nodes, 3911 claims, 751 top nodes, 287 row modules, 169 charts in 3 modules; predicted 175474 s = 48.74 CPU-hours; row modules 457 .. 612 s; text 20.5 MB; claims by turn depth [(0, 638), (1, 2122), (2, 1086), (3, 65)]",
+      "modules": 293,
+      "rows": 287,
+      "walk": "95ad6060b954d15adb0ebf9166ca808af9b0b26b391217ed90f85bc049bcc6c7"
+    },
+    "9": {
+      "addresses": 12100,
+      "bytes": 19553416,
+      "claims": 3671,
+      "concatenation": "3de64975cf0b16ba52b5a3d1e2270109239faf0b2b8e0fb7f4f7776f0c0320ae",
+      "headline": "band 9: 43083 nodes, 3671 claims, 693 top nodes, 268 row modules, 195 charts in 4 modules; predicted 163718 s = 45.48 CPU-hours; row modules 331 .. 612 s; text 19.6 MB; claims by turn depth [(0, 800), (1, 1904), (2, 903), (3, 64)]",
+      "modules": 275,
+      "rows": 268,
+      "walk": "2f7b4f9d0328547792cfba03aa3c2c7a0b66ef2ed0c4dc8512dd1b03cc8d0888"
+    },
+    "10": {
+      "addresses": 12100,
+      "bytes": 18688804,
+      "claims": 3512,
+      "concatenation": "a3d1ee494a1738582ad9083e5f0fdbf30408cb63ae51babee558b9a140d12d10",
+      "headline": "band 10: 41265 nodes, 3512 claims, 663 top nodes, 250 row modules, 181 charts in 4 modules; predicted 152932 s = 42.48 CPU-hours; row modules 560 .. 612 s; text 18.7 MB; claims by turn depth [(0, 784), (1, 1859), (2, 841), (3, 28)]",
+      "modules": 257,
+      "rows": 250,
+      "walk": "00c165354516c53cb86225c9ec29e9d27fd4b7de1b1985dc04819f9bcd921a75"
+    },
+    "11": {
+      "addresses": 12100,
+      "bytes": 18284329,
+      "claims": 3447,
+      "concatenation": "842e04eca84f46fd7695441f1726c28a4f6b2f6901e4e0cc60dbbe22525d494e",
+      "headline": "band 11: 43771 nodes, 3447 claims, 639 top nodes, 239 row modules, 205 charts in 4 modules; predicted 146026 s = 40.56 CPU-hours; row modules 381 .. 612 s; text 18.3 MB; claims by turn depth [(0, 867), (1, 1708), (2, 822), (3, 48), (4, 2)]",
+      "modules": 246,
+      "rows": 239,
+      "walk": "53c3e81d8a4f9a08009cf75aae5ae5d74188c7c50dd78a2353b45ff4826fbdab"
+    },
+    "12": {
+      "addresses": 12100,
+      "bytes": 18687802,
+      "claims": 3536,
+      "concatenation": "bbcb752acb8fcf46417c50a29e6bf559a2037daf6d984779b15e2322ed924bc4",
+      "headline": "band 12: 45515 nodes, 3536 claims, 655 top nodes, 238 row modules, 203 charts in 4 modules; predicted 145340 s = 40.37 CPU-hours; row modules 314 .. 612 s; text 18.7 MB; claims by turn depth [(0, 807), (1, 1812), (2, 865), (3, 52)]",
+      "modules": 245,
+      "rows": 238,
+      "walk": "422b293e005d8cb795b05000bbc236199ac6e05638320b90734c095f9efef148"
+    },
+    "13": {
+      "addresses": 12100,
+      "bytes": 17159626,
+      "claims": 3119,
+      "concatenation": "fb96968ddd0615d83b59668bace1b021de8b5cf1d32b009d876a9e47eb1f3175",
+      "headline": "band 13: 44317 nodes, 3119 claims, 568 top nodes, 225 row modules, 177 charts in 3 modules; predicted 137469 s = 38.19 CPU-hours; row modules 396 .. 612 s; text 17.2 MB; claims by turn depth [(0, 896), (1, 1572), (2, 619), (3, 32)]",
+      "modules": 231,
+      "rows": 225,
+      "walk": "a1826af44b0e9109bc98c3051b3de966934e97851c4b726c00603b76497ee990"
+    },
+    "14": {
+      "addresses": 12100,
+      "bytes": 15296014,
+      "claims": 2820,
+      "concatenation": "f08d0e788bd3bc63e32cb4acc5d1bcbbece82bec2ce7e80a7408f4ac072ffe1a",
+      "headline": "band 14: 40323 nodes, 2820 claims, 522 top nodes, 199 row modules, 141 charts in 3 modules; predicted 121530 s = 33.76 CPU-hours; row modules 373 .. 612 s; text 15.3 MB; claims by turn depth [(0, 911), (1, 1376), (2, 515), (3, 18)]",
+      "modules": 205,
+      "rows": 199,
+      "walk": "4a8e9b51edd454e43b60b65642b4c43a789444f93c38b144b2e39cf9d1e24a5b"
+    },
+    "15": {
+      "addresses": 12100,
+      "bytes": 14252041,
+      "claims": 2655,
+      "concatenation": "4a01c631ffa3d795042a93715a7c8f549c226c26955a11983df3bf503855409d",
+      "headline": "band 15: 37805 nodes, 2655 claims, 474 top nodes, 182 row modules, 127 charts in 3 modules; predicted 111166 s = 30.88 CPU-hours; row modules 407 .. 612 s; text 14.3 MB; claims by turn depth [(0, 1010), (1, 1208), (2, 419), (3, 18)]",
+      "modules": 188,
+      "rows": 182,
+      "walk": "3fcd3b504f1571078df8357c29ae6bedc79be64b5d193b9056904488813f0769"
+    },
+    "16": {
+      "addresses": 12100,
+      "bytes": 13554298,
+      "claims": 2476,
+      "concatenation": "a189bdedba77a6c9ad3b1fb51b248968a57eb0c01bd8911c549bf835ea54463c",
+      "headline": "band 16: 36907 nodes, 2476 claims, 440 top nodes, 175 row modules, 117 charts in 2 modules; predicted 107064 s = 29.74 CPU-hours; row modules 589 .. 612 s; text 13.6 MB; claims by turn depth [(0, 949), (1, 1123), (2, 384), (3, 20)]",
+      "modules": 180,
+      "rows": 175,
+      "walk": "9a96c2f3b15d90ae0f82cd11d585b9177ca29989efa51d35df56fd7a8866ea9d"
+    },
+    "17": {
+      "addresses": 12100,
+      "bytes": 13725047,
+      "claims": 2424,
+      "concatenation": "e4823dd9e54d93269db2609852d2ca6325222cb1adac16dc5b3d2c3e3e213c36",
+      "headline": "band 17: 39693 nodes, 2424 claims, 426 top nodes, 182 row modules, 99 charts in 2 modules; predicted 110843 s = 30.79 CPU-hours; row modules 83 .. 612 s; text 13.7 MB; claims by turn depth [(0, 986), (1, 1064), (2, 358), (3, 16)]",
+      "modules": 187,
+      "rows": 182,
+      "walk": "6a24de8c5129314488d824b722a30a7ef5e25c3b30cef47a0c2cc882078fa76d"
+    },
+    "18": {
+      "addresses": 12100,
+      "bytes": 11715179,
+      "claims": 2105,
+      "concatenation": "42e054d41d6eb29f96056432420f3a019bcaaac37136be0830971579db78b7b2",
+      "headline": "band 18: 31743 nodes, 2105 claims, 359 top nodes, 156 row modules, 101 charts in 2 modules; predicted 94976 s = 26.38 CPU-hours; row modules 132 .. 612 s; text 11.7 MB; claims by turn depth [(0, 943), (1, 830), (2, 302), (3, 30)]",
+      "modules": 161,
+      "rows": 156,
+      "walk": "3f44623a42cb0a820f5d94df6d0d4743753237f8c8464437685b0f7c5cf21bc2"
+    },
+    "19": {
+      "addresses": 12100,
+      "bytes": 9278644,
+      "claims": 1590,
+      "concatenation": "be913234b377b4c9ebbdd900cd55416b08d6b3615b43f1fa52b5e99cc305485b",
+      "headline": "band 19: 25479 nodes, 1590 claims, 271 top nodes, 134 row modules, 123 charts in 3 modules; predicted 81779 s = 22.72 CPU-hours; row modules 397 .. 612 s; text 9.3 MB; claims by turn depth [(0, 788), (1, 586), (2, 192), (3, 24)]",
+      "modules": 140,
+      "rows": 134,
+      "walk": "b010c550bafaaa67ff39a5c749372fe06c543ed85930e137e3d1c91785e184da"
+    },
+    "20": {
+      "addresses": 12100,
+      "bytes": 8935325,
+      "claims": 1577,
+      "concatenation": "b20cc4cccaa686d17e68c2e76b1bd3f2524417ae043bbd63d0454ac5cb0ce8a5",
+      "headline": "band 20: 21935 nodes, 1577 claims, 260 top nodes, 124 row modules, 93 charts in 2 modules; predicted 75857 s = 21.07 CPU-hours; row modules 596 .. 612 s; text 8.9 MB; claims by turn depth [(0, 739), (1, 604), (2, 218), (3, 16)]",
+      "modules": 129,
+      "rows": 124,
+      "walk": "bfa2aff86ff11f3759517e0da0febad38ae6af951a81dda8b746bad7108edc75"
+    },
+    "21": {
+      "addresses": 12100,
+      "bytes": 9304576,
+      "claims": 1626,
+      "concatenation": "2637b663c5987117207209ffc051bada29f4b0fa802a4db85dc502b527b67c21",
+      "headline": "band 21: 22369 nodes, 1626 claims, 266 top nodes, 130 row modules, 69 charts in 2 modules; predicted 78979 s = 21.94 CPU-hours; row modules 45 .. 612 s; text 9.3 MB; claims by turn depth [(0, 730), (1, 676), (2, 220)]",
+      "modules": 135,
+      "rows": 130,
+      "walk": "412bd169b599eeb565c407d682a41af6c5e25ff345d7a41e883ca7cedc277428"
+    },
+    "22": {
+      "addresses": 11881,
+      "bytes": 9803389,
+      "claims": 1765,
+      "concatenation": "b7f342c9fd1260610c75e5091573e6dcd64efd5c3fd80347146a2fdf61f6fc54",
+      "headline": "band 22: 21615 nodes, 1765 claims, 287 top nodes, 131 row modules, 65 charts in 2 modules; predicted 79905 s = 22.20 CPU-hours; row modules 360 .. 612 s; text 9.8 MB; claims by turn depth [(0, 739), (1, 764), (2, 258), (3, 4)]",
+      "modules": 136,
+      "rows": 131,
+      "walk": "459c0bad4df7d87d35118b557e902c03548de223463556c687a9b2e802ec882d"
+    },
+    "23": {
+      "addresses": 11881,
+      "bytes": 9918110,
+      "claims": 1779,
+      "concatenation": "357a4b2c6c7556fc3ac0eac0668c714ce5e9c03bf9956cfed91fab978f0ff83b",
+      "headline": "band 23: 22177 nodes, 1779 claims, 296 top nodes, 136 row modules, 63 charts in 2 modules; predicted 82974 s = 23.05 CPU-hours; row modules 367 .. 612 s; text 9.9 MB; claims by turn depth [(0, 783), (1, 772), (2, 224)]",
+      "modules": 141,
+      "rows": 136,
+      "walk": "ac5b9c0dd5e50cd9d18bfb46c28678ba50e9286613412a155923ca843ce4e2a9"
+    },
+    "24": {
+      "addresses": 11881,
+      "bytes": 10801825,
+      "claims": 1947,
+      "concatenation": "73a47d4d7be7d88d216f45cf5ff55ce4cf6fee3980915ee2024d569ef4c8a2a0",
+      "headline": "band 24: 29225 nodes, 1947 claims, 339 top nodes, 144 row modules, 119 charts in 2 modules; predicted 87652 s = 24.35 CPU-hours; row modules 150 .. 612 s; text 10.8 MB; claims by turn depth [(0, 750), (1, 881), (2, 308), (3, 8)]",
+      "modules": 149,
+      "rows": 144,
+      "walk": "4d02668d4ec2468bb79fcac5214a376bfd8384f8642e773d3c161aecc166b28c"
+    },
+    "25": {
+      "addresses": 11881,
+      "bytes": 9985563,
+      "claims": 1743,
+      "concatenation": "42e112641164c0536af57ec81727790941a9a30480edb98c6d096603c5dc111c",
+      "headline": "band 25: 27927 nodes, 1743 claims, 299 top nodes, 134 row modules, 97 charts in 2 modules; predicted 81539 s = 22.65 CPU-hours; row modules 155 .. 612 s; text 10.0 MB; claims by turn depth [(0, 757), (1, 730), (2, 252), (3, 4)]",
+      "modules": 139,
+      "rows": 134,
+      "walk": "bfb0bedb7c090c4c11898a521ac4eb25ba5fd8468d6f8f9db2afc8b0283ce363"
+    },
+    "26": {
+      "addresses": 11881,
+      "bytes": 10129538,
+      "claims": 1803,
+      "concatenation": "f1ed8e3e4ff1c808efa4969a95951c711a915490d76d50bb868807c3e6552c07",
+      "headline": "band 26: 24981 nodes, 1803 claims, 309 top nodes, 130 row modules, 89 charts in 2 modules; predicted 79324 s = 22.03 CPU-hours; row modules 390 .. 612 s; text 10.1 MB; claims by turn depth [(0, 782), (1, 711), (2, 290), (3, 20)]",
+      "modules": 135,
+      "rows": 130,
+      "walk": "87771bb98c2c0d126637407c48fd28b50a8a694cb4dd8cc20357a982107800ee"
+    },
+    "27": {
+      "addresses": 11881,
+      "bytes": 8790538,
+      "claims": 1525,
+      "concatenation": "f61fbd58598eae0df7a7df2f6d10aaa9c1b45dc68c79551c1c152f680d9fc980",
+      "headline": "band 27: 22345 nodes, 1525 claims, 257 top nodes, 116 row modules, 79 charts in 2 modules; predicted 70836 s = 19.68 CPU-hours; row modules 471 .. 612 s; text 8.8 MB; claims by turn depth [(0, 707), (1, 578), (2, 226), (3, 14)]",
+      "modules": 121,
+      "rows": 116,
+      "walk": "692e316583da96c1282ce7bc0d4bad8e2b90f3cc5fcb2be3f506db7690504b65"
+    },
+    "28": {
+      "addresses": 11881,
+      "bytes": 8641341,
+      "claims": 1494,
+      "concatenation": "a40e89274f36069b6468cc9afeb292413c74a2ce11b8880e4985128c4b445bf1",
+      "headline": "band 28: 22571 nodes, 1494 claims, 252 top nodes, 113 row modules, 75 charts in 2 modules; predicted 69117 s = 19.20 CPU-hours; row modules 589 .. 612 s; text 8.6 MB; claims by turn depth [(0, 713), (1, 525), (2, 230), (3, 26)]",
+      "modules": 118,
+      "rows": 113,
+      "walk": "5dd9f0636033052f46bc7e82afffd556c0adefffa5204d14ec17aaa4c3e55571"
+    },
+    "29": {
+      "addresses": 11881,
+      "bytes": 8415378,
+      "claims": 1443,
+      "concatenation": "94680662423553f81fab8a4639b73177a0b72859c587d1ad9357c936385ceacd",
+      "headline": "band 29: 24567 nodes, 1443 claims, 250 top nodes, 108 row modules, 95 charts in 2 modules; predicted 65794 s = 18.28 CPU-hours; row modules 326 .. 612 s; text 8.4 MB; claims by turn depth [(0, 586), (1, 539), (2, 286), (3, 32)]",
+      "modules": 113,
+      "rows": 108,
+      "walk": "9e06f4c9505b779942ec5618c7fbd011765a91dd24fde8528f7c87634b64ff69"
+    },
+    "30": {
+      "addresses": 11881,
+      "bytes": 9198519,
+      "claims": 1598,
+      "concatenation": "438fc030500a357ce46af7a2a224d6277302750d240d92bfb24c25e48ebb9733",
+      "headline": "band 30: 27841 nodes, 1598 claims, 279 top nodes, 113 row modules, 143 charts in 3 modules; predicted 68882 s = 19.13 CPU-hours; row modules 352 .. 612 s; text 9.2 MB; claims by turn depth [(0, 649), (1, 570), (2, 328), (3, 51)]",
+      "modules": 119,
+      "rows": 113,
+      "walk": "85ab19a9def3be03d92ffa2d288df1b2939c92a74434ba2aa38f832e3477cfe3"
+    },
+    "31": {
+      "addresses": 11881,
+      "bytes": 8755833,
+      "claims": 1510,
+      "concatenation": "d139424a690621392e3c8fa314621bb3553cbe91fbc49b94a6776dfd88444802",
+      "headline": "band 31: 27269 nodes, 1510 claims, 268 top nodes, 107 row modules, 167 charts in 3 modules; predicted 64961 s = 18.04 CPU-hours; row modules 102 .. 612 s; text 8.8 MB; claims by turn depth [(0, 567), (1, 480), (2, 350), (3, 103), (4, 10)]",
+      "modules": 113,
+      "rows": 107,
+      "walk": "ae88594846d833e10f7220aa5facb3670c7f5171eb888c5a61c26551cfc8e791"
+    },
+    "32": {
+      "addresses": 11881,
+      "bytes": 9098762,
+      "claims": 1523,
+      "concatenation": "3ec94e1a89b3cb9f3a8a3489cdc3710136fee2910b287d6ff4ff4ce9d6a2ee41",
+      "headline": "band 32: 29707 nodes, 1523 claims, 278 top nodes, 111 row modules, 243 charts in 5 modules; predicted 67749 s = 18.82 CPU-hours; row modules 445 .. 612 s; text 9.1 MB; claims by turn depth [(0, 546), (1, 458), (2, 385), (3, 130), (4, 4)]",
+      "modules": 119,
+      "rows": 111,
+      "walk": "b5bd88a64d9fb08aaad4ce34d4d854ff07fcd148063c9ba3dbef8bbf872cbd73"
+    },
+    "33": {
+      "addresses": 11881,
+      "bytes": 10955751,
+      "claims": 1832,
+      "concatenation": "3df5487414da57f21c87497042deb63b70fc3393ac43e5613740e09549968a3e",
+      "headline": "band 33: 35219 nodes, 1832 claims, 330 top nodes, 129 row modules, 279 charts in 5 modules; predicted 78472 s = 21.80 CPU-hours; row modules 152 .. 612 s; text 11.0 MB; claims by turn depth [(0, 657), (1, 494), (2, 436), (3, 206), (4, 39)]",
+      "modules": 137,
+      "rows": 129,
+      "walk": "d9043a6f2db502318cac7edb92bc84d1131f73c5def74e6f9fba823878ec49ae"
+    },
+    "34": {
+      "addresses": 11881,
+      "bytes": 9637777,
+      "claims": 1579,
+      "concatenation": "7f142999c366983ea9188fd20fa805c6529d55c914ebe3bee50897b53484cf97",
+      "headline": "band 34: 31257 nodes, 1579 claims, 281 top nodes, 116 row modules, 229 charts in 4 modules; predicted 70884 s = 19.69 CPU-hours; row modules 522 .. 612 s; text 9.6 MB; claims by turn depth [(0, 532), (1, 398), (2, 422), (3, 207), (4, 20)]",
+      "modules": 123,
+      "rows": 116,
+      "walk": "c99a2f7c961fa68df833ccc9be867aef4e7bde0e54da24258d4ba860faa62ff4"
+    },
+    "35": {
+      "addresses": 11881,
+      "bytes": 9758255,
+      "claims": 1632,
+      "concatenation": "ae3a42344cbd156edb0c14671098a48ce365c717fcf6196b161fd9aa9c24fc6f",
+      "headline": "band 35: 30851 nodes, 1632 claims, 280 top nodes, 113 row modules, 201 charts in 4 modules; predicted 68762 s = 19.10 CPU-hours; row modules 232 .. 612 s; text 9.8 MB; claims by turn depth [(0, 485), (1, 358), (2, 472), (3, 303), (4, 14)]",
+      "modules": 120,
+      "rows": 113,
+      "walk": "40217b9c7fedadd7cb52052c4fa708414f737bbb38cafef3fdacb102caf07e92"
+    },
+    "36": {
+      "addresses": 11881,
+      "bytes": 10073958,
+      "claims": 1679,
+      "concatenation": "8d523b9c4a96c9a3d5a415904faa4e08c14185087a8442c61113395613cd6c15",
+      "headline": "band 36: 31743 nodes, 1679 claims, 302 top nodes, 115 row modules, 231 charts in 4 modules; predicted 69791 s = 19.39 CPU-hours; row modules 40 .. 612 s; text 10.1 MB; claims by turn depth [(0, 502), (1, 370), (2, 512), (3, 267), (4, 28)]",
+      "modules": 122,
+      "rows": 115,
+      "walk": "f084c8069b836c21828c789cf41841dffaec22d1bc6cfad7978f96fbac68460a"
+    },
+    "37": {
+      "addresses": 11881,
+      "bytes": 10099206,
+      "claims": 1681,
+      "concatenation": "38280260330e5cf46d8671d0b43b320deb0e09b14d3eb4e4571499ced61f0eba",
+      "headline": "band 37: 31069 nodes, 1681 claims, 302 top nodes, 115 row modules, 265 charts in 5 modules; predicted 69923 s = 19.42 CPU-hours; row modules 167 .. 612 s; text 10.1 MB; claims by turn depth [(0, 505), (1, 400), (2, 524), (3, 230), (4, 22)]",
+      "modules": 123,
+      "rows": 115,
+      "walk": "a357bb79d325dccd706da65a4190649bdf819c7903f7f3c3b064f1d5844483af"
+    },
+    "38": {
+      "addresses": 11881,
+      "bytes": 10197522,
+      "claims": 1704,
+      "concatenation": "924b5433b7f79a48b000ba1ac595a668166751aa0364c8b18ad4ca5bd999784c",
+      "headline": "band 38: 32249 nodes, 1704 claims, 313 top nodes, 115 row modules, 297 charts in 5 modules; predicted 69804 s = 19.39 CPU-hours; row modules 53 .. 612 s; text 10.2 MB; claims by turn depth [(0, 526), (1, 389), (2, 468), (3, 248), (4, 73)]",
+      "modules": 123,
+      "rows": 115,
+      "walk": "ba1523592de97d8fcb31cf550dae5de40dd810d1669f4661a6703567fe260c1b"
+    },
+    "39": {
+      "addresses": 11881,
+      "bytes": 10547635,
+      "claims": 1786,
+      "concatenation": "2b5fa5bd7704e1895c2a1a89f70b3bbbba7d7d4c167cd9af2fecfee22ec6fc23",
+      "headline": "band 39: 32589 nodes, 1786 claims, 328 top nodes, 118 row modules, 301 charts in 6 modules; predicted 71982 s = 19.99 CPU-hours; row modules 392 .. 612 s; text 10.5 MB; claims by turn depth [(0, 524), (1, 473), (2, 456), (3, 272), (4, 61)]",
+      "modules": 127,
+      "rows": 118,
+      "walk": "e23ea1dc4689bb4d3c7d8d92fae493ad48d049aa53a8850115fa7fdd66884d73"
+    },
+    "40": {
+      "addresses": 11881,
+      "bytes": 10379810,
+      "claims": 1752,
+      "concatenation": "7a1625bb153a73a3d8c7007bdbd63d63e2299f6389546f881a3eb9147b5592af",
+      "headline": "band 40: 31989 nodes, 1752 claims, 314 top nodes, 119 row modules, 241 charts in 5 modules; predicted 72696 s = 20.19 CPU-hours; row modules 497 .. 612 s; text 10.4 MB; claims by turn depth [(0, 539), (1, 487), (2, 454), (3, 262), (4, 10)]",
+      "modules": 127,
+      "rows": 119,
+      "walk": "30e07385422bb79119d2fc6219ac575ee66348c577056c64f00abeb93ea24a9c"
+    },
+    "41": {
+      "addresses": 11881,
+      "bytes": 10759298,
+      "claims": 1812,
+      "concatenation": "5e8d42ca06ae58b6e2855f209f27a13526a7d0953a2aff4d1e9ded0db39f91b5",
+      "headline": "band 41: 34047 nodes, 1812 claims, 322 top nodes, 123 row modules, 183 charts in 4 modules; predicted 75196 s = 20.89 CPU-hours; row modules 546 .. 612 s; text 10.8 MB; claims by turn depth [(0, 588), (1, 496), (2, 432), (3, 284), (4, 12)]",
+      "modules": 130,
+      "rows": 123,
+      "walk": "4931963dc658fba29611fb604db8c842c8dcefc3fab10d6219d3a30be2f8c7ee"
+    },
+    "42": {
+      "addresses": 11881,
+      "bytes": 10435536,
+      "claims": 1783,
+      "concatenation": "04d52acc68589147e6257ac9c020b9238bee0a53164655a5457aa0d30ca28b40",
+      "headline": "band 42: 32633 nodes, 1783 claims, 315 top nodes, 117 row modules, 163 charts in 3 modules; predicted 71545 s = 19.87 CPU-hours; row modules 564 .. 612 s; text 10.4 MB; claims by turn depth [(0, 557), (1, 475), (2, 486), (3, 261), (4, 4)]",
+      "modules": 123,
+      "rows": 117,
+      "walk": "e1fb26a5f35049b4dff6cfd63520af73f7a28d5845e1fc90f0570a786869289c"
+    },
+    "43": {
+      "addresses": 11881,
+      "bytes": 10238687,
+      "claims": 1723,
+      "concatenation": "a8c7e583796c0ce36e3072681d56dde85001ec4641199bc48271daedd71bfd2d",
+      "headline": "band 43: 35111 nodes, 1723 claims, 308 top nodes, 119 row modules, 207 charts in 4 modules; predicted 72204 s = 20.06 CPU-hours; row modules 3 .. 612 s; text 10.2 MB; claims by turn depth [(0, 564), (1, 482), (2, 424), (3, 223), (4, 30)]",
+      "modules": 126,
+      "rows": 119,
+      "walk": "75316a6ad633d825a7e925d885090fd6b044b7af902158434b01fe1a95e3d90b"
+    },
+    "44": {
+      "addresses": 11881,
+      "bytes": 10683726,
+      "claims": 1816,
+      "concatenation": "27ad32669a04b47c6cd943a45ddf9250c8433ec1b3a2876f138d0abc33f803af",
+      "headline": "band 44: 36751 nodes, 1816 claims, 327 top nodes, 118 row modules, 263 charts in 5 modules; predicted 71921 s = 19.98 CPU-hours; row modules 330 .. 612 s; text 10.7 MB; claims by turn depth [(0, 540), (1, 478), (2, 478), (3, 278), (4, 42)]",
+      "modules": 126,
+      "rows": 118,
+      "walk": "f9b24bdc0f7008473e4bfe3ae68bf8cc299a30e8aac9c8c39eb4e20ae6dbd382"
+    },
+    "45": {
+      "addresses": 11881,
+      "bytes": 9961937,
+      "claims": 1663,
+      "concatenation": "176135f754bd22837abc26172dc77e18db9c24c82880fc1b93c9da1013bae64e",
+      "headline": "band 45: 34851 nodes, 1663 claims, 310 top nodes, 111 row modules, 289 charts in 5 modules; predicted 67509 s = 18.75 CPU-hours; row modules 206 .. 612 s; text 10.0 MB; claims by turn depth [(0, 493), (1, 382), (2, 458), (3, 240), (4, 90)]",
+      "modules": 119,
+      "rows": 111,
+      "walk": "92c69ff451df8b80078be96bab41941444f41416820d8895e9a1934fcd1d5bde"
+    },
+    "46": {
+      "addresses": 11881,
+      "bytes": 9335422,
+      "claims": 1473,
+      "concatenation": "b26b066cf4270d2b7fb3d87895c1dbb8a188009f1f354d98d171ed553d0855ef",
+      "headline": "band 46: 35483 nodes, 1473 claims, 306 top nodes, 108 row modules, 441 charts in 8 modules; predicted 65602 s = 18.22 CPU-hours; row modules 137 .. 612 s; text 9.3 MB; claims by turn depth [(0, 412), (1, 332), (2, 399), (3, 144), (4, 170), (5, 16)]",
+      "modules": 119,
+      "rows": 108,
+      "walk": "37b7ef65166ab112f87c15c0570d9725857c0b528ad191f11944202bdb863ef0"
+    },
+    "47": {
+      "addresses": 11881,
+      "bytes": 9990537,
+      "claims": 1546,
+      "concatenation": "8ef75f465c90c4f5c1d7f55c5855ea9c1a295968d0cb0a381dd30cbd4632c43a",
+      "headline": "band 47: 40091 nodes, 1546 claims, 326 top nodes, 115 row modules, 547 charts in 10 modules; predicted 69902 s = 19.42 CPU-hours; row modules 152 .. 612 s; text 10.0 MB; claims by turn depth [(0, 409), (1, 328), (2, 382), (3, 155), (4, 208), (5, 64)]",
+      "modules": 128,
+      "rows": 115,
+      "walk": "cc24c85d2a902c54d1c563877c0d058e46a399830d32d7167b53dfb718306bec"
+    },
+    "48": {
+      "addresses": 11881,
+      "bytes": 11256308,
+      "claims": 1749,
+      "concatenation": "153605dc39cf611ba27b448a798079ccb369309898855e51eb4f10eeaeb0ec13",
+      "headline": "band 48: 45867 nodes, 1749 claims, 383 top nodes, 125 row modules, 723 charts in 13 modules; predicted 76060 s = 21.13 CPU-hours; row modules 190 .. 612 s; text 11.3 MB; claims by turn depth [(0, 432), (1, 326), (2, 448), (3, 172), (4, 148), (5, 211), (6, 12)]",
+      "modules": 141,
+      "rows": 125,
+      "walk": "f596d495a209f2a6fb422175b0f5ac13d5bc7a53660b50e5eaa6dfbbbdf5b57e"
+    },
+    "49": {
+      "addresses": 11881,
+      "bytes": 12509470,
+      "claims": 1946,
+      "concatenation": "304c485b55ff80dbb42ffe5c1727522f8d77ad4b41318563bd138fb7afcb4731",
+      "headline": "band 49: 50093 nodes, 1946 claims, 441 top nodes, 134 row modules, 939 charts in 16 modules; predicted 81522 s = 22.65 CPU-hours; row modules 145 .. 612 s; text 12.5 MB; claims by turn depth [(0, 433), (1, 330), (2, 460), (3, 284), (4, 198), (5, 239), (6, 2)]",
+      "modules": 153,
+      "rows": 134,
+      "walk": "4b2b8d69e125177e150c9623e876b7cf0084eb1610af16b9693fff11b4e55eb4"
+    },
+    "50": {
+      "addresses": 11881,
+      "bytes": 12017178,
+      "claims": 1820,
+      "concatenation": "17c28bcdf50a54ed5f7fb56182b84a7b84db1f4da16168da9bd95fa254c5ffde",
+      "headline": "band 50: 48443 nodes, 1820 claims, 403 top nodes, 132 row modules, 989 charts in 17 modules; predicted 80748 s = 22.43 CPU-hours; row modules 591 .. 612 s; text 12.0 MB; claims by turn depth [(0, 411), (1, 330), (2, 431), (3, 277), (4, 113), (5, 258)]",
+      "modules": 152,
+      "rows": 132,
+      "walk": "a6f593f1e2435d8b8d6f5c591dfaff84c19f61c0b3eb3a2ff248e6cfede4b5e8"
+    },
+    "51": {
+      "addresses": 11881,
+      "bytes": 12704397,
+      "claims": 2017,
+      "concatenation": "4908cc2ef19a1ef700bc717ae3a6f0b4409ca58a4cff5650c8fbcc2b038b80e9",
+      "headline": "band 51: 44509 nodes, 2017 claims, 431 top nodes, 137 row modules, 765 charts in 13 modules; predicted 83438 s = 23.18 CPU-hours; row modules 226 .. 612 s; text 12.7 MB; claims by turn depth [(0, 460), (1, 340), (2, 444), (3, 342), (4, 171), (5, 256), (6, 4)]",
+      "modules": 153,
+      "rows": 137,
+      "walk": "c6e6e2eb814e0c79215f24b15a72e8fd06d7821e22fd1b9a367d395c5e051dab"
+    },
+    "52": {
+      "addresses": 11881,
+      "bytes": 13950615,
+      "claims": 2268,
+      "concatenation": "6d9a92cdfe4561b39151db04c1634f10bccf6ca7b3180787874d2478863ad988",
+      "headline": "band 52: 44049 nodes, 2268 claims, 478 top nodes, 152 row modules, 655 charts in 11 modules; predicted 92699 s = 25.75 CPU-hours; row modules 304 .. 612 s; text 14.0 MB; claims by turn depth [(0, 587), (1, 400), (2, 543), (3, 314), (4, 141), (5, 263), (6, 20)]",
+      "modules": 166,
+      "rows": 152,
+      "walk": "0b24394187b1b017fecd46d182b7db269b1ad1e9108da1de2e710fe038887ab1"
+    },
+    "53": {
+      "addresses": 11881,
+      "bytes": 11334982,
+      "claims": 1912,
+      "concatenation": "abe7018da4e02f1b5002bad64809dac322ff25ed117d142343be5ba807fff6c8",
+      "headline": "band 53: 32537 nodes, 1912 claims, 361 top nodes, 119 row modules, 375 charts in 7 modules; predicted 72487 s = 20.14 CPU-hours; row modules 288 .. 612 s; text 11.3 MB; claims by turn depth [(0, 464), (1, 357), (2, 538), (3, 365), (4, 148), (5, 40)]",
+      "modules": 129,
+      "rows": 119,
+      "walk": "29be852b945c49c7d09cd6ef53aaae2bb42d7518c4800693b7ce87616d99a212"
+    },
+    "54": {
+      "addresses": 11881,
+      "bytes": 8930928,
+      "claims": 1467,
+      "concatenation": "a8416423788869c3bcb189917728d765d6ea22b5a5dc3fc2968f5621dd33f717",
+      "headline": "band 54: 25823 nodes, 1467 claims, 272 top nodes, 102 row modules, 253 charts in 5 modules; predicted 61892 s = 17.19 CPU-hours; row modules 96 .. 612 s; text 8.9 MB; claims by turn depth [(0, 389), (1, 326), (2, 444), (3, 232), (4, 76)]",
+      "modules": 110,
+      "rows": 102,
+      "walk": "81b92213990bf729eac915ba16e217ce279622907efcf5966a42c69a83534dec"
+    },
+    "55": {
+      "addresses": 11881,
+      "bytes": 9014256,
+      "claims": 1482,
+      "concatenation": "79ab88d73afbc7bf635d2e054ae82139aef0a4b627a7e4ef913a02ec54c8ebca",
+      "headline": "band 55: 25605 nodes, 1482 claims, 254 top nodes, 104 row modules, 173 charts in 3 modules; predicted 63596 s = 17.67 CPU-hours; row modules 577 .. 612 s; text 9.0 MB; claims by turn depth [(0, 393), (1, 395), (2, 478), (3, 196), (4, 20)]",
+      "modules": 110,
+      "rows": 104,
+      "walk": "6c1d90555781d5491de11d9d2889ae9ac2ea2579168704960d243d8460de5ba3"
+    },
+    "56": {
+      "addresses": 11881,
+      "bytes": 8508291,
+      "claims": 1410,
+      "concatenation": "f880151c300a308bbd7d654f1602265ef2d41727094f3fac49aa548ac17f6650",
+      "headline": "band 56: 22677 nodes, 1410 claims, 239 top nodes, 98 row modules, 131 charts in 3 modules; predicted 59622 s = 16.56 CPU-hours; row modules 273 .. 612 s; text 8.5 MB; claims by turn depth [(0, 391), (1, 347), (2, 500), (3, 166), (4, 6)]",
+      "modules": 104,
+      "rows": 98,
+      "walk": "9e5f3c310bf2dfb344c214685f2f7a1a5d6861159df9eb7f217c4ac991bbbc51"
+    },
+    "57": {
+      "addresses": 11881,
+      "bytes": 7879383,
+      "claims": 1290,
+      "concatenation": "918645f2f1ac259f2b51379e00b6cc41a71c7588aaca9edace6509db74bc488a",
+      "headline": "band 57: 20657 nodes, 1290 claims, 221 top nodes, 93 row modules, 125 charts in 3 modules; predicted 56889 s = 15.80 CPU-hours; row modules 600 .. 612 s; text 7.9 MB; claims by turn depth [(0, 380), (1, 326), (2, 460), (3, 124)]",
+      "modules": 99,
+      "rows": 93,
+      "walk": "00ac80c7faa7b3e8227f0824681798ff4324c0139e78ad684c7d7e7b42fd13dd"
+    },
+    "58": {
+      "addresses": 11881,
+      "bytes": 7835088,
+      "claims": 1291,
+      "concatenation": "f0da0904baec2997ebc08645371460b1d2e5973b6562306d9caf8a92a22e53bc",
+      "headline": "band 58: 20179 nodes, 1291 claims, 225 top nodes, 92 row modules, 109 charts in 2 modules; predicted 56147 s = 15.60 CPU-hours; row modules 466 .. 612 s; text 7.8 MB; claims by turn depth [(0, 409), (1, 348), (2, 424), (3, 106), (4, 4)]",
+      "modules": 97,
+      "rows": 92,
+      "walk": "4201729de13eeadc9b86c3e142a3c94a7703537e7c89c7dcd80dea8e2f1dcb3e"
+    },
+    "59": {
+      "addresses": 11881,
+      "bytes": 8131388,
+      "claims": 1386,
+      "concatenation": "f9c128fe74421d8959eec7550e6aaa5dc639be3b48e803180e0150d4e815c9e9",
+      "headline": "band 59: 19507 nodes, 1386 claims, 241 top nodes, 89 row modules, 115 charts in 2 modules; predicted 54237 s = 15.07 CPU-hours; row modules 394 .. 612 s; text 8.1 MB; claims by turn depth [(0, 408), (1, 346), (2, 502), (3, 130)]",
+      "modules": 94,
+      "rows": 89,
+      "walk": "a0a5d99bb64475b031e752e99438df6e113b439acbdc4414ac4bf0bac7f4448a"
+    },
+    "60": {
+      "addresses": 11881,
+      "bytes": 7821643,
+      "claims": 1331,
+      "concatenation": "61752806859bfd717ad05e971b99d90ad43fc1473389bb46050427076697ede4",
+      "headline": "band 60: 18519 nodes, 1331 claims, 233 top nodes, 87 row modules, 117 charts in 2 modules; predicted 53004 s = 14.72 CPU-hours; row modules 384 .. 612 s; text 7.8 MB; claims by turn depth [(0, 388), (1, 337), (2, 466), (3, 140)]",
+      "modules": 92,
+      "rows": 87,
+      "walk": "c511c47a8ecdf4ab6dae28ae32a1abcd62c04710ec67fd90156097b305607590"
+    },
+    "61": {
+      "addresses": 11881,
+      "bytes": 7731895,
+      "claims": 1294,
+      "concatenation": "1001328088be0c3b7747981f805fd12c3f50d0e02ab38ce700fc46b0b9bb71af",
+      "headline": "band 61: 19297 nodes, 1294 claims, 225 top nodes, 89 row modules, 127 charts in 3 modules; predicted 54043 s = 15.01 CPU-hours; row modules 201 .. 612 s; text 7.7 MB; claims by turn depth [(0, 382), (1, 334), (2, 430), (3, 148)]",
+      "modules": 95,
+      "rows": 89,
+      "walk": "6e151456580c167e43ad59a204d3cb5d0f212d76e4e89b7ff27721473678608a"
+    },
+    "62": {
+      "addresses": 11881,
+      "bytes": 8143476,
+      "claims": 1363,
+      "concatenation": "07d4dc1b81e97dfc1862353bbdd9618c3feced0c265ca52733858ffa7a2ab63d",
+      "headline": "band 62: 20143 nodes, 1363 claims, 236 top nodes, 93 row modules, 127 charts in 3 modules; predicted 56887 s = 15.80 CPU-hours; row modules 599 .. 612 s; text 8.1 MB; claims by turn depth [(0, 385), (1, 330), (2, 470), (3, 174), (4, 4)]",
+      "modules": 99,
+      "rows": 93,
+      "walk": "3ec0ba0c0db55714667c24d2977e01c44082074e335696cfd47a3a538b4104fa"
+    },
+    "63": {
+      "addresses": 11881,
+      "bytes": 8077703,
+      "claims": 1336,
+      "concatenation": "8d5229d16d63d733ccd528c86f4ca0d57186a31a5b15f5b8f9e69af0690abd26",
+      "headline": "band 63: 20543 nodes, 1336 claims, 235 top nodes, 95 row modules, 127 charts in 3 modules; predicted 57734 s = 16.04 CPU-hours; row modules 221 .. 612 s; text 8.1 MB; claims by turn depth [(0, 388), (1, 328), (2, 434), (3, 174), (4, 12)]",
+      "modules": 101,
+      "rows": 95,
+      "walk": "ec96e15971ec3e9a69d30f9f7a9ae1a1c999a7e4ee7593af469ad5f6abf2d48c"
+    },
+    "64": {
+      "addresses": 11881,
+      "bytes": 8887344,
+      "claims": 1489,
+      "concatenation": "fffb83b8b709b1ac5359c95b53dcc958232b41dc6cda9114428962b1f9e64012",
+      "headline": "band 64: 21895 nodes, 1489 claims, 252 top nodes, 100 row modules, 127 charts in 3 modules; predicted 60767 s = 16.88 CPU-hours; row modules 192 .. 612 s; text 8.9 MB; claims by turn depth [(0, 385), (1, 320), (2, 520), (3, 246), (4, 18)]",
+      "modules": 106,
+      "rows": 100,
+      "walk": "271879293b051b9628d8af2317c5df2927440c3fc4cd17c613910be122ff3bc5"
+    },
+    "65": {
+      "addresses": 11881,
+      "bytes": 9131976,
+      "claims": 1545,
+      "concatenation": "f22f993f4d8678ba0a2e3010dfdc3e149967927d88c30b186a5c0d80c237cffa",
+      "headline": "band 65: 22181 nodes, 1545 claims, 265 top nodes, 102 row modules, 135 charts in 3 modules; predicted 61972 s = 17.21 CPU-hours; row modules 173 .. 612 s; text 9.1 MB; claims by turn depth [(0, 414), (1, 340), (2, 528), (3, 241), (4, 22)]",
+      "modules": 108,
+      "rows": 102,
+      "walk": "af8b7ba08eac351fbfc0f8b05d47628e6fd7c9f7c7502d26cadd672b44286889"
+    },
+    "66": {
+      "addresses": 11881,
+      "bytes": 9128361,
+      "claims": 1542,
+      "concatenation": "bb754835de5fb02b383bfea3ebe490baf8e656b9012eef73374530ef723c062a",
+      "headline": "band 66: 21681 nodes, 1542 claims, 268 top nodes, 104 row modules, 147 charts in 3 modules; predicted 63104 s = 17.53 CPU-hours; row modules 84 .. 612 s; text 9.1 MB; claims by turn depth [(0, 402), (1, 332), (2, 526), (3, 262), (4, 20)]",
+      "modules": 110,
+      "rows": 104,
+      "walk": "410049c5fbe9acb88c09fa8b542a9bdaeb7d9e5c3b4f312e1f149efd09114ddc"
+    },
+    "67": {
+      "addresses": 11881,
+      "bytes": 9905772,
+      "claims": 1681,
+      "concatenation": "9bf89b5ca69f5614389a5b3ce0a5f65bcc6ef19cdef06a246bc2d4da7f8a721c",
+      "headline": "band 67: 22511 nodes, 1681 claims, 290 top nodes, 111 row modules, 187 charts in 4 modules; predicted 67313 s = 18.70 CPU-hours; row modules 11 .. 612 s; text 9.9 MB; claims by turn depth [(0, 455), (1, 356), (2, 522), (3, 300), (4, 48)]",
+      "modules": 118,
+      "rows": 111,
+      "walk": "25914a0ec7417b537ad4984ad238be5608fcdffc555c602ebc5b1e951d07ebed"
+    },
+    "68": {
+      "addresses": 11881,
+      "bytes": 11109488,
+      "claims": 1906,
+      "concatenation": "10a68366a8fa5d4bfa61cf86b4a37588cdfa47fb79716a0a959c84b84f05c2a8",
+      "headline": "band 68: 24035 nodes, 1906 claims, 324 top nodes, 124 row modules, 237 charts in 4 modules; predicted 75847 s = 21.07 CPU-hours; row modules 589 .. 612 s; text 11.1 MB; claims by turn depth [(0, 511), (1, 394), (2, 537), (3, 360), (4, 104)]",
+      "modules": 131,
+      "rows": 124,
+      "walk": "2dbf6a0ada83e57b9734986f41ea766ba0ddeb182c8ce8f14d97463b072a5e1a"
+    },
+    "69": {
+      "addresses": 11881,
+      "bytes": 12496167,
+      "claims": 2164,
+      "concatenation": "3ac2b37332c72bab561eb53f9960b9e030815770768585446541aed869d78a97",
+      "headline": "band 69: 26015 nodes, 2164 claims, 373 top nodes, 138 row modules, 261 charts in 5 modules; predicted 84090 s = 23.36 CPU-hours; row modules 262 .. 612 s; text 12.5 MB; claims by turn depth [(0, 578), (1, 432), (2, 548), (3, 448), (4, 154), (5, 4)]",
+      "modules": 146,
+      "rows": 138,
+      "walk": "58c9bea09d14099dd888165a95b021348ad0e8722038ef5ffd903762f266feb9"
+    },
+    "70": {
+      "addresses": 11881,
+      "bytes": 12262314,
+      "claims": 2113,
+      "concatenation": "743acba01856e5b9b5399ebbfa8a61f3cd90904918bb293be2e397cd1c39a3dd",
+      "headline": "band 70: 27803 nodes, 2113 claims, 373 top nodes, 131 row modules, 279 charts in 5 modules; predicted 79996 s = 22.22 CPU-hours; row modules 450 .. 612 s; text 12.3 MB; claims by turn depth [(0, 529), (1, 406), (2, 508), (3, 421), (4, 193), (5, 56)]",
+      "modules": 139,
+      "rows": 131,
+      "walk": "0705cd7e64e5d34d5a314d037e99005c9d8fa049e505ea8486a68cc5ad0dbfb0"
+    },
+    "71": {
+      "addresses": 11881,
+      "bytes": 12048362,
+      "claims": 2071,
+      "concatenation": "7cc364bcec00ac5d919c85e577f76a20bbb3990457cf84cdfc66d2d4b0e46eef",
+      "headline": "band 71: 29199 nodes, 2071 claims, 379 top nodes, 122 row modules, 409 charts in 7 modules; predicted 74638 s = 20.73 CPU-hours; row modules 604 .. 612 s; text 12.0 MB; claims by turn depth [(0, 451), (1, 348), (2, 536), (3, 419), (4, 235), (5, 82)]",
+      "modules": 132,
+      "rows": 122,
+      "walk": "8efc6c0a7528c8b133fcf19450340d3ce51b437d589a8b811ffd873bb6c7eae3"
+    },
+    "72": {
+      "addresses": 11881,
+      "bytes": 12008158,
+      "claims": 2020,
+      "concatenation": "7b2a11f7b8178bda2ca1c625e72fe0de2efed4e32a4c8dbc98957b89321e3c9d",
+      "headline": "band 72: 32415 nodes, 2020 claims, 380 top nodes, 123 row modules, 497 charts in 9 modules; predicted 75214 s = 20.89 CPU-hours; row modules 565 .. 612 s; text 12.0 MB; claims by turn depth [(0, 444), (1, 350), (2, 508), (3, 414), (4, 226), (5, 78)]",
+      "modules": 135,
+      "rows": 123,
+      "walk": "316be8bcfce2c052103cc4453ec40203f821073122940a447d6a907e8cff2f05"
+    },
+    "73": {
+      "addresses": 11881,
+      "bytes": 12952430,
+      "claims": 2171,
+      "concatenation": "47f06e72c346da42d5d64b8198140c5e03e8b5fac6997f9b1fce500e0509eade",
+      "headline": "band 73: 37907 nodes, 2171 claims, 417 top nodes, 132 row modules, 531 charts in 9 modules; predicted 80285 s = 22.30 CPU-hours; row modules 131 .. 612 s; text 13.0 MB; claims by turn depth [(0, 431), (1, 344), (2, 534), (3, 486), (4, 251), (5, 125)]",
+      "modules": 144,
+      "rows": 132,
+      "walk": "69485f4010e3c999908e6711bc434ce4d330f716f61a6dfa8f572fb1cd0635a9"
+    },
+    "74": {
+      "addresses": 11881,
+      "bytes": 14383495,
+      "claims": 2369,
+      "concatenation": "ec9b0105dcef8966b7723752624fa53d1a67b0731c998b6856bcd8a9cf880684",
+      "headline": "band 74: 45355 nodes, 2369 claims, 497 top nodes, 143 row modules, 859 charts in 15 modules; predicted 87482 s = 24.30 CPU-hours; row modules 598 .. 612 s; text 14.4 MB; claims by turn depth [(0, 416), (1, 334), (2, 578), (3, 481), (4, 265), (5, 295)]",
+      "modules": 161,
+      "rows": 143,
+      "walk": "ab11f73acaac4c4072855034492afaea437d42fcaf3b898130689bce066e7ae9"
+    },
+    "75": {
+      "addresses": 11881,
+      "bytes": 8378542,
+      "claims": 1406,
+      "concatenation": "772b84508829f60350648ce32c73f8a5e31efbe34f6e11278ec60f68fdcc534f",
+      "headline": "band 75: 25233 nodes, 1406 claims, 309 top nodes, 87 row modules, 485 charts in 9 modules; predicted 52826 s = 14.67 CPU-hours; row modules 210 .. 612 s; text 8.4 MB; claims by turn depth [(0, 378), (1, 432), (2, 268), (3, 91), (4, 189), (5, 48)]",
+      "modules": 99,
+      "rows": 87,
+      "walk": "723056661b80331606b72c69453c73161b27b6aa7d98f230952031444de3af0a"
+    },
+    "76": {
+      "addresses": 11881,
+      "bytes": 8219898,
+      "claims": 1345,
+      "concatenation": "d1cf17ecb2a1a96d5aa8fb47a24c861e38ffbfc8384490e66feb326918f70837",
+      "headline": "band 76: 26517 nodes, 1345 claims, 302 top nodes, 88 row modules, 515 charts in 9 modules; predicted 53659 s = 14.91 CPU-hours; row modules 430 .. 612 s; text 8.2 MB; claims by turn depth [(0, 376), (1, 398), (2, 256), (3, 96), (4, 146), (5, 73)]",
+      "modules": 100,
+      "rows": 88,
+      "walk": "40bd5b63cfd6057078166eb2fdd79505cf500b34cedd9b0dbd6e50d04500224a"
+    },
+    "77": {
+      "addresses": 11881,
+      "bytes": 17771609,
+      "claims": 2871,
+      "concatenation": "c892f327db30f854a864d8ee5d36516de0b08853c9bfe51b4577e1ce08c6432e",
+      "headline": "band 77: 62823 nodes, 2871 claims, 694 top nodes, 175 row modules, 1311 charts in 22 modules; predicted 106757 s = 29.65 CPU-hours; row modules 292 .. 612 s; text 17.8 MB; claims by turn depth [(0, 413), (1, 334), (2, 614), (3, 551), (4, 259), (5, 310), (6, 388), (7, 2)]",
+      "modules": 200,
+      "rows": 175,
+      "walk": "9bcaa379eab1ee74451a3f93537f1ec4d7635c752d2d9eaf6e8c0cbe21a116c8"
+    },
+    "78": {
+      "addresses": 11881,
+      "bytes": 22133086,
+      "claims": 3426,
+      "concatenation": "e41d26f372629347e005e5b27cc5981678c7a23b72698034b68f18065c91f913",
+      "headline": "band 78: 89821 nodes, 3426 claims, 866 top nodes, 220 row modules, 1875 charts in 32 modules; predicted 134587 s = 37.39 CPU-hours; row modules 580 .. 612 s; text 22.1 MB; claims by turn depth [(0, 513), (1, 504), (2, 816), (3, 511), (4, 209), (5, 276), (6, 475), (7, 122)]",
+      "modules": 255,
+      "rows": 220,
+      "walk": "71901654c45dbd2b2f254649d33527bdb817223d1762ecb5332b81905bd754db"
+    },
+    "79": {
+      "addresses": 11664,
+      "bytes": 22451565,
+      "claims": 3451,
+      "concatenation": "df4c1a7246f87ed94616f11d1bf3c63d7fc9a09167fa2872a732c01f1735e420",
+      "headline": "band 79: 90705 nodes, 3451 claims, 949 top nodes, 224 row modules, 2047 charts in 35 modules; predicted 136920 s = 38.03 CPU-hours; row modules 467 .. 612 s; text 22.5 MB; claims by turn depth [(0, 423), (1, 459), (2, 672), (3, 508), (4, 294), (5, 281), (6, 446), (7, 368)]",
+      "modules": 262,
+      "rows": 224,
+      "walk": "75f8ebb05e46f1854c28672cd756c8bd45f15abeacfde4fe28654714e9e94452"
+    },
+    "80": {
+      "addresses": 11664,
+      "bytes": 23071424,
+      "claims": 3525,
+      "concatenation": "44f6d0af5bc74e3df3ba2dadb7008a151ed03154ba3e34ca1f7737c1f125f281",
+      "headline": "band 80: 95047 nodes, 3525 claims, 1045 top nodes, 231 row modules, 2047 charts in 35 modules; predicted 141315 s = 39.25 CPU-hours; row modules 579 .. 612 s; text 23.1 MB; claims by turn depth [(0, 397), (1, 414), (2, 646), (3, 507), (4, 276), (5, 252), (6, 699), (7, 334)]",
+      "modules": 269,
+      "rows": 231,
+      "walk": "df4e5ee0a11e2a72dbee8d102a92d9bf4cb090185c92f962caafb836ac20b1f9"
+    },
+    "81": {
+      "addresses": 11664,
+      "bytes": 21489449,
+      "claims": 3244,
+      "concatenation": "2fa2a05373f714d45fdf53c5d768b28edb37c6b6733461461441c2a3d7fb3e37",
+      "headline": "band 81: 89873 nodes, 3244 claims, 934 top nodes, 220 row modules, 2047 charts in 35 modules; predicted 134419 s = 37.34 CPU-hours; row modules 416 .. 612 s; text 21.5 MB; claims by turn depth [(0, 381), (1, 356), (2, 602), (3, 500), (4, 295), (5, 320), (6, 513), (7, 277)]",
+      "modules": 258,
+      "rows": 220,
+      "walk": "359bdeeaa3dc4061f943cfa05d6d944b07b548c87c43d224efe0da18953d0ee8"
+    },
+    "82": {
+      "addresses": 11664,
+      "bytes": 21138656,
+      "claims": 3366,
+      "concatenation": "613e66c6a246df812b6e618528f25f71515d1dea54f0aad43e56f90f5b8c02e1",
+      "headline": "band 82: 77287 nodes, 3366 claims, 877 top nodes, 206 row modules, 1945 charts in 33 modules; predicted 125962 s = 34.99 CPU-hours; row modules 526 .. 612 s; text 21.1 MB; claims by turn depth [(0, 440), (1, 391), (2, 569), (3, 543), (4, 413), (5, 321), (6, 467), (7, 222)]",
+      "modules": 242,
+      "rows": 206,
+      "walk": "486f978cb1c3a1fa22f735c7c43635f3dc590a7d160441da17d3cd7d5f3ed7f1"
+    },
+    "83": {
+      "addresses": 11664,
+      "bytes": 20118349,
+      "claims": 3250,
+      "concatenation": "617d66b44f91613016941fd480ab4cc9219df7a3c58f299231fa47a4ce7d5a8b",
+      "headline": "band 83: 73385 nodes, 3250 claims, 790 top nodes, 195 row modules, 1349 charts in 23 modules; predicted 118784 s = 33.00 CPU-hours; row modules 77 .. 612 s; text 20.1 MB; claims by turn depth [(0, 381), (1, 322), (2, 564), (3, 510), (4, 611), (5, 358), (6, 504)]",
+      "modules": 221,
+      "rows": 195,
+      "walk": "2cbe86f3e8af5570ff7069e96e4715006b0d6ae9ca87efc17f140ebca0c72f4b"
+    },
+    "84": {
+      "addresses": 11664,
+      "bytes": 18128262,
+      "claims": 3020,
+      "concatenation": "b18222eb0a1856a6b95f49c88fee0f210e9c419520efb7637db3712e14b0fba1",
+      "headline": "band 84: 59999 nodes, 3020 claims, 682 top nodes, 170 row modules, 1013 charts in 17 modules; predicted 103628 s = 28.79 CPU-hours; row modules 221 .. 612 s; text 18.1 MB; claims by turn depth [(0, 345), (1, 320), (2, 656), (3, 602), (4, 597), (5, 318), (6, 182)]",
+      "modules": 190,
+      "rows": 170,
+      "walk": "94ba607731956121a882c1e48dcf5cb98069e83aff372b5bbe607553294a5d58"
+    },
+    "85": {
+      "addresses": 11664,
+      "bytes": 17514308,
+      "claims": 2960,
+      "concatenation": "e505c10818bfcea4ec5d78bf68752de5750ac518650d4e30942365fe0cc842b0",
+      "headline": "band 85: 57445 nodes, 2960 claims, 636 top nodes, 164 row modules, 779 charts in 13 modules; predicted 100235 s = 27.84 CPU-hours; row modules 497 .. 612 s; text 17.5 MB; claims by turn depth [(0, 372), (1, 338), (2, 712), (3, 552), (4, 658), (5, 264), (6, 64)]",
+      "modules": 180,
+      "rows": 164,
+      "walk": "7bf681400e5be8297ddb8031e23cf68d57d943741ab15f837bded036571ee4c7"
+    },
+    "86": {
+      "addresses": 11664,
+      "bytes": 16915195,
+      "claims": 2824,
+      "concatenation": "418ac79d6468eb840acada691a632c89bdfed90aaffe0cfe92d95738d79665df",
+      "headline": "band 86: 58995 nodes, 2824 claims, 601 top nodes, 163 row modules, 547 charts in 10 modules; predicted 99431 s = 27.62 CPU-hours; row modules 309 .. 612 s; text 16.9 MB; claims by turn depth [(0, 358), (1, 324), (2, 691), (3, 585), (4, 646), (5, 212), (6, 8)]",
+      "modules": 176,
+      "rows": 163,
+      "walk": "d88463ad3479c830a62c9f310137a967626714f07ab9325e7c77a1e4337087d3"
+    },
+    "87": {
+      "addresses": 11664,
+      "bytes": 17119006,
+      "claims": 2824,
+      "concatenation": "dfb4905fb6f57c4342ebc451b3d93035549ea42863b426d211fe4ca1637e876a",
+      "headline": "band 87: 60449 nodes, 2824 claims, 609 top nodes, 169 row modules, 513 charts in 9 modules; predicted 102932 s = 28.59 CPU-hours; row modules 136 .. 612 s; text 17.1 MB; claims by turn depth [(0, 370), (1, 335), (2, 754), (3, 638), (4, 533), (5, 192), (6, 2)]",
+      "modules": 181,
+      "rows": 169,
+      "walk": "81e0c4c74656db8681a1221155b31e1d94b0178cc6d00a1f177c1c30d9d7f841"
+    },
+    "88": {
+      "addresses": 11664,
+      "bytes": 16509339,
+      "claims": 2740,
+      "concatenation": "445ac047ffc3c5f0706f7e866b3b4ee135d7168957546207fde8098460d26eb6",
+      "headline": "band 88: 57283 nodes, 2740 claims, 580 top nodes, 163 row modules, 515 charts in 9 modules; predicted 99155 s = 27.54 CPU-hours; row modules 33 .. 612 s; text 16.5 MB; claims by turn depth [(0, 411), (1, 359), (2, 774), (3, 659), (4, 453), (5, 80), (6, 4)]",
+      "modules": 175,
+      "rows": 163,
+      "walk": "0118e757b4c5e5bf6bc5eb68c9ab6ef1f2105a3669d259ec893fe0216d94d23e"
+    },
+    "89": {
+      "addresses": 11664,
+      "bytes": 17384334,
+      "claims": 2784,
+      "concatenation": "cf79386b3659fc0f365697dc29b3db69efa4b4454660c86f4bab1cd96605d7cf",
+      "headline": "band 89: 66867 nodes, 2784 claims, 625 top nodes, 177 row modules, 513 charts in 9 modules; predicted 108074 s = 30.02 CPU-hours; row modules 384 .. 612 s; text 17.4 MB; claims by turn depth [(0, 385), (1, 336), (2, 771), (3, 691), (4, 354), (5, 239), (6, 8)]",
+      "modules": 189,
+      "rows": 177,
+      "walk": "4651017fbca7e49ba18ca44a6e5980707e625b142939e21be238aa6c9a1a2820"
+    },
+    "90": {
+      "addresses": 11664,
+      "bytes": 19487105,
+      "claims": 3194,
+      "concatenation": "a7e7f66ea5830e1d8d762f8c4e9ff54e635560d56fcf46032819b25031d27f3e",
+      "headline": "band 90: 74639 nodes, 3194 claims, 707 top nodes, 190 row modules, 611 charts in 11 modules; predicted 116163 s = 32.27 CPU-hours; row modules 520 .. 612 s; text 19.5 MB; claims by turn depth [(0, 420), (1, 354), (2, 766), (3, 803), (4, 465), (5, 322), (6, 64)]",
+      "modules": 204,
+      "rows": 190,
+      "walk": "9323156866eb603cf73a267b5496963672e8bb9a9692cef940eedf92362662e1"
+    },
+    "91": {
+      "addresses": 11664,
+      "bytes": 29490271,
+      "claims": 4879,
+      "concatenation": "f7b85e2463ff238bdcc67f193ea2079a59b3701c7600f38b5f579c6ef2942bb4",
+      "headline": "band 91: 116551 nodes, 4879 claims, 1191 top nodes, 266 row modules, 871 charts in 15 modules; predicted 162329 s = 45.09 CPU-hours; row modules 173 .. 612 s; text 29.5 MB; claims by turn depth [(0, 483), (1, 394), (2, 803), (3, 1698), (4, 803), (5, 612), (6, 86)]",
+      "modules": 284,
+      "rows": 266,
+      "walk": "cef707f0b0b64bece318a2d6b4f9329e1d5cf2b655c4af035cd0ee09fbe38ceb"
+    },
+    "92": {
+      "addresses": 11664,
+      "bytes": 28505724,
+      "claims": 4595,
+      "concatenation": "27c588a1990a47cf20922604e13ae92f545422dd025a396642f784512286640a",
+      "headline": "band 92: 116613 nodes, 4595 claims, 1121 top nodes, 273 row modules, 1027 charts in 18 modules; predicted 166607 s = 46.28 CPU-hours; row modules 172 .. 612 s; text 28.5 MB; claims by turn depth [(0, 512), (1, 396), (2, 746), (3, 1738), (4, 796), (5, 383), (6, 24)]",
+      "modules": 294,
+      "rows": 273,
+      "walk": "e08b6b6b6c25bef6f1d3b9aeb3329921b1a6ab47b1297459b424527a0da6e3cb"
+    },
+    "93": {
+      "addresses": 11664,
+      "bytes": 28123224,
+      "claims": 4454,
+      "concatenation": "b8ef16acece4f52bff068648c62ab48ccd905af8ab2fb381b3af9466854f9b1e",
+      "headline": "band 93: 124247 nodes, 4454 claims, 1099 top nodes, 274 row modules, 1193 charts in 20 modules; predicted 167308 s = 46.47 CPU-hours; row modules 256 .. 612 s; text 28.1 MB; claims by turn depth [(0, 513), (1, 392), (2, 736), (3, 1271), (4, 921), (5, 342), (6, 18), (7, 259), (8, 2)]",
+      "modules": 297,
+      "rows": 274,
+      "walk": "0e1e4cc3805fd2a11570adb40e47b27ff498281c4d3ffd422561d22acab5f0e5"
+    },
+    "94": {
+      "addresses": 11664,
+      "bytes": 26440247,
+      "claims": 4099,
+      "concatenation": "d52f1164df3bda231c57a6fdfd5fccb2fad0ec9eb34862c7ba20827fe42d2125",
+      "headline": "band 94: 108889 nodes, 4099 claims, 1032 top nodes, 261 row modules, 1863 charts in 32 modules; predicted 159164 s = 44.21 CPU-hours; row modules 74 .. 612 s; text 26.4 MB; claims by turn depth [(0, 475), (1, 382), (2, 704), (3, 1177), (4, 839), (5, 231), (6, 117), (7, 174)]",
+      "modules": 296,
+      "rows": 261,
+      "walk": "6da96b255ec10c92a78998312c20f93e33e37b4f130c8b5f326a9587cf54f99e"
+    },
+    "95": {
+      "addresses": 11664,
+      "bytes": 26913759,
+      "claims": 4069,
+      "concatenation": "fae7f8ce9017e175e362911e8a6b0e7e24c8e920a67c08f1489738da2b3e47d6",
+      "headline": "band 95: 114757 nodes, 4069 claims, 1098 top nodes, 273 row modules, 2047 charts in 35 modules; predicted 167039 s = 46.40 CPU-hours; row modules 602 .. 612 s; text 26.9 MB; claims by turn depth [(0, 489), (1, 372), (2, 710), (3, 1199), (4, 635), (5, 89), (6, 46), (7, 519), (8, 10)]",
+      "modules": 311,
+      "rows": 273,
+      "walk": "4f012865d67202271c4e0fdf7c02afb4ec52d69d44a9c46aa6c53d6ccdcf88b0"
+    },
+    "96": {
+      "addresses": 11664,
+      "bytes": 37997364,
+      "claims": 5634,
+      "concatenation": "3077a2fe4d6b9972b0f59f04bd3156c6bc8287be6060ca6b2010380ebe833b3f",
+      "headline": "band 96: 182677 nodes, 5634 claims, 1620 top nodes, 361 row modules, 3917 charts in 66 modules; predicted 220581 s = 61.27 CPU-hours; row modules 295 .. 612 s; text 38.0 MB; claims by turn depth [(0, 467), (1, 365), (2, 739), (3, 1241), (4, 462), (5, 98), (6, 1556), (7, 692), (8, 14)]",
+      "modules": 430,
+      "rows": 361,
+      "walk": "ad968e0d68ba0161697ba90dc00e729c25d7a80be4151b6c09b25086ff9f4754"
+    },
+    "97": {
+      "addresses": 11664,
+      "bytes": 46151673,
+      "claims": 6801,
+      "concatenation": "4dfacb0d6c612b97357236e7caee883781f9b9fb515a2aaff26b7bd8399a87dd",
+      "headline": "band 97: 221791 nodes, 6801 claims, 1980 top nodes, 421 row modules, 5899 charts in 99 modules; predicted 257612 s = 71.56 CPU-hours; row modules 601 .. 612 s; text 46.2 MB; claims by turn depth [(0, 520), (1, 406), (2, 800), (3, 1129), (4, 437), (5, 62), (6, 2679), (7, 720), (8, 48)]",
+      "modules": 523,
+      "rows": 421,
+      "walk": "293d382c7f83437dfc9189725a66075a6f0a533760c1d6581988d4e7a70fa6f8"
+    },
+    "98": {
+      "addresses": 11664,
+      "bytes": 44232322,
+      "claims": 6299,
+      "concatenation": "a77907df3680f82a7f0799c7e5ed9b3d7ad23b0481be18aeab1e5bdbe64f8b2b",
+      "headline": "band 98: 203439 nodes, 6299 claims, 1840 top nodes, 416 row modules, 7905 charts in 132 modules; predicted 254073 s = 70.58 CPU-hours; row modules 119 .. 612 s; text 44.2 MB; claims by turn depth [(0, 604), (1, 536), (2, 888), (3, 1200), (4, 448), (5, 62), (6, 1753), (7, 648), (8, 160)]",
+      "modules": 551,
+      "rows": 416,
+      "walk": "9d48ee27079a16ce9646a77418f213ab64ff601709444443878b1b9aa24e8233"
+    },
+    "99": {
+      "addresses": 11664,
+      "bytes": 5110234,
+      "claims": 873,
+      "concatenation": "9380eacce9d2a627c28fde75a84074844784f5e7a8d0ba156868bf763c45d536",
+      "headline": "band 99: 7215 nodes, 873 claims, 182 top nodes, 78 row modules, 317 charts in 6 modules; predicted 47152 s = 13.10 CPU-hours; row modules 48 .. 612 s; text 5.1 MB; claims by turn depth [(0, 650), (1, 177), (2, 34), (3, 12)]",
+      "modules": 87,
+      "rows": 78,
+      "walk": "3c372942abe69838b4799d42419f69790b2bd869b2cdac90c02235a295f6d554"
+    }
+  },
+  "completed": 100,
+  "emitter": "1bab87fa2ee3411c2e5735184a3a30081bf9078960363d857a3d2f2ed4a57111",
+  "manifest": "20d77d1b6f969f9756c5de23d88e209f462e2234bc4a27b1046f44303254cc3b",
+  "manifest_lineage": [
+    "20d77d1b6f969f9756c5de23d88e209f462e2234bc4a27b1046f44303254cc3b",
+    "302fe87551712451dd76335e5829fcc22d96cd4b48321f24ac61e913b7677b64",
+    "c64cd573aa685186bee52c4bea1289312f4eed38cf0679a0b8ec6ba68354a489"
+  ],
+  "scope": "Re-emission on the 100 source walks, exact names and bytes, row statements to matching join calls, final masks. Not checking the truth of the emitted rails or Lean, nor signing the private family job.",
+  "totals": {
+    "bytes": 1621309392,
+    "claims": 276838,
+    "modules": 20439,
+    "rows": 19059
+  }
+}

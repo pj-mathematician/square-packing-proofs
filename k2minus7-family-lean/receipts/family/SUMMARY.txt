@@ -1,0 +1,69 @@
+17:07:56 [0 s] stage 0: install elan and the toolchain; 192 cores, 695 GB of memory free, 131 compile processes at a time
+17:08:08 [12 s] stage 0 done: Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+17:08:08 [12 s] stage G: the sources of the bands
+17:09:49 [113 s] stage G done: 100 of 100 bands written with their pinned digests
+17:09:51 [115 s] stage 1: lake exe cache get
+17:10:54 [178 s] stage 1 done: packages 7.3G
+17:10:54 [178 s] A: lake build, 251 targets, 131 processes at a time (limit 5400 s)
+17:23:11 [915 s] A rc=0; modules built 250; axiom reports 527; error lines 0; sorry warnings 0
+17:23:29 [933 s] objects_base.tgz: 2016 files, 128226793 bytes, read back
+17:23:29 [933 s] B1: lake build, 702 targets, 131 processes at a time (limit 69267 s)
+17:31:22 [1406 s] B1 rc=0; modules built 702; axiom reports 266; error lines 0; sorry warnings 0
+17:31:22 [1406 s] wave 1, price: no band row in this wave
+17:31:22 [1406 s] C1: lake build, 1 targets, 44 processes at a time (limit 3600 s)
+17:31:39 [1423 s] C1 rc=0; modules built 2; axiom reports 407; error lines 0; sorry warnings 0
+17:32:21 [1465 s] objects_1.tgz: 5632 files, 214516354 bytes, read back
+17:32:23 [1467 s] B2: lake build, 4671 targets, 131 processes at a time (limit 68733 s)
+18:48:51 [6055 s] B2 rc=0; modules built 4691; axiom reports 3; error lines 0; sorry warnings 0
+18:48:51 [6055 s] wave 2, price: 4671 rows, 587402 CPU-s, predicted 2852302 s, ratio 0.206, largest process 6548 MB
+18:48:51 [6055 s] C2: lake build, 20 targets, 44 processes at a time (limit 3600 s)
+18:54:22 [6386 s] C2 rc=0; modules built 667; axiom reports 330; error lines 0; sorry warnings 0
+18:57:50 [6594 s] objects_2.tgz: 42864 files, 2479583695 bytes, read back
+18:57:51 [6595 s] B3: lake build, 2488 targets, 131 processes at a time (limit 63605 s)
+19:33:24 [8728 s] B3 rc=0; modules built 2508; axiom reports 3; error lines 0; sorry warnings 0
+19:33:24 [8728 s] wave 3, price: 2488 rows, 268056 CPU-s, predicted 1517342 s, ratio 0.177, largest process 5916 MB
+19:33:24 [8728 s] C3: lake build, 20 targets, 44 processes at a time (limit 3600 s)
+19:35:27 [8851 s] C3 rc=0; modules built 225; axiom reports 330; error lines 0; sorry warnings 0
+19:37:18 [8962 s] objects_3.tgz: 21864 files, 1386826271 bytes, read back
+19:37:18 [8962 s] B4: lake build, 1711 targets, 131 processes at a time (limit 61238 s)
+20:02:42 [10486 s] B4 rc=0; modules built 1726; axiom reports 3; error lines 0; sorry warnings 0
+20:02:42 [10486 s] wave 4, price: 1711 rows, 188904 CPU-s, predicted 1042503 s, ratio 0.181, largest process 6119 MB
+20:02:42 [10486 s] C4: lake build, 15 targets, 44 processes at a time (limit 3600 s)
+20:04:07 [10571 s] C4 rc=0; modules built 148; axiom reports 325; error lines 0; sorry warnings 0
+20:05:25 [10649 s] objects_4.tgz: 14992 files, 970156122 bytes, read back
+20:05:26 [10650 s] B5: lake build, 1748 targets, 131 processes at a time (limit 59550 s)
+20:30:32 [12156 s] B5 rc=0; modules built 1763; axiom reports 3; error lines 0; sorry warnings 0
+20:30:32 [12156 s] wave 5, price: 1748 rows, 186913 CPU-s, predicted 1064918 s, ratio 0.176, largest process 6471 MB
+20:30:32 [12156 s] C5: lake build, 15 targets, 44 processes at a time (limit 3600 s)
+20:31:40 [12224 s] C5 rc=0; modules built 95; axiom reports 325; error lines 0; sorry warnings 0
+20:33:01 [12305 s] objects_5.tgz: 14864 files, 1049026390 bytes, read back
+20:33:02 [12306 s] B6: lake build, 3246 targets, 131 processes at a time (limit 57894 s)
+21:14:02 [14766 s] B6 rc=0; modules built 3266; axiom reports 3; error lines 0; sorry warnings 0
+21:14:02 [14766 s] wave 6, price: 3246 rows, 313745 CPU-s, predicted 1981307 s, ratio 0.158, largest process 6027 MB
+21:14:02 [14766 s] C6: lake build, 20 targets, 44 processes at a time (limit 3600 s)
+21:15:39 [14863 s] C6 rc=0; modules built 90; axiom reports 330; error lines 0; sorry warnings 0
+21:18:16 [15020 s] objects_6.tgz: 26848 files, 2081019625 bytes, read back
+21:18:17 [15021 s] B7: lake build, 1593 targets, 131 processes at a time (limit 55179 s)
+21:36:37 [16121 s] B7 rc=0; modules built 1598; axiom reports 3; error lines 0; sorry warnings 0
+21:36:37 [16121 s] wave 7, price: 1593 rows, 135833 CPU-s, predicted 973381 s, ratio 0.140, largest process 5527 MB
+21:36:37 [16121 s] C7: lake build, 5 targets, 44 processes at a time (limit 3600 s)
+21:38:30 [16234 s] C7 rc=0; modules built 26; axiom reports 315; error lines 0; sorry warnings 0
+21:39:44 [16308 s] objects_7.tgz: 12992 files, 974969631 bytes, read back
+21:39:45 [16309 s] B8: lake build, 3602 targets, 131 processes at a time (limit 53891 s)
+22:17:07 [18551 s] B8 rc=0; modules built 3607; axiom reports 3; error lines 0; sorry warnings 0
+22:17:07 [18551 s] wave 8, price: 3602 rows, 285357 CPU-s, predicted 2202606 s, ratio 0.130, largest process 5291 MB
+22:17:07 [18551 s] C8: lake build, 5 targets, 44 processes at a time (limit 3600 s)
+22:24:00 [18964 s] C8 rc=0; modules built 29; axiom reports 315; error lines 0; sorry warnings 0
+22:26:34 [19118 s] objects_8.tgz: 29088 files, 2047147171 bytes, read back
+22:26:34 [19118 s] H: lake build, 1 targets, 44 processes at a time (limit 1800 s)
+22:27:11 [19155 s] H rc=0; modules built 1; axiom reports 632; error lines 0; sorry warnings 0
+22:28:51 [19255 s] the reader refuses something (REPORTS.txt, VERDICTS.txt)
+22:28:51 [19255 s] reader: 103 of 103 heads proved; 18 calls, 9 with loose reports; 1 other modules not bound
+22:28:51 [19255 s] VERDICTS: 103 of 103 heads on the standard three axioms; bands 100; the family: PROVED SqPack.T5.Opus.BandF.family
+22:28:52 [19256 s] return: 21395 modules, 149765 files wanted, 0 missing, 0 undeclared
+22:28:52 [19256 s] events: each module was built in this job exactly once
+22:28:53 [19257 s] objects_rest.tgz: 8 files, 533098 bytes, read back
+22:33:59 [19563 s] archives: together they hold each of the 171168 files once
+22:33:59 [19563 s] processes and memory, read once a minute: at most 131 lean processes, 407 GB private in all, 28.5 GB in one; at least 279 GB free
+22:33:59 [19563 s] busy cores: 107 on average over 322 samples
+22:33:59 [19563 s] job end: exit 3

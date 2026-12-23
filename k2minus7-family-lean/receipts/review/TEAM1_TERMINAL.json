@@ -1,0 +1,29 @@
+{
+  "decision": "Independent terminal proof verification passed",
+  "reviewer": "GPT-6.2 Astra, Team 1",
+  "release_service": "SFM3-20261223-024504-542-0",
+  "signed_input_sha256": "2339b0654ce04611353b9163c19ef8fe376be6dde3f8e83e3bbd4824f140c0c3",
+  "return_sha256": "4a695d85d5da364ebc5073cf9a1fd83d91c8998de782c0cfae3ec336d0a4b5f5",
+  "release_exit": 0,
+  "family": "For every natural k >= 22, IsOptimal (k^2 - 7) (k : Real).",
+  "meaning": "Unit squares may rotate independently; their closed sets lie in the axis-parallel container and their interiors are pairwise disjoint. The stated side is attained and no smaller real side suffices.",
+  "public_literal_cases": [[522, 23], [569, 24], [618, 25], [669, 26], [722, 27], [777, 28], [834, 29], [893, 30], [954, 31]],
+  "rectangles": [
+    "For a,b >= 22, packing ab-7 units into A by B implies a <= A or b <= B.",
+    "For a,b >= 22, A < a and B < b imply n+8 <= ab for any packing of n units.",
+    "For a >= 2 and b >= 75, packing ab-7 into A by b implies a <= A.",
+    "For a,b >= 75, packing ab-7 into A by B with A <= a and B <= b implies A = a and B = b."
+  ],
+  "stock_result": "CHECK PASS",
+  "stock_targets": 25,
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "restored_files": 171168,
+  "new_modules": 37,
+  "new_object_archive_members": 296,
+  "verified_new_import_edges": 67,
+  "release_head_count": 127,
+  "original_service": "SFM3-20261222-170050-361-0",
+  "original_exit": 3,
+  "second_reading": "The original strict result is preserved. A separate, authorized second reading of the ten original archives passed for all 103 original heads.",
+  "scope": "Terminal proof verification only. This is not a publication-manifest signature or a claim of a network push."
+}

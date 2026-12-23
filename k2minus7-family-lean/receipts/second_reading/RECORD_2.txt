@@ -1,0 +1,18 @@
+ok   1 pins: roster (SOURCES.sha256) is 67cf689dd52838fa
+ok   1 pins: seal (RETURN.sha256) is 77aae0e06a219ca2
+ok   1 pins: signed (verdict.py) is c9877c527aa71217
+ok   1 pins: corrected (verdict_corrected.py) is 722116f59d34d615
+ok   1 pins: the roster names this reader, and the return holds the same roster
+ok   1 pins: the original end is rc=3, last line: 22:33:59 [19563 s] job end: exit 3
+ok   2 seal: 288 names, none twice
+ok   2 seal: no returned file stands beside it []
+ok   2 seal: 144 names are absent, each the empty mark of a real file []
+ok   2 seal: every mark is sealed as an empty file
+ok   2 seal: 134 of 134 returned files beside the archives have their digests []
+ok   3 tree: the box or the roster names a digest for each of the 21395 sources []
+ok   3 tree: 21395 of 21395 sources have that digest []
+ok   2 seal: 10 of 10 archives have their digests []
+ok   3 tree: 853 files of the 283 modules that print axioms, out of 171168 files in the archives
+ok   4 readers: as signed: exit 1, REPORTS.txt and VERDICTS.txt letter by letter as on the box: 103 of 103 heads proved; 18 calls, 9 with loose reports; 1 other modules not bound
+ok   4 readers: corrected: exit 0, VERDICTS.txt letter by letter as on the box, no loose report, no module refused: 103 of 103 heads proved; 18 calls, 0 with loose reports; 0 other modules not bound
+SECOND READING PASSES: the return of SFM3-20261222-170050-361-0, a second reading beside the original record, which stays rc=3; 911 s, 2026-12-23 02:45:21 UTC
