@@ -1,0 +1,16 @@
+import SqPack.T5.Holes18
+import SqPack.T5.Near18.C25J03
+import SqPack.T5.SparseR2.K25_81_0.All
+import SqPack.T5.SparseR2.K25_88_0.All
+namespace SqPack.T5.JointR2.C20B72
+open SqPack.T5 SqPack.T2.D7Side18
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+def holes : List RegionalNear.Address := [(20,73), (20,74), (20,75), (20,77), (20,78), (20,79), (20,80), (20,81), (20,82)]
+def rows : List RegionalNear.Address := [(20,72), (20,76), (20,83)]
+theorem paid : RegionalNear.Paid rows := (RegionalNear.consPaid (key := (20,72)) SqPack.T5.Near18.q_20_72 (RegionalNear.consPaid (key := (20,76)) SqPack.T5.SparseR2.K25_81_0.root (RegionalNear.consPaid (key := (20,83)) SqPack.T5.SparseR2.K25_88_0.root RegionalNear.nilPaid)))
+theorem full (rest : RegionalNear.Paid holes) : Coverage18.Span (SqPack.T2.R12Near.NearRoot 20) 72 12 :=
+  Coverage18.join (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 72) (left := 6) (right := 6) (Coverage18.join (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 72) (left := 3) (right := 3) (Coverage18.join (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 72) (left := 1) (right := 2) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 72) (SqPack.T5.Near18.q_20_72)) (Coverage18.join (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 73) (left := 1) (right := 1) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 73) ((rest (20,73) (by decide)))) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 74) ((rest (20,74) (by decide)))))) (Coverage18.join (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 75) (left := 1) (right := 2) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 75) ((rest (20,75) (by decide)))) (Coverage18.join (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 76) (left := 1) (right := 1) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 76) (SqPack.T5.SparseR2.K25_81_0.root)) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 77) ((rest (20,77) (by decide))))))) (Coverage18.join (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 78) (left := 3) (right := 3) (Coverage18.join (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 78) (left := 1) (right := 2) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 78) ((rest (20,78) (by decide)))) (Coverage18.join (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 79) (left := 1) (right := 1) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 79) ((rest (20,79) (by decide)))) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 80) ((rest (20,80) (by decide)))))) (Coverage18.join (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 81) (left := 1) (right := 2) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 81) ((rest (20,81) (by decide)))) (Coverage18.join (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 82) (left := 1) (right := 1) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 82) ((rest (20,82) (by decide)))) (Coverage18.one (predicate := (SqPack.T2.R12Near.NearRoot 20)) (start := 83) (SqPack.T5.SparseR2.K25_88_0.root)))))
+#print axioms paid
+#print axioms full
+end SqPack.T5.JointR2.C20B72

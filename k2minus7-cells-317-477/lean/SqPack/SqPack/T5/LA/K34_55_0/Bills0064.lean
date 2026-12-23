@@ -1,0 +1,54 @@
+import SqPack.T5.LA.K34_55_0.Board
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.R12Near SqPack.T2.D7Side18.Moving
+open SqPack.T5.RunMass SqPack.T5.RunPrice
+namespace SqPack.T5.LA.K34_55_0
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option linter.style.longLine false
+private noncomputable def cp6s0xfe5 : SqPack.T5.BitTree.Cert := (.leaf [28,249856,507904,16769152,66912000,8372320,67054464,16731072,8388544,4165952,523788,0] [0,262014,15872,2064512,8363520,2093056,130048,8355840,4190208,16764864,33546112,24446])
+private theorem bp6s0xfe5 : SqPack.T5.BitTree.pass hh vv cp6s0xfe5 (7/1024) (1/128) ⟨⟨(7/2), (-7/16)⟩, ⟨(7/2), (-3/8)⟩, ⟨(11/2), (13/16)⟩, ⟨(11/2), (7/8)⟩⟩ = true := by decide +kernel
+theorem gp6s0xfe5 : Good SqPack.T2.D7Side18.table (7/1024) (1/128) ⟨⟨(7/2), (-7/16)⟩, ⟨(7/2), (-3/8)⟩, ⟨(11/2), (13/16)⟩, ⟨(11/2), (7/8)⟩⟩ := SqPack.T5.BitTree.window_good SqPack.T5.Run18.same 34 55 windows cp6s0xfe5 _ _ _ (by norm_num) (by norm_num) bp6s0xfe5
+#print axioms gp6s0xfe5
+
+private noncomputable def cp6s0x7f3 : SqPack.T5.BitTree.Cert := (.leaf [20,249856,507904,16769152,33357568,8339488,67046272,16729024,8388544,4165952,523788,0] [0,262014,15872,1540224,8363520,2093056,130048,8355840,4190208,16764864,33546112,24446])
+private theorem bp6s0x7f3 : SqPack.T5.BitTree.pass hh vv cp6s0x7f3 (7/1024) (1/128) ⟨⟨(7/2), (-3/8)⟩, ⟨(7/2), (-1/4)⟩, ⟨(11/2), (13/16)⟩, ⟨(11/2), (7/8)⟩⟩ = true := by decide +kernel
+theorem gp6s0x7f3 : Good SqPack.T2.D7Side18.table (7/1024) (1/128) ⟨⟨(7/2), (-3/8)⟩, ⟨(7/2), (-1/4)⟩, ⟨(11/2), (13/16)⟩, ⟨(11/2), (7/8)⟩⟩ := SqPack.T5.BitTree.window_good SqPack.T5.Run18.same 34 55 windows cp6s0x7f3 _ _ _ (by norm_num) (by norm_num) bp6s0x7f3
+#print axioms gp6s0x7f3
+
+private noncomputable def cp6s0x7f4 : SqPack.T5.BitTree.Cert := (.leaf [4,249856,507904,16769152,66912000,8339552,67054464,16729024,8388544,4165952,523788,0] [0,262014,15872,1540224,16752128,2093056,130048,8355840,4190208,16764864,33546112,8062])
+private theorem bp6s0x7f4 : SqPack.T5.BitTree.pass hh vv cp6s0x7f4 (7/1024) (1/128) ⟨⟨(7/2), (-1/2)⟩, ⟨(7/2), (-7/16)⟩, ⟨(11/2), (7/8)⟩, ⟨(11/2), 1⟩⟩ = true := by decide +kernel
+theorem gp6s0x7f4 : Good SqPack.T2.D7Side18.table (7/1024) (1/128) ⟨⟨(7/2), (-1/2)⟩, ⟨(7/2), (-7/16)⟩, ⟨(11/2), (7/8)⟩, ⟨(11/2), 1⟩⟩ := SqPack.T5.BitTree.window_good SqPack.T5.Run18.same 34 55 windows cp6s0x7f4 _ _ _ (by norm_num) (by norm_num) bp6s0x7f4
+#print axioms gp6s0x7f4
+
+private noncomputable def cp6s0x7f5 : SqPack.T5.BitTree.Cert := (.leaf [20,249856,507904,16769152,66912000,8372320,67058560,16740288,8388544,4166080,523788,0] [0,262014,15872,2064512,16752128,2093056,130048,8355840,4190208,16764864,33546112,24446])
+private theorem bp6s0x7f5 : SqPack.T5.BitTree.pass hh vv cp6s0x7f5 (7/1024) (1/128) ⟨⟨(7/2), (-7/16)⟩, ⟨(7/2), (-3/8)⟩, ⟨(11/2), (7/8)⟩, ⟨(11/2), 1⟩⟩ = true := by decide +kernel
+theorem gp6s0x7f5 : Good SqPack.T2.D7Side18.table (7/1024) (1/128) ⟨⟨(7/2), (-7/16)⟩, ⟨(7/2), (-3/8)⟩, ⟨(11/2), (7/8)⟩, ⟨(11/2), 1⟩⟩ := SqPack.T5.BitTree.window_good SqPack.T5.Run18.same 34 55 windows cp6s0x7f5 _ _ _ (by norm_num) (by norm_num) bp6s0x7f5
+#print axioms gp6s0x7f5
+
+private noncomputable def cp6s0x3fb : SqPack.T5.BitTree.Cert := (.leaf [20,249856,507904,16769152,66912000,8339488,67054464,16729024,8388544,4165952,523788,0] [0,262014,15872,1540224,16752128,2093056,130048,8355840,4190208,16764864,33546112,24446])
+private theorem bp6s0x3fb : SqPack.T5.BitTree.pass hh vv cp6s0x3fb (7/1024) (1/128) ⟨⟨(7/2), (-3/8)⟩, ⟨(7/2), (-1/4)⟩, ⟨(11/2), (7/8)⟩, ⟨(11/2), 1⟩⟩ = true := by decide +kernel
+theorem gp6s0x3fb : Good SqPack.T2.D7Side18.table (7/1024) (1/128) ⟨⟨(7/2), (-3/8)⟩, ⟨(7/2), (-1/4)⟩, ⟨(11/2), (7/8)⟩, ⟨(11/2), 1⟩⟩ := SqPack.T5.BitTree.window_good SqPack.T5.Run18.same 34 55 windows cp6s0x3fb _ _ _ (by norm_num) (by norm_num) bp6s0x3fb
+#print axioms gp6s0x3fb
+
+private noncomputable def cp6s0x3fc : SqPack.T5.BitTree.Cert := (.leaf [1054,249856,507904,16769152,66912000,8372256,67075968,16740288,8388544,4166112,523788,0] [0,262014,15904,2064512,16752128,2093056,130048,8355840,4190208,16764864,33546112,130942])
+private theorem bp6s0x3fc : SqPack.T5.BitTree.pass hh vv cp6s0x3fc (7/1024) (1/128) ⟨⟨(7/2), (-1/4)⟩, ⟨(7/2), 0⟩, ⟨(11/2), (3/4)⟩, ⟨(11/2), (13/16)⟩⟩ = true := by decide +kernel
+theorem gp6s0x3fc : Good SqPack.T2.D7Side18.table (7/1024) (1/128) ⟨⟨(7/2), (-1/4)⟩, ⟨(7/2), 0⟩, ⟨(11/2), (3/4)⟩, ⟨(11/2), (13/16)⟩⟩ := SqPack.T5.BitTree.window_good SqPack.T5.Run18.same 34 55 windows cp6s0x3fc _ _ _ (by norm_num) (by norm_num) bp6s0x3fc
+#print axioms gp6s0x3fc
+
+private noncomputable def cp6s0x3fd : SqPack.T5.BitTree.Cert := (.leaf [28,249856,507904,16769152,66912000,8372256,67054464,16731072,8388544,4165952,523788,0] [0,262014,15872,2064512,16752128,2093056,130048,8355840,4190208,16764864,33546112,130942])
+private theorem bp6s0x3fd : SqPack.T5.BitTree.pass hh vv cp6s0x3fd (7/1024) (1/128) ⟨⟨(7/2), (-1/4)⟩, ⟨(7/2), 0⟩, ⟨(11/2), (13/16)⟩, ⟨(11/2), (7/8)⟩⟩ = true := by decide +kernel
+theorem gp6s0x3fd : Good SqPack.T2.D7Side18.table (7/1024) (1/128) ⟨⟨(7/2), (-1/4)⟩, ⟨(7/2), 0⟩, ⟨(11/2), (13/16)⟩, ⟨(11/2), (7/8)⟩⟩ := SqPack.T5.BitTree.window_good SqPack.T5.Run18.same 34 55 windows cp6s0x3fd _ _ _ (by norm_num) (by norm_num) bp6s0x3fd
+#print axioms gp6s0x3fd
+
+private noncomputable def cp6s0x3fe : SqPack.T5.BitTree.Cert := (.leaf [20,249856,507904,16769152,33357568,8339488,67046272,16729024,8388544,4165952,523788,0] [0,262014,15872,1540224,16752128,2093056,130048,8355840,4190208,16764864,33546112,65406])
+private theorem bp6s0x3fe : SqPack.T5.BitTree.pass hh vv cp6s0x3fe (7/1024) (1/128) ⟨⟨(7/2), (-1/4)⟩, ⟨(7/2), (-1/8)⟩, ⟨(11/2), (7/8)⟩, ⟨(11/2), 1⟩⟩ = true := by decide +kernel
+theorem gp6s0x3fe : Good SqPack.T2.D7Side18.table (7/1024) (1/128) ⟨⟨(7/2), (-1/4)⟩, ⟨(7/2), (-1/8)⟩, ⟨(11/2), (7/8)⟩, ⟨(11/2), 1⟩⟩ := SqPack.T5.BitTree.window_good SqPack.T5.Run18.same 34 55 windows cp6s0x3fe _ _ _ (by norm_num) (by norm_num) bp6s0x3fe
+#print axioms gp6s0x3fe
+
+private noncomputable def cp6s0x7fe : SqPack.T5.BitTree.Cert := (.leaf [30,249856,507904,16769152,66912000,8372256,67054464,16740288,8388544,4166080,523788,0] [0,130942,15904,2064512,16752128,2093056,130048,8355840,4190208,16764864,33546112,130942])
+private theorem bp6s0x7fe : SqPack.T5.BitTree.pass hh vv cp6s0x7fe (7/1024) (1/128) ⟨⟨(7/2), (-1/8)⟩, ⟨(7/2), 0⟩, ⟨(11/2), (7/8)⟩, ⟨(11/2), (15/16)⟩⟩ = true := by decide +kernel
+theorem gp6s0x7fe : Good SqPack.T2.D7Side18.table (7/1024) (1/128) ⟨⟨(7/2), (-1/8)⟩, ⟨(7/2), 0⟩, ⟨(11/2), (7/8)⟩, ⟨(11/2), (15/16)⟩⟩ := SqPack.T5.BitTree.window_good SqPack.T5.Run18.same 34 55 windows cp6s0x7fe _ _ _ (by norm_num) (by norm_num) bp6s0x7fe
+#print axioms gp6s0x7fe
+
+end SqPack.T5.LA.K34_55_0
