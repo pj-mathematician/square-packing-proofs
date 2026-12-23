@@ -1,0 +1,972 @@
+{
+ "changed_facets": [
+  ".lake/build/lib/lean/SqPack/T5/NearJoin.olean",
+  ".lake/build/lib/lean/SqPack/T5/NearJoin.olean.hash",
+  ".lake/build/lib/lean/SqPack/T5/NearJoin.trace"
+ ],
+ "endpoint": {
+  "contract_mode": "build",
+  "module": "SqPack.T5.Close317.Endpoint",
+  "note": "its rebuilt trace and object are in the return only: to be added after the accepted return"
+ },
+ "modules": {
+  "SqPack.ArchiveBridge": {
+   "changed_facets": [],
+   "new_fingerprint": "9d5bef9245b362d6a10ba0bf7753dd66943c8411ad178acfb1a6f7cde597677f",
+   "new_owner": "base0",
+   "old_fingerprint": "9d5bef9245b362d6a10ba0bf7753dd66943c8411ad178acfb1a6f7cde597677f",
+   "old_owner": "base0"
+  },
+  "SqPack.Basic": {
+   "changed_facets": [],
+   "new_fingerprint": "51eccc772d279e5a79b06523c7bc3d1e1d1ee5123660b02867a7361d7e72cdf2",
+   "new_owner": "base0",
+   "old_fingerprint": "51eccc772d279e5a79b06523c7bc3d1e1d1ee5123660b02867a7361d7e72cdf2",
+   "old_owner": "base0"
+  },
+  "SqPack.Cover": {
+   "changed_facets": [],
+   "new_fingerprint": "ea45e7965c86817650a2a1581298ae678423eff833e3341dc1f509fe9c9eb7c2",
+   "new_owner": "base0",
+   "old_fingerprint": "ea45e7965c86817650a2a1581298ae678423eff833e3341dc1f509fe9c9eb7c2",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.ConcaveLayer": {
+   "changed_facets": [],
+   "new_fingerprint": "08a92b87ed836a51ee8e3d0bff621ce12ac18f539aa49fc78575fdea307f218f",
+   "new_owner": "base0",
+   "old_fingerprint": "08a92b87ed836a51ee8e3d0bff621ce12ac18f539aa49fc78575fdea307f218f",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.ConcaveLayerArc": {
+   "changed_facets": [],
+   "new_fingerprint": "fc4d28da3965279a89ec167143c9ff70b819c46a99e9464fbf7b3cac23ea2ce4",
+   "new_owner": "base0",
+   "old_fingerprint": "fc4d28da3965279a89ec167143c9ff70b819c46a99e9464fbf7b3cac23ea2ce4",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.ConcaveLayerBoard": {
+   "changed_facets": [],
+   "new_fingerprint": "f4a65b2d7ef7b2a93bc96c2ab606a743b3c72073d63178cd97257a951150d222",
+   "new_owner": "base0",
+   "old_fingerprint": "f4a65b2d7ef7b2a93bc96c2ab606a743b3c72073d63178cd97257a951150d222",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.ConcaveLayerBox": {
+   "changed_facets": [],
+   "new_fingerprint": "5ea3a14da29e17513eb295a72d62ff948beda8ab5f370ef2eb65c88e1d9e12cc",
+   "new_owner": "base0",
+   "old_fingerprint": "5ea3a14da29e17513eb295a72d62ff948beda8ab5f370ef2eb65c88e1d9e12cc",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.ConcaveLayerMeasure": {
+   "changed_facets": [],
+   "new_fingerprint": "de92818bf3a9ab04d5a78a16c60c50a96bea9ef42d0f6835d8366d20477fd23f",
+   "new_owner": "base0",
+   "old_fingerprint": "de92818bf3a9ab04d5a78a16c60c50a96bea9ef42d0f6835d8366d20477fd23f",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.ConcaveLayerSlab": {
+   "changed_facets": [],
+   "new_fingerprint": "94e26b9ac1368cf04b71939813efb52c6ed04f0c192ced9949ef9251a084d082",
+   "new_owner": "base0",
+   "old_fingerprint": "94e26b9ac1368cf04b71939813efb52c6ed04f0c192ced9949ef9251a084d082",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.ConcaveLayerSlabMoving": {
+   "changed_facets": [],
+   "new_fingerprint": "d2d5276b21bff5a97a9e83f6355e2d41457225aab32035840f14d9b617eaef0f",
+   "new_owner": "base0",
+   "old_fingerprint": "d2d5276b21bff5a97a9e83f6355e2d41457225aab32035840f14d9b617eaef0f",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.ConcaveLayerTurn": {
+   "changed_facets": [],
+   "new_fingerprint": "e5a83f625b6f0e978a3ab1211f550f9efb3ecc25590738a78d550990a3531b7a",
+   "new_owner": "base0",
+   "old_fingerprint": "e5a83f625b6f0e978a3ab1211f550f9efb3ecc25590738a78d550990a3531b7a",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedAcceptedTree": {
+   "changed_facets": [],
+   "new_fingerprint": "c906d25847713153e64e87c2cc4ea312dc54a6340b0a78c652ede2c0e107b41d",
+   "new_owner": "cspine",
+   "old_fingerprint": "c906d25847713153e64e87c2cc4ea312dc54a6340b0a78c652ede2c0e107b41d",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.FundedArcs": {
+   "changed_facets": [],
+   "new_fingerprint": "20f0e70ea3d730f8761be0210e7fea8976697045960a7065c9841222dedaeb60",
+   "new_owner": "base0",
+   "old_fingerprint": "20f0e70ea3d730f8761be0210e7fea8976697045960a7065c9841222dedaeb60",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedArea": {
+   "changed_facets": [],
+   "new_fingerprint": "1ef137dc1a0b437a7fde0d4a54cceeb5f242d1fcb55bc931bb6e7ae527bd7ef6",
+   "new_owner": "base0",
+   "old_fingerprint": "1ef137dc1a0b437a7fde0d4a54cceeb5f242d1fcb55bc931bb6e7ae527bd7ef6",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedAreaRules": {
+   "changed_facets": [],
+   "new_fingerprint": "2f993f872550fe5c2b2a7d08a19f70c78d255a11cfa9b7b17dbd5c8b4695a719",
+   "new_owner": "cwprep",
+   "old_fingerprint": "2f993f872550fe5c2b2a7d08a19f70c78d255a11cfa9b7b17dbd5c8b4695a719",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedAreaVolume": {
+   "changed_facets": [],
+   "new_fingerprint": "00d210dead4fc350fb57d43cd12379d3954005b91cfebb07362429a54611de40",
+   "new_owner": "base0",
+   "old_fingerprint": "00d210dead4fc350fb57d43cd12379d3954005b91cfebb07362429a54611de40",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedCaps": {
+   "changed_facets": [],
+   "new_fingerprint": "e4c856359e35be77365ec58e6be2e5099268ecddeb2ea1bd67baee1430cfb1cb",
+   "new_owner": "cspine",
+   "old_fingerprint": "e4c856359e35be77365ec58e6be2e5099268ecddeb2ea1bd67baee1430cfb1cb",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.FundedCells": {
+   "changed_facets": [],
+   "new_fingerprint": "5ca359d51ec1fa472dee561d116bab39d3a569eb0562dce3aa12612029b3a742",
+   "new_owner": "base0",
+   "old_fingerprint": "5ca359d51ec1fa472dee561d116bab39d3a569eb0562dce3aa12612029b3a742",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedCentral": {
+   "changed_facets": [],
+   "new_fingerprint": "f3d1b4a3a158cbb8cf996171699c13e7e11ae93d980f8c59dda8b0beacea67c8",
+   "new_owner": "cwprep",
+   "old_fingerprint": "f3d1b4a3a158cbb8cf996171699c13e7e11ae93d980f8c59dda8b0beacea67c8",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedData": {
+   "changed_facets": [],
+   "new_fingerprint": "51617ebd425e9b4f5635cf09a4fa655fe7eb5c3c126b556809bfebcd61648ce2",
+   "new_owner": "base0",
+   "old_fingerprint": "51617ebd425e9b4f5635cf09a4fa655fe7eb5c3c126b556809bfebcd61648ce2",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedFaceLink": {
+   "changed_facets": [],
+   "new_fingerprint": "c59780e8e0667346f0dc3de4eb50e7aa2bf32c92a6083045e88906e01a250dd3",
+   "new_owner": "base0",
+   "old_fingerprint": "c59780e8e0667346f0dc3de4eb50e7aa2bf32c92a6083045e88906e01a250dd3",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedFastR17": {
+   "changed_facets": [],
+   "new_fingerprint": "f88f128fa6db5fb1662f4addec2dcc4f750f87b48dc61a3dc08aafbb708a9327",
+   "new_owner": "cwprep",
+   "old_fingerprint": "f88f128fa6db5fb1662f4addec2dcc4f750f87b48dc61a3dc08aafbb708a9327",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedFastSoundR17": {
+   "changed_facets": [],
+   "new_fingerprint": "5d40649ab32414a3b30b54fd5fc24d034420222570eabfb4252561a074882a93",
+   "new_owner": "cwprep",
+   "old_fingerprint": "5d40649ab32414a3b30b54fd5fc24d034420222570eabfb4252561a074882a93",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedFixed": {
+   "changed_facets": [],
+   "new_fingerprint": "acf088a147638a941510c5a37cf76659c9b2e7cc84cc04113415a9e2b78b9280",
+   "new_owner": "base0",
+   "old_fingerprint": "acf088a147638a941510c5a37cf76659c9b2e7cc84cc04113415a9e2b78b9280",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedFlatAxisR17": {
+   "changed_facets": [],
+   "new_fingerprint": "933d7d1d1ec129c51d118ae7e518a30ad146b4705de280d654a207e7dccd937c",
+   "new_owner": "b14base",
+   "old_fingerprint": "933d7d1d1ec129c51d118ae7e518a30ad146b4705de280d654a207e7dccd937c",
+   "old_owner": "b14base"
+  },
+  "SqPack.Draft.FundedFlatR17": {
+   "changed_facets": [],
+   "new_fingerprint": "e65e67a338d1f4913b60eba9e2cd55e31d23ee69c73dc4047159508ecddd6876",
+   "new_owner": "b14base",
+   "old_fingerprint": "e65e67a338d1f4913b60eba9e2cd55e31d23ee69c73dc4047159508ecddd6876",
+   "old_owner": "b14base"
+  },
+  "SqPack.Draft.FundedFlatRecordR17": {
+   "changed_facets": [],
+   "new_fingerprint": "df4f837ee27c766b27a78066fd0a4b59e898f227c27243d6a98a418d8d866386",
+   "new_owner": "b14base",
+   "old_fingerprint": "df4f837ee27c766b27a78066fd0a4b59e898f227c27243d6a98a418d8d866386",
+   "old_owner": "b14base"
+  },
+  "SqPack.Draft.FundedFlatSoundR17": {
+   "changed_facets": [],
+   "new_fingerprint": "832c2dff52503389e06f9c9eeb7cb196ecde0feeff14554d5e81607c1904c729",
+   "new_owner": "b14base",
+   "old_fingerprint": "832c2dff52503389e06f9c9eeb7cb196ecde0feeff14554d5e81607c1904c729",
+   "old_owner": "b14base"
+  },
+  "SqPack.Draft.FundedFold": {
+   "changed_facets": [],
+   "new_fingerprint": "3a7300ec71463b22eabf11ef94ddc2720883eac9af7d2456082f423b2b9e2054",
+   "new_owner": "base0",
+   "old_fingerprint": "3a7300ec71463b22eabf11ef94ddc2720883eac9af7d2456082f423b2b9e2054",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedFoldTarget": {
+   "changed_facets": [],
+   "new_fingerprint": "373a288f30ccdf7f1e662d24a5d486e2d3eed9f80594c2e4fa64520f0b862cc6",
+   "new_owner": "cwprep",
+   "old_fingerprint": "373a288f30ccdf7f1e662d24a5d486e2d3eed9f80594c2e4fa64520f0b862cc6",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedForest": {
+   "changed_facets": [],
+   "new_fingerprint": "d615184215cf0b131dfb7eecdc1364d806cef3ec271f335c22dac559e90838c8",
+   "new_owner": "cwprep",
+   "old_fingerprint": "d615184215cf0b131dfb7eecdc1364d806cef3ec271f335c22dac559e90838c8",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedGrid": {
+   "changed_facets": [],
+   "new_fingerprint": "532bf5a62e567ff6aac0bb69ffa4ed7b17ea5db9b3722267bd070ab996f52361",
+   "new_owner": "base0",
+   "old_fingerprint": "532bf5a62e567ff6aac0bb69ffa4ed7b17ea5db9b3722267bd070ab996f52361",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedIntegerLeaf": {
+   "changed_facets": [],
+   "new_fingerprint": "d8b06e173180c14f04670e23b5e8c0dbde403b44c9b30daf6ca8468f133c9cd0",
+   "new_owner": "base0",
+   "old_fingerprint": "d8b06e173180c14f04670e23b5e8c0dbde403b44c9b30daf6ca8468f133c9cd0",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedLeaf": {
+   "changed_facets": [],
+   "new_fingerprint": "9efb1237b1adb6e821ad60d2b44e46cf441a1807e377326db165f81c1de49529",
+   "new_owner": "base0",
+   "old_fingerprint": "9efb1237b1adb6e821ad60d2b44e46cf441a1807e377326db165f81c1de49529",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedMixedTree": {
+   "changed_facets": [],
+   "new_fingerprint": "3438d4d86e347bc6f25fe5f4aa4f84574ded79d39f3f8eaae6e3ef61c6fe7850",
+   "new_owner": "cwprep",
+   "old_fingerprint": "3438d4d86e347bc6f25fe5f4aa4f84574ded79d39f3f8eaae6e3ef61c6fe7850",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedMoving": {
+   "changed_facets": [],
+   "new_fingerprint": "9bd09d297faf48916a36bc9499785aea5db239ec0afb5b31739d714a18cf8745",
+   "new_owner": "base0",
+   "old_fingerprint": "9bd09d297faf48916a36bc9499785aea5db239ec0afb5b31739d714a18cf8745",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedMovingBox": {
+   "changed_facets": [],
+   "new_fingerprint": "0bd9a3e614ea35854c7dabb4f3a8b993dd902c6e2ba146ba89f2c2c0780954da",
+   "new_owner": "base0",
+   "old_fingerprint": "0bd9a3e614ea35854c7dabb4f3a8b993dd902c6e2ba146ba89f2c2c0780954da",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedMovingForest": {
+   "changed_facets": [],
+   "new_fingerprint": "840e406cfea90e68a0f56504ee82b83d6bf147ebbe8aa4d46e97a4b8ef82f21c",
+   "new_owner": "cwprep",
+   "old_fingerprint": "840e406cfea90e68a0f56504ee82b83d6bf147ebbe8aa4d46e97a4b8ef82f21c",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedMovingLeaf": {
+   "changed_facets": [],
+   "new_fingerprint": "717dde22d5b359b27551fb2b0ef5d8738aed6829a0278f4f3468e3098957a701",
+   "new_owner": "tgeom",
+   "old_fingerprint": "717dde22d5b359b27551fb2b0ef5d8738aed6829a0278f4f3468e3098957a701",
+   "old_owner": "tgeom"
+  },
+  "SqPack.Draft.FundedMovingSlab": {
+   "changed_facets": [],
+   "new_fingerprint": "441133f6ffc90fa80a9fe093c737773070ae676146e1a1dd63c1a5e1fb5e4d45",
+   "new_owner": "base0",
+   "old_fingerprint": "441133f6ffc90fa80a9fe093c737773070ae676146e1a1dd63c1a5e1fb5e4d45",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedPhysicalTree": {
+   "changed_facets": [],
+   "new_fingerprint": "b47749c752a578e0167a92237b2edb69e91d7d2f1b2b0c21b1cba3fde2976a56",
+   "new_owner": "cspine",
+   "old_fingerprint": "b47749c752a578e0167a92237b2edb69e91d7d2f1b2b0c21b1cba3fde2976a56",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.FundedPiecesR16": {
+   "changed_facets": [],
+   "new_fingerprint": "cacb27c2a0fd6923eb912f7c3daf2a814883e52630d424815238845fc50a6554",
+   "new_owner": "cwprep",
+   "old_fingerprint": "cacb27c2a0fd6923eb912f7c3daf2a814883e52630d424815238845fc50a6554",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedPlansR16": {
+   "changed_facets": [],
+   "new_fingerprint": "f658be27f273110f3a260c39a3481293e7d9704f8caf351ddb2e0e2bf82fa0c7",
+   "new_owner": "cwprep",
+   "old_fingerprint": "f658be27f273110f3a260c39a3481293e7d9704f8caf351ddb2e0e2bf82fa0c7",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedPositiveCover": {
+   "changed_facets": [],
+   "new_fingerprint": "d5a4660f4e32776d9a239165b4c9d54797c68bc4d581b182db246d2c24f3fd36",
+   "new_owner": "cwprep",
+   "old_fingerprint": "d5a4660f4e32776d9a239165b4c9d54797c68bc4d581b182db246d2c24f3fd36",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedRibbons": {
+   "changed_facets": [],
+   "new_fingerprint": "b6a756845b7daaaa75d70ca2c5efeb063063aabd05eef3f659f6a89716d1f44f",
+   "new_owner": "cwprep",
+   "old_fingerprint": "b6a756845b7daaaa75d70ca2c5efeb063063aabd05eef3f659f6a89716d1f44f",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedRootsR16": {
+   "changed_facets": [],
+   "new_fingerprint": "7d0141f771fcae0bd6847be3f5102af1fa19f08869c6de87651fbb053732cab5",
+   "new_owner": "cwprep",
+   "old_fingerprint": "7d0141f771fcae0bd6847be3f5102af1fa19f08869c6de87651fbb053732cab5",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedSelection": {
+   "changed_facets": [],
+   "new_fingerprint": "2ccfbc5256c9225ab0fc06cb89d0264b72ea25f1e2b66a3b70e01ea8ecdfc176",
+   "new_owner": "base0",
+   "old_fingerprint": "2ccfbc5256c9225ab0fc06cb89d0264b72ea25f1e2b66a3b70e01ea8ecdfc176",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedSlabCheck": {
+   "changed_facets": [],
+   "new_fingerprint": "4010eeec12fe9d1647a35fe8e80ad6e89403ac4a4071bbda25224994f53a00b1",
+   "new_owner": "cspine",
+   "old_fingerprint": "4010eeec12fe9d1647a35fe8e80ad6e89403ac4a4071bbda25224994f53a00b1",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.FundedSlabWalls": {
+   "changed_facets": [],
+   "new_fingerprint": "515ebcdfda66e1b60649fefc46177c97fdd8bf782f14bf9a080613a7a0ae50fd",
+   "new_owner": "base0",
+   "old_fingerprint": "515ebcdfda66e1b60649fefc46177c97fdd8bf782f14bf9a080613a7a0ae50fd",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedSmallForest": {
+   "changed_facets": [],
+   "new_fingerprint": "d744e4eb2e8dc1e89dd5cde51616ad92076b4575f2ddd30da88c57913fe968c9",
+   "new_owner": "cwprep",
+   "old_fingerprint": "d744e4eb2e8dc1e89dd5cde51616ad92076b4575f2ddd30da88c57913fe968c9",
+   "old_owner": "cwprep"
+  },
+  "SqPack.Draft.FundedStrips": {
+   "changed_facets": [],
+   "new_fingerprint": "6692467fba83c07edcec7060bcb4213876c43848aa8afaf45859ac93719eee03",
+   "new_owner": "base0",
+   "old_fingerprint": "6692467fba83c07edcec7060bcb4213876c43848aa8afaf45859ac93719eee03",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedSym": {
+   "changed_facets": [],
+   "new_fingerprint": "4e29f261d2f58a3586d23b2f26f30c56c0f1f7213c13c43304b1ea0c21f86ad9",
+   "new_owner": "base0",
+   "old_fingerprint": "4e29f261d2f58a3586d23b2f26f30c56c0f1f7213c13c43304b1ea0c21f86ad9",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedSymBase": {
+   "changed_facets": [],
+   "new_fingerprint": "2cd0fbe931c9bd62ab71749d66825e9bfa2b021cb5498d3360c4a196a30f9939",
+   "new_owner": "base0",
+   "old_fingerprint": "2cd0fbe931c9bd62ab71749d66825e9bfa2b021cb5498d3360c4a196a30f9939",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedSymData": {
+   "changed_facets": [],
+   "new_fingerprint": "4a1a4ae2a8cdf3a6517fe642147fa49e04310bd7fc28ecdbd54881d980f43cc4",
+   "new_owner": "base0",
+   "old_fingerprint": "4a1a4ae2a8cdf3a6517fe642147fa49e04310bd7fc28ecdbd54881d980f43cc4",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedTargetR15": {
+   "changed_facets": [],
+   "new_fingerprint": "d0a822ddda1a2e902197dcaa4146cdc2d879345882875d4a322ce5abada2a688",
+   "new_owner": "base0",
+   "old_fingerprint": "d0a822ddda1a2e902197dcaa4146cdc2d879345882875d4a322ce5abada2a688",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.FundedTree": {
+   "changed_facets": [],
+   "new_fingerprint": "2bbd384289643eb8d8f0c7f97d60410aea2cb42756ece09bebe47faeab73d50e",
+   "new_owner": "base0",
+   "old_fingerprint": "2bbd384289643eb8d8f0c7f97d60410aea2cb42756ece09bebe47faeab73d50e",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.R25CornerRepair": {
+   "changed_facets": [],
+   "new_fingerprint": "68ed7710b7423d3e1839c65d4f49663beb7994284d000d719740b204f6e9f041",
+   "new_owner": "cspine",
+   "old_fingerprint": "68ed7710b7423d3e1839c65d4f49663beb7994284d000d719740b204f6e9f041",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.R25FundedSide": {
+   "changed_facets": [],
+   "new_fingerprint": "459cf3300669e10ccbc0deb180c46a023d4fc399d12aca0505a95b73296e29b0",
+   "new_owner": "base0",
+   "old_fingerprint": "459cf3300669e10ccbc0deb180c46a023d4fc399d12aca0505a95b73296e29b0",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.R25WallAxis": {
+   "changed_facets": [],
+   "new_fingerprint": "5252a2cb3e68778ebbae1b90078a7e166daaa39a462ddfb4c601e0ddc3727d64",
+   "new_owner": "cspine",
+   "old_fingerprint": "5252a2cb3e68778ebbae1b90078a7e166daaa39a462ddfb4c601e0ddc3727d64",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.R25WallTail": {
+   "changed_facets": [],
+   "new_fingerprint": "3771addd3530e975ab4aaf6ba4757a7e18771c2e751c08531ee7dd0deaf7c6a4",
+   "new_owner": "cspine",
+   "old_fingerprint": "3771addd3530e975ab4aaf6ba4757a7e18771c2e751c08531ee7dd0deaf7c6a4",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.R26AtomMeasure": {
+   "changed_facets": [],
+   "new_fingerprint": "7cc1570c94414173b6cc246086b623b50f66fc4613fa0c268db3d80eee4569d6",
+   "new_owner": "cspine",
+   "old_fingerprint": "7cc1570c94414173b6cc246086b623b50f66fc4613fa0c268db3d80eee4569d6",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.R26CornerAtoms": {
+   "changed_facets": [],
+   "new_fingerprint": "d23d3890ffd66e5caf533c70609a29aeb77bf519a060fe5c17c3681d5d2d6915",
+   "new_owner": "cspine",
+   "old_fingerprint": "d23d3890ffd66e5caf533c70609a29aeb77bf519a060fe5c17c3681d5d2d6915",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.R26CornerMeasure": {
+   "changed_facets": [],
+   "new_fingerprint": "57c82a6dbb5588b672ac57383b87793a23fbe20f951b40c8a2bd995a27e96795",
+   "new_owner": "cspine",
+   "old_fingerprint": "57c82a6dbb5588b672ac57383b87793a23fbe20f951b40c8a2bd995a27e96795",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.R26Periodic": {
+   "changed_facets": [],
+   "new_fingerprint": "b12de8fddfcef12b6d5e97410b803dcae5aa66c1bf02e47f1b675342c7a59ae7",
+   "new_owner": "cspine",
+   "old_fingerprint": "b12de8fddfcef12b6d5e97410b803dcae5aa66c1bf02e47f1b675342c7a59ae7",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.R26PeriodicChart": {
+   "changed_facets": [],
+   "new_fingerprint": "ebfe3cd1ff6b3de7acf4aa446928c7f4075fe04c805f1c7d26580f7eab0485ba",
+   "new_owner": "cspine",
+   "old_fingerprint": "ebfe3cd1ff6b3de7acf4aa446928c7f4075fe04c805f1c7d26580f7eab0485ba",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.R26Seam13": {
+   "changed_facets": [],
+   "new_fingerprint": "2aefd76c395e8a796570d550e7d4480aad8d5bcff6783f562dc848190bb24660",
+   "new_owner": "base0",
+   "old_fingerprint": "2aefd76c395e8a796570d550e7d4480aad8d5bcff6783f562dc848190bb24660",
+   "old_owner": "base0"
+  },
+  "SqPack.Draft.R26Transport": {
+   "changed_facets": [],
+   "new_fingerprint": "d56c2a334562bffb026d31bedda53f5b416a27ed810d4cab2d3169c98d23fe69",
+   "new_owner": "cspine",
+   "old_fingerprint": "d56c2a334562bffb026d31bedda53f5b416a27ed810d4cab2d3169c98d23fe69",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.R27PhysicalMirror": {
+   "changed_facets": [],
+   "new_fingerprint": "a16adb8377e1de7b6c0b801c15f92c231bb0884f502f2293f6acaf94dbc5055c",
+   "new_owner": "cspine",
+   "old_fingerprint": "a16adb8377e1de7b6c0b801c15f92c231bb0884f502f2293f6acaf94dbc5055c",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.R27TemplateMirrors": {
+   "changed_facets": [],
+   "new_fingerprint": "6a6ddf1a8cdba6f2cc86e96dd5407c8cb5a687c134856fda9235fcb7121292bb",
+   "new_owner": "cspine",
+   "old_fingerprint": "6a6ddf1a8cdba6f2cc86e96dd5407c8cb5a687c134856fda9235fcb7121292bb",
+   "old_owner": "cspine"
+  },
+  "SqPack.Draft.R27TileMirrors": {
+   "changed_facets": [],
+   "new_fingerprint": "349c956e02a9d3242243a86504b80c78c0002e77c8667ddbf7ebeac7b900f1cf",
+   "new_owner": "cspine",
+   "old_fingerprint": "349c956e02a9d3242243a86504b80c78c0002e77c8667ddbf7ebeac7b900f1cf",
+   "old_owner": "cspine"
+  },
+  "SqPack.Interior": {
+   "changed_facets": [],
+   "new_fingerprint": "96ce232823a75ef89533fa0d5f96dbc8d18099a0eb72076e245542bce85ba97f",
+   "new_owner": "base0",
+   "old_fingerprint": "96ce232823a75ef89533fa0d5f96dbc8d18099a0eb72076e245542bce85ba97f",
+   "old_owner": "base0"
+  },
+  "SqPack.MeasureCover": {
+   "changed_facets": [],
+   "new_fingerprint": "cba78890de5503a8a47d00ca4de249deae0112347368612f04dea5abd5ff3162",
+   "new_owner": "base0",
+   "old_fingerprint": "cba78890de5503a8a47d00ca4de249deae0112347368612f04dea5abd5ff3162",
+   "old_owner": "base0"
+  },
+  "SqPack.Small": {
+   "changed_facets": [],
+   "new_fingerprint": "36aa906526f8ee56fd70cac3df0808150c4454f7f7128b670a905b1f6e45dd1c",
+   "new_owner": "base0",
+   "old_fingerprint": "36aa906526f8ee56fd70cac3df0808150c4454f7f7128b670a905b1f6e45dd1c",
+   "old_owner": "base0"
+  },
+  "SqPack.Squares": {
+   "changed_facets": [],
+   "new_fingerprint": "a5c1bbf7a03afd0efbf6d84e6943d7be8a13d0776e365650106a61ddfd90ad5d",
+   "new_owner": "base0",
+   "old_fingerprint": "a5c1bbf7a03afd0efbf6d84e6943d7be8a13d0776e365650106a61ddfd90ad5d",
+   "old_owner": "base0"
+  },
+  "SqPack.T2.BoardFold": {
+   "changed_facets": [],
+   "new_fingerprint": "21ff8205526fa7a477bbc424fd334fab1795d9e5b774413b944fbc2f4ba0b4ab",
+   "new_owner": "t2lib",
+   "old_fingerprint": "21ff8205526fa7a477bbc424fd334fab1795d9e5b774413b944fbc2f4ba0b4ab",
+   "old_owner": "t2lib"
+  },
+  "SqPack.T2.D7Side18.Board": {
+   "changed_facets": [],
+   "new_fingerprint": "070c7fb97f7c6eacea1d5802e0b4c655ed84916f421545161b924f962894f84b",
+   "new_owner": "t5_base18",
+   "old_fingerprint": "070c7fb97f7c6eacea1d5802e0b4c655ed84916f421545161b924f962894f84b",
+   "old_owner": "t5_base18"
+  },
+  "SqPack.T2.D7Side18.Endpoint": {
+   "changed_facets": [],
+   "new_fingerprint": "a74f762a142e033d5fb8aece26044002cf67a9677951a7f9f718d6d52519286d",
+   "new_owner": "t5_base18",
+   "old_fingerprint": "a74f762a142e033d5fb8aece26044002cf67a9677951a7f9f718d6d52519286d",
+   "old_owner": "t5_base18"
+  },
+  "SqPack.T2.D7Side18.Moving": {
+   "changed_facets": [],
+   "new_fingerprint": "57aa73b71c6d1187126b1068ce35e74525cf2063397e5257de8954dc2444e7f1",
+   "new_owner": "t5_base18",
+   "old_fingerprint": "57aa73b71c6d1187126b1068ce35e74525cf2063397e5257de8954dc2444e7f1",
+   "old_owner": "t5_base18"
+  },
+  "SqPack.T2.D7Side18.NearGrid": {
+   "changed_facets": [],
+   "new_fingerprint": "4cb871b3831cfd8ce7fa7779cdb0a08c971655e0eddc00f097a54fb06649226d",
+   "new_owner": "t5_base18",
+   "old_fingerprint": "4cb871b3831cfd8ce7fa7779cdb0a08c971655e0eddc00f097a54fb06649226d",
+   "old_owner": "t5_base18"
+  },
+  "SqPack.T2.FlatPieces": {
+   "changed_facets": [],
+   "new_fingerprint": "0d661b11f256ad6b6a92fff8c2c3342abd4bff77f8abd98ee0d9b069cc83066a",
+   "new_owner": "t2lib",
+   "old_fingerprint": "0d661b11f256ad6b6a92fff8c2c3342abd4bff77f8abd98ee0d9b069cc83066a",
+   "old_owner": "t2lib"
+  },
+  "SqPack.T2.LineBoard": {
+   "changed_facets": [],
+   "new_fingerprint": "542a1d0cb2863fe335025baf12dc99cd518fbf0a7478eefae78b1abd0a171b20",
+   "new_owner": "t2lib",
+   "old_fingerprint": "542a1d0cb2863fe335025baf12dc99cd518fbf0a7478eefae78b1abd0a171b20",
+   "old_owner": "t2lib"
+  },
+  "SqPack.T2.LinePieces": {
+   "changed_facets": [],
+   "new_fingerprint": "3942e4e063d53f37acda3db67ca350c7ef48831c05188d871ec9de7e56422e28",
+   "new_owner": "t2lib",
+   "old_fingerprint": "3942e4e063d53f37acda3db67ca350c7ef48831c05188d871ec9de7e56422e28",
+   "old_owner": "t2lib"
+  },
+  "SqPack.T2.LineTree": {
+   "changed_facets": [],
+   "new_fingerprint": "0cdf10db92c346c1c3ddca427b4659574c5f23d0e8c7520dfafbe88f3c5c8d44",
+   "new_owner": "t2lib",
+   "old_fingerprint": "0cdf10db92c346c1c3ddca427b4659574c5f23d0e8c7520dfafbe88f3c5c8d44",
+   "old_owner": "t2lib"
+  },
+  "SqPack.T2.PositiveLimit": {
+   "changed_facets": [],
+   "new_fingerprint": "4ad032230af21c7e765aa6aa91303274bbc3665171e2c33fc452a6785f81a738",
+   "new_owner": "t2lib",
+   "old_fingerprint": "4ad032230af21c7e765aa6aa91303274bbc3665171e2c33fc452a6785f81a738",
+   "old_owner": "t2lib"
+  },
+  "SqPack.T2.R12Near.RailBound": {
+   "changed_facets": [],
+   "new_fingerprint": "5ce2656d84bdc0e81ef14072a301de41d049dac1ec4a3507ce76f2d1332d8c15",
+   "new_owner": "t5_base18",
+   "old_fingerprint": "5ce2656d84bdc0e81ef14072a301de41d049dac1ec4a3507ce76f2d1332d8c15",
+   "old_owner": "t5_base18"
+  },
+  "SqPack.T2.R12Near.RailCert": {
+   "changed_facets": [],
+   "new_fingerprint": "21983f60f0ea654eef037ec87230dd7d4f534a59fac7e191acf2bddd75bd37f4",
+   "new_owner": "t5_base18",
+   "old_fingerprint": "21983f60f0ea654eef037ec87230dd7d4f534a59fac7e191acf2bddd75bd37f4",
+   "old_owner": "t5_base18"
+  },
+  "SqPack.T2.R12Near.RailLeaf": {
+   "changed_facets": [],
+   "new_fingerprint": "a2acc6db80a69ecc80ef827cdbdbfe71de44fb5880890217f0bbc37ef6061f93",
+   "new_owner": "t5_base18",
+   "old_fingerprint": "a2acc6db80a69ecc80ef827cdbdbfe71de44fb5880890217f0bbc37ef6061f93",
+   "old_owner": "t5_base18"
+  },
+  "SqPack.T2.R12Near.RailRule": {
+   "changed_facets": [],
+   "new_fingerprint": "cdcba78cffc839070b1ffd468c22146e202e9481eae6624ce94e41e483c3e5f6",
+   "new_owner": "t5_base18",
+   "old_fingerprint": "cdcba78cffc839070b1ffd468c22146e202e9481eae6624ce94e41e483c3e5f6",
+   "old_owner": "t5_base18"
+  },
+  "SqPack.T2.R12Near.Rule": {
+   "changed_facets": [],
+   "new_fingerprint": "0f3771b2819633c44397f44838efa1c881b283317ae608d2006fe18fe003f5d4",
+   "new_owner": "t5_base18",
+   "old_fingerprint": "0f3771b2819633c44397f44838efa1c881b283317ae608d2006fe18fe003f5d4",
+   "old_owner": "t5_base18"
+  },
+  "SqPack.T2.WindowSelect": {
+   "changed_facets": [],
+   "new_fingerprint": "f97d5300a5152a180cfc716c2e34c8b388f8ebd1a934224477eb3184cc5f8aa6",
+   "new_owner": "t2lib",
+   "old_fingerprint": "f97d5300a5152a180cfc716c2e34c8b388f8ebd1a934224477eb3184cc5f8aa6",
+   "old_owner": "t2lib"
+  },
+  "SqPack.T5.FarMoving": {
+   "changed_facets": [],
+   "new_fingerprint": "3ccaba12d284b94f7912883aff18cb055bc4599f85e027b7d7fd07ae16af21bd",
+   "new_owner": "t5_review1_layered",
+   "old_fingerprint": "3ccaba12d284b94f7912883aff18cb055bc4599f85e027b7d7fd07ae16af21bd",
+   "old_owner": "t5_review1_layered"
+  },
+  "SqPack.T5.FittedPhase": {
+   "changed_facets": [],
+   "new_fingerprint": "3d907c20f8035d93d324c9fe3ab7a8d6a84861e75d8bc0c18e83509155d4b24c",
+   "new_owner": "t5_review1_layered",
+   "old_fingerprint": "3d907c20f8035d93d324c9fe3ab7a8d6a84861e75d8bc0c18e83509155d4b24c",
+   "old_owner": "t5_review1_layered"
+  },
+  "SqPack.T5.NearJoin": {
+   "changed_facets": [
+    ".lake/build/lib/lean/SqPack/T5/NearJoin.olean",
+    ".lake/build/lib/lean/SqPack/T5/NearJoin.olean.hash",
+    ".lake/build/lib/lean/SqPack/T5/NearJoin.trace"
+   ],
+   "new_fingerprint": "65df78d35ecd146892e93a1024ca22b0070695a17f132623eb64cb65e06fe236",
+   "new_owner": "t5_layer7",
+   "old_fingerprint": "abf39abdfede5afef687094a1ae994f068a76e1140d763e86ffd0138aff0402f",
+   "old_owner": "t5_review1_leafc"
+  },
+  "SqPack.T5.RunData": {
+   "changed_facets": [],
+   "new_fingerprint": "901973a89363ca20dba5c941f3af8f301a492b797a8fb68d98eca99bd9f34ab0",
+   "new_owner": "t5_review1_factor",
+   "old_fingerprint": "901973a89363ca20dba5c941f3af8f301a492b797a8fb68d98eca99bd9f34ab0",
+   "old_owner": "t5_review1_factor"
+  },
+  "SqPack.T5.RunMass": {
+   "changed_facets": [],
+   "new_fingerprint": "97402213944d4ae54b6a57c46ad354cb8af51a6b179b47f83af078ea3b3f8166",
+   "new_owner": "t5_review1_layered",
+   "old_fingerprint": "97402213944d4ae54b6a57c46ad354cb8af51a6b179b47f83af078ea3b3f8166",
+   "old_owner": "t5_review1_layered"
+  },
+  "SqPack.T5.RunPrice": {
+   "changed_facets": [],
+   "new_fingerprint": "aaf798723dea15f373247c36c4c5bfe773104bb29eb911a5f356743d50d7ad11",
+   "new_owner": "t5_review1_layered",
+   "old_fingerprint": "aaf798723dea15f373247c36c4c5bfe773104bb29eb911a5f356743d50d7ad11",
+   "old_owner": "t5_review1_layered"
+  },
+  "SquarePackingArchive.Geometry": {
+   "changed_facets": [],
+   "new_fingerprint": "05927978d789e901dce2e1dbf11c52589a40d52f3ff91da2846ec4faca0bb3e2",
+   "new_owner": "base0",
+   "old_fingerprint": "05927978d789e901dce2e1dbf11c52589a40d52f3ff91da2846ec4faca0bb3e2",
+   "old_owner": "base0"
+  }
+ },
+ "pivot": "SqPack.T5.NearJoin",
+ "pivot_facets": {
+  ".lake/build/lib/lean/SqPack/T5/NearJoin.olean": {
+   "new_bytes": 44968,
+   "new_sha256": "8b673702edf83449890a6fe3b6a9743277d991cd1671925e13ecd00d791840d0",
+   "old_bytes": 44968,
+   "old_sha256": "3edd888df27333ffdf17c168e2cedd3ad08626fa735da095750ed21660c414ec"
+  },
+  ".lake/build/lib/lean/SqPack/T5/NearJoin.olean.hash": {
+   "new_bytes": 16,
+   "new_sha256": "0787f3b1cc4c75ff3b294e48ae2b32c08b1ca652d619abae5d662bf1ed4c352b",
+   "old_bytes": 16,
+   "old_sha256": "9e3c63b86ec378ef3e2f7a78c14a8d0dc537110b3adb7fb1ae062f7cdcfe004a"
+  },
+  ".lake/build/lib/lean/SqPack/T5/NearJoin.trace": {
+   "new_bytes": 7177,
+   "new_sha256": "60f3542da7077834b98e5af54f6726d78a7d22ddc9227c3d427c5b3ffb9cd47b",
+   "old_bytes": 7177,
+   "old_sha256": "4631fb1a3bf3ef18ab54d0ad32097a405739cf862ef7b84e84701978d6943419"
+  }
+ },
+ "pivot_lake_trace": {
+  "new": {
+   "fields_without_the_log": {
+    "depHash": "a5bce3b134fe41f1",
+    "inputs": [
+     [
+      "deps",
+      [
+       [
+        "SqPack/SqPack:extraDep",
+        [
+         [
+          "@SqPack:extraDep",
+          "00000000000006bb"
+         ]
+        ]
+       ],
+       [
+        "imports",
+        [
+         [
+          "SqPack.T2.R12Near.RailCert transitive imports (legacy)",
+          "d0184f7a6d55ee70"
+         ],
+         [
+          "SqPack.T2.R12Near.RailCert:importAllArts",
+          "549eeb699bad1174"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "libs",
+      [
+       [
+        "import dynlibs",
+        "00000000000006bb"
+       ],
+       [
+        "package external libraries",
+        "00000000000006bb"
+       ],
+       [
+        "module dynlibs",
+        "00000000000006bb"
+       ],
+       [
+        "module plugins",
+        "00000000000006bb"
+       ]
+      ]
+     ],
+     [
+      "Lean 4.36.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "bd5dd4b1191d6a49"
+     ],
+     [
+      "/opt/ml/processing/input/job/t5-r1.pipImfeS/lean/SqPack/SqPack/T5/NearJoin.lean",
+      "bb5aa9ceb14d51a7"
+     ],
+     [
+      "options",
+      [
+       [
+        "-DmaxSynthPendingDepth=3",
+        "c78e353d34de85d4"
+       ],
+       [
+        "-Dweak.linter.mathlibStandardSet=true",
+        "8a155799906f2b42"
+       ],
+       [
+        "-DrelaxedAutoImplicit=false",
+        "74a2b5546b55be80"
+       ],
+       [
+        "-Dpp.unicode.fun=true",
+        "9b94070140457fab"
+       ]
+      ]
+     ],
+     [
+      "isModule: false",
+      "feefd2a0d3a1847e"
+     ],
+     [
+      "Module.name: SqPack.T5.NearJoin",
+      "41bec92e482ecd7d"
+     ],
+     [
+      "Package.id?: (some SqPack)",
+      "72823da2bb46b8d5"
+     ],
+     [
+      "Module.leanArgs: #[]",
+      "00000000000006bb"
+     ]
+    ],
+    "outputs": {
+     "c": "3e4321812f5f16dc.c",
+     "i": "7dd4c680dfada226.ilean",
+     "m": false,
+     "o": [
+      "687d7690d9371994.olean"
+     ]
+    },
+    "schemaVersion": "2025-09-10",
+    "synthetic": false
+   },
+   "keys": [
+    "depHash",
+    "inputs",
+    "log",
+    "outputs",
+    "schemaVersion",
+    "synthetic"
+   ],
+   "log_entries": 19
+  },
+  "old": {
+   "fields_without_the_log": {
+    "depHash": "a5bce3b134fe41f1",
+    "inputs": [
+     [
+      "deps",
+      [
+       [
+        "SqPack/SqPack:extraDep",
+        [
+         [
+          "@SqPack:extraDep",
+          "00000000000006bb"
+         ]
+        ]
+       ],
+       [
+        "imports",
+        [
+         [
+          "SqPack.T2.R12Near.RailCert transitive imports (legacy)",
+          "d0184f7a6d55ee70"
+         ],
+         [
+          "SqPack.T2.R12Near.RailCert:importAllArts",
+          "549eeb699bad1174"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      "libs",
+      [
+       [
+        "import dynlibs",
+        "00000000000006bb"
+       ],
+       [
+        "package external libraries",
+        "00000000000006bb"
+       ],
+       [
+        "module dynlibs",
+        "00000000000006bb"
+       ],
+       [
+        "module plugins",
+        "00000000000006bb"
+       ]
+      ]
+     ],
+     [
+      "Lean 4.36.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "bd5dd4b1191d6a49"
+     ],
+     [
+      "/opt/ml/processing/input/job/t5-r1.TxvHwHyq/lean/SqPack/SqPack/T5/NearJoin.lean",
+      "bb5aa9ceb14d51a7"
+     ],
+     [
+      "options",
+      [
+       [
+        "-DmaxSynthPendingDepth=3",
+        "c78e353d34de85d4"
+       ],
+       [
+        "-Dweak.linter.mathlibStandardSet=true",
+        "8a155799906f2b42"
+       ],
+       [
+        "-DrelaxedAutoImplicit=false",
+        "74a2b5546b55be80"
+       ],
+       [
+        "-Dpp.unicode.fun=true",
+        "9b94070140457fab"
+       ]
+      ]
+     ],
+     [
+      "isModule: false",
+      "feefd2a0d3a1847e"
+     ],
+     [
+      "Module.name: SqPack.T5.NearJoin",
+      "41bec92e482ecd7d"
+     ],
+     [
+      "Package.id?: (some SqPack)",
+      "72823da2bb46b8d5"
+     ],
+     [
+      "Module.leanArgs: #[]",
+      "00000000000006bb"
+     ]
+    ],
+    "outputs": {
+     "c": "3e4321812f5f16dc.c",
+     "i": "7dd4c680dfada226.ilean",
+     "m": false,
+     "o": [
+      "d251464c49813417.olean"
+     ]
+    },
+    "schemaVersion": "2025-09-10",
+    "synthetic": false
+   },
+   "keys": [
+    "depHash",
+    "inputs",
+    "log",
+    "outputs",
+    "schemaVersion",
+    "synthetic"
+   ],
+   "log_entries": 19
+  }
+ },
+ "pivot_olean_hash_text": {
+  "new": "687d7690d9371994",
+  "old": "d251464c49813417"
+ },
+ "rebuild": {
+  "contract": "d34f9f9423b5baf9b16cf82965b14145ab4f7a06900fd12c0b9f4197af746513",
+  "label": "t5_rechain317",
+  "manifest": "5839cf22d5b1c79dba1f89d8143ea80d214253417ffd1b4bb99762bdfa105f23",
+  "new_pins": "0e7681fbf8638f4bf8a48ed17d4d50ffbf4697f61d575700499ad13fc7d8dc2c",
+  "old_pins": "84abb35d280f858e0ad4dffac01c9589bec0dc055d2a4f553e08f067cc991626"
+ },
+ "scope": "Map of the 97 shared parents and of the pivot of the 317 rebuild, from the SIGNED folder of t5_rechain317 only. No return of the rebuild is read; the rebuilt endpoint's trace is NOT in this file. Not a release receipt.",
+ "shared_facets": 679,
+ "shared_modules": 97
+}

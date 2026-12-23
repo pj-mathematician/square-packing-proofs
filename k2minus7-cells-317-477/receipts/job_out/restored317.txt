@@ -1,0 +1,2 @@
+ASTRA RESTORED ENDPOINT INPUTS {"SqPack.T5.Close317.Far":["9e6809d933520082","b126cbb0273574d0"],"SqPack.T5.Close317.Near":["3862ddc5cc1fcdaf","41d0884af73ce029"],"SqPack.T5.NearCutR3.Bridge":["3ce28c4a98a11744","ecef785603d1056f"]}
+ASTRA RESTORED FIELD PASS 115384 source/object/trace triples, 381264 project edges, 762528 fields; 120184 fresh-to-parent and 253314 fresh-to-fresh fields

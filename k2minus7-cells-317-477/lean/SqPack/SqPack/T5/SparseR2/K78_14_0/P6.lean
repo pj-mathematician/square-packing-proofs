@@ -1,0 +1,23 @@
+import SqPack.T5.SparseR2.K78_14_0.Board
+import SqPack.T5.NearJoin
+import SqPack.T5.FittedPhase
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.R12Near SqPack.T2.D7Side18.Moving
+open SqPack.T5.RunMass SqPack.T5.RunPrice
+namespace SqPack.T5.SparseR2.K78_14_0
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option linter.style.longLine false
+private noncomputable def s0p6_rootH : List (List ℕ) := [[],[2,0,0,0,0,0,0,0,2,1,6],[],[],[15],[15],[8,3,4,0],[6,0,4,3],[11,2,7],[7,1,0,1,3],[6,0,0,1,1],[]]
+private noncomputable def s0p6_rootV : List (List ℕ) := [[],[13],[7,2,3,1],[10,2,0,4],[11,1,2],[11,3],[9],[2,1,0,0,0,0,0,0,0,0,0,1,0,0],[8],[11,3],[9,4],[]]
+private theorem s0p6_rootBill : paidFast 0 (1/128) ⟨⟨(79/10), (-1/1)⟩, ⟨(79/10), 0⟩, ⟨(7/5), 0⟩, ⟨(7/5), 1⟩⟩ (rational (select s0p6_rootH hh)) (rational (select s0p6_rootV vv)) = true := by decide +kernel
+private theorem s0p6_rootGood : Good SqPack.T2.D7Side18.table 0 (1/128) ⟨⟨(79/10), (-1/1)⟩, ⟨(79/10), 0⟩, ⟨(7/5), 0⟩, ⟨(7/5), 1⟩⟩ := by
+  apply paid_window SqPack.T5.Run18.same 78 14 s0p6_rootH s0p6_rootV _ (by norm_num) (by norm_num)
+  rw [windows.1, windows.2]
+  exact s0p6_rootBill
+private theorem s0p6_root : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 78 14 .right .left 0 (1/128) := by
+  apply SqPack.T5.FittedPhase.of_good (wall := (16255/16384)) (by norm_num) (by norm_num [inset])
+  convert s0p6_rootGood using 1 <;> norm_num [SqPack.T5.FittedPhase.panel,SqPack.T5.FittedPhase.edges]
+theorem p6 : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 78 14 .right .left 0 (1/128) := s0p6_root
+#print axioms p6
+end SqPack.T5.SparseR2.K78_14_0

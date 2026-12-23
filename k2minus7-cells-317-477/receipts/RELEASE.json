@@ -1,0 +1,50 @@
+{
+ "rehearsal": false,
+ "theorems": [
+  "'SqPack.T5.Close317.Endpoint.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'SqPack.isOptimal_317' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'SqPack.T5.Cell22.Review39.Endpoint.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "'SqPack.isOptimal_477' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ ],
+ "statements": [
+  "theorem SqPack.isOptimal_317 : IsOptimal 317 18",
+  "theorem SqPack.isOptimal_477 : IsOptimal 477 22"
+ ],
+ "service": "SFM3-20261221-231946-518-0 Completed 2026-12-22T02:00:26Z",
+ "input_list": "81989f603cd5d48e91a9c088305e1721eeef506cb427fc5f88461d5e8206fa59",
+ "returned_seal": "e01bd6969ce8e6b5dd4a0675fd0194d4ea6350a833664548809530aec8cd49eb",
+ "stock_transcript": "d92b3b9edb814e9fab33e9c32920abfd9dbd184dcd1de790cf940bdfdafe90f2",
+ "build_line": "Build completed successfully (539362 jobs).",
+ "half317": {
+  "label": "t5_release121",
+  "input_list": "22cc431445c4c76552401b8d7c4956dac9681d63e7afff23f794baa3ee981817",
+  "rebuild": "t5_rechain317",
+  "rebuild_service": "SFM3-20261219-141034-131-0",
+  "rebuild_input_list": "5839cf22d5b1c79dba1f89d8143ea80d214253417ffd1b4bb99762bdfa105f23",
+  "rebuild_return_seal": "cef342c6dc8d29ed5fafb96978c45697df677095d8c2b4d1a8156017ec800a71",
+  "origin_catalog": "357c7e9be1a3834109dcfbe3817e3b80a986784417973a7d492b476774508ea8"
+ },
+ "half477": {
+  "label": "t5_final477",
+  "input_list": "902ca5efaca01a94d92087a7679d08ca6542fa82605b7cb42e40fdab2455e7b0",
+  "join_return_seal": "269eae286fbaec4fc94d9dc86a3cf47605c7f7969dde093ec4a0245799c8c45d",
+  "fresh_archive": "3d0be85ada4f1c03f874f61368307213d6d3ef9c2aaff7c50b5f4cbcec046468"
+ },
+ "released_sources": 260557,
+ "sources_by_class": {
+  "release": 3,
+  "shared": 97,
+  "317": 115287,
+  "477": 145170
+ },
+ "local_import_edges": 2050009,
+ "source_allowlist": "97e948be09be23e73ecaaece8440c9fcd2b693292b2719d45c64799dfb7f5776",
+ "map_limit": 262144,
+ "lean_threads": 96,
+ "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+ "credits": {
+  "317": "Lean formalization; s(317) = 18 was reported earlier by J. de Winter, jlevy/squares#1325",
+  "477": "Lean proof of this cell; also covered by the computer-assisted family of jlevy/squares#1331 and reported by J. de Winter, jlevy/squares#1330"
+ },
+ "kind": "component-built: the modules below the head were compiled by earlier jobs and installed; this job built the head, the audit module and the root and ran the stock check; not a cold build from source"
+}

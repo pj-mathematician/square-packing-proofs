@@ -1,0 +1,15 @@
+import SqPack.T2.R12Near.RailCert
+import SqPack.T2.D7Side18.Board
+open SqPack.Funded SqPack.Funded.Sliding
+open SqPack.T2.D7Side18.Moving SqPack.T2.R12Near
+namespace SqPack.T5.Refit18
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+set_option Elab.async false
+set_option linter.style.longLine false
+
+private noncomputable def cert : CertF := .line [[], [], [5], [4, 0, 1, 0, 1], [3, 1, 1, 0], [1, 0, 0, 1, 0, 2, 0], [1, 0, 0, 0, 0, 0, 3], [1, 0, 0, 0], [1, 0, 0, 0, 0, 0, 0, 1, 0], [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2]] [[], [9, 0, 0], [3, 0, 0, 0, 0, 0, 0, 0], [3, 0, 0, 0, 0, 0, 0, 0], [3, 0, 0, 0, 0, 0, 0, 0, 0], [4, 0, 0, 0, 0, 0, 0, 0], [5, 1, 0, 0], [4, 2, 0, 0], [2, 0, 0, 0, 0, 0, 0, 0, 0, 0], [4, 3, 0], [4, 0, 1, 0, 0], [4, 0, 0]]
+private theorem check : certPassF SqPack.T2.D7Side18.table 10 72 72 10 cert 0 (1/256) ⟨⟨(39/5), 0⟩, ⟨(39/5), (1/2)⟩, ⟨(17/10), (-1/1)⟩, ⟨(17/10), 0⟩⟩ = true := by decide +kernel
+theorem C78_16_0_2_ra : Good SqPack.T2.D7Side18.table 0 (1/256) ⟨⟨(39/5), 0⟩, ⟨(39/5), (1/2)⟩, ⟨(17/10), (-1/1)⟩, ⟨(17/10), 0⟩⟩ := certF_good SqPack.T2.D7Side18.table 10 72 72 10 cert 0 (1/256) ⟨⟨(39/5), 0⟩, ⟨(39/5), (1/2)⟩, ⟨(17/10), (-1/1)⟩, ⟨(17/10), 0⟩⟩ (by norm_num) (by norm_num) check
+#print axioms C78_16_0_2_ra
+end SqPack.T5.Refit18

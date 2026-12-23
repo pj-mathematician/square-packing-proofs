@@ -1,0 +1,14 @@
+release kit rc=0
+mounted origins rc=0
+source scan rc=0
+installed facets rc=0
+restored fields 317 rc=0
+endpoint records rc=0
+endpoints up to date rc=0
+build rc=0
+stock check rc=0
+stock reading rc=0
+canonical parent rc=0
+output gate rc=0
+root module rc=0
+joint build tree and archive rc=0

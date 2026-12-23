@@ -1,0 +1,48 @@
+{
+ "cells": [
+  [
+   317,
+   18
+  ],
+  [
+   477,
+   22
+  ]
+ ],
+ "half317": {
+  "acceptance_sha256": "d508b92d7b2094d6a3b98d5255f518aedf100d8a00b1a36b4574daea6c594675",
+  "origin_catalog": "357c7e9be1a3834109dcfbe3817e3b80a986784417973a7d492b476774508ea8",
+  "rebuild": "SFM3-20261219-141034-131-0",
+  "rebuild_input_list": "5839cf22d5b1c79dba1f89d8143ea80d214253417ffd1b4bb99762bdfa105f23",
+  "rebuild_return_seal": "cef342c6dc8d29ed5fafb96978c45697df677095d8c2b4d1a8156017ec800a71",
+  "release_input_list": "22cc431445c4c76552401b8d7c4956dac9681d63e7afff23f794baa3ee981817"
+ },
+ "half477": {
+  "acceptance_sha256": "1e206cb56523eecd0e2441c5f9786e2e76e909bc091c38b0fefd015ba1dc4f54",
+  "fresh_archive": "3d0be85ada4f1c03f874f61368307213d6d3ef9c2aaff7c50b5f4cbcec046468",
+  "join_input_list": "902ca5efaca01a94d92087a7679d08ca6542fa82605b7cb42e40fdab2455e7b0",
+  "join_return_seal": "269eae286fbaec4fc94d9dc86a3cf47605c7f7969dde093ec4a0245799c8c45d",
+  "tables": {
+   "FRESH.json": "5f72652a1690ed13e22570b6155cfb66b0ec5c6554eaab26064fd8cde39ae766",
+   "MEMBERS.json.gz": "54d8860a810c3060851cac8e07347c0365fa9164b753f08c55f10aee30ffb54d",
+   "MODULES.json": "bbaac53d2679ae78b1ae48aa051d3a4ba4a03a7a3ab35e944987b7b0922e9dd0",
+   "PARENT_FACETS.json": "bc6d6d97eb5fc7fa1618759ec029590ff26c524746b503d867302347cb87e358",
+   "PARENT_SOURCES.json": "04c02aaa61dc8f5e6a04961ea9a993d9344808b3447c093f3400f2afd6076e7f",
+   "fresh.tgz": "3d0be85ada4f1c03f874f61368307213d6d3ef9c2aaff7c50b5f4cbcec046468"
+  }
+ },
+ "input_list": "81989f603cd5d48e91a9c088305e1721eeef506cb427fc5f88461d5e8206fa59",
+ "kind": "Derived public digest map, not the signed originals",
+ "private_source_sha256": {
+  "JOINS.json": "dc5f15ea0d75ed9ca6b3914a50a45584c64e4d8862d2a75ca8b639977347a86a",
+  "contract/ACCEPTED.json": "1e206cb56523eecd0e2441c5f9786e2e76e909bc091c38b0fefd015ba1dc4f54",
+  "half317/RELEASE.json": "1e3ba011fec30bdd1f3a90f2cd1dbb480ab19f23a82017c259d6641dfac3c2f9",
+  "half317/release/RECHAIN_ACCEPT.json": "d508b92d7b2094d6a3b98d5255f518aedf100d8a00b1a36b4574daea6c594675"
+ },
+ "returned_copy_of": {
+  "joint_plan.json": "JOINS.json",
+  "rechain_accept.json": "half317/release/RECHAIN_ACCEPT.json",
+  "release_plan.json": "half317/RELEASE.json"
+ },
+ "schema": 1
+}

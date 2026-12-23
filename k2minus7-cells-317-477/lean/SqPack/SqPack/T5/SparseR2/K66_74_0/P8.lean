@@ -1,0 +1,106 @@
+import SqPack.T5.SparseR2.K66_74_0.Board
+import SqPack.T5.NearJoin
+import SqPack.T5.FittedPhase
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.R12Near SqPack.T2.D7Side18.Moving
+open SqPack.T5.RunMass SqPack.T5.RunPrice
+namespace SqPack.T5.SparseR2.K66_74_0
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option linter.style.longLine false
+private noncomputable def s0p8_txyH : List (List ℕ) := [[],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[8,2,0,0,1],[6,2,1,0,0,0,0,0,0,0],[4,0,0,0,0,1,1,0,0,0,0,0,0,0,0],[5,0,0,0,2,0,0,0,0,0,0,0,0,1],[3,0,0,0,0,0,1,0,0,0,1,1,0,0],[6,0,0,0,0,0,0,0,0,0,0,0,1],[5,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0,1],[10,1,0,0,2,0],[2,1,0,0,0,11]]
+private noncomputable def s0p8_txyV : List (List ℕ) := [[],[7,0,0,4,0,0,0,0,0,0,0],[7,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0],[5,0,0,0,8,0,0,0,0,1,0,0],[3,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,5,0,0,0,0,0,0,1,0],[5,0,0,0,0,0,5,0,1,0,0,2,0],[4,0,0,0,0,0,0,0,1,0,2,1,0,0,0,0,1,0,0],[10,0,1,4,0,0,1,1,0],[2,0,0,0,0,0,4,0,0,0,0,1,0,0],[12,1,0,0,0],[6,0]]
+private theorem s0p8_txyBill : paidFast 0 (1/256) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), (-1/2)⟩⟩ (rational (select s0p8_txyH hh)) (rational (select s0p8_txyV vv)) = true := by decide +kernel
+private theorem s0p8_txyGood : Good SqPack.T2.D7Side18.table 0 (1/256) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), (-1/2)⟩⟩ := by
+  apply paid_window SqPack.T5.Run18.same 66 74 s0p8_txyH s0p8_txyV _ (by norm_num) (by norm_num)
+  rw [windows.1, windows.2]
+  exact s0p8_txyBill
+private noncomputable def s0p8_txYH : List (List ℕ) := [[],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[8,2,0,0,1],[6,2,1,0,0,0,0,0,0,0],[4,0,0,0,0,1,1,0,0,0,0,0,0,0,0],[5,0,0,0,2,0,0,0,0,0,0,0,0,1],[4,0,0,0,0,1,0,0,0,1,1,0,0],[6,0,0,1,0,0,0,0,0,0,0,1],[5,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0,1],[10,1,0,0,2,0],[2,0,0,0,0,0,0,0,0,1,5,0]]
+private noncomputable def s0p8_txYV : List (List ℕ) := [[],[7,0,0,4,0,0,0,0,0,0,0],[7,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0],[5,0,1,8,0,0,0,0,1,0,0],[3,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,5,0,0,0,0,0,0,1],[5,0,0,0,0,0,5,0,1,0,0,2,0],[4,0,0,0,0,0,0,0,1,0,2,1,0,0,0,0,1,0,0],[10,0,1,4,0,0,1,1,0],[2,0,0,0,0,0,4,0,0,0,0,1,0,0],[12,1,0,0],[6,0]]
+private theorem s0p8_txYBill : paidFast 0 (1/256) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/2)⟩, ⟨(15/2), 0⟩⟩ (rational (select s0p8_txYH hh)) (rational (select s0p8_txYV vv)) = true := by decide +kernel
+private theorem s0p8_txYGood : Good SqPack.T2.D7Side18.table 0 (1/256) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/2)⟩, ⟨(15/2), 0⟩⟩ := by
+  apply paid_window SqPack.T5.Run18.same 66 74 s0p8_txYH s0p8_txYV _ (by norm_num) (by norm_num)
+  rw [windows.1, windows.2]
+  exact s0p8_txYBill
+private theorem s0p8_txGood : Good SqPack.T2.D7Side18.table 0 (1/256) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩) s0p8_txyGood s0p8_txYGood
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩)
+          · convert s0p8_txyGood using 1 <;> norm_num [Rail.mid]
+          · convert s0p8_txYGood using 1 <;> norm_num [Rail.mid]
+private noncomputable def s0p8_tXyH : List (List ℕ) := [[],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[8,2,0,0,1],[6,2,1,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],[5,0,0,0,2,0,0,0,0,0,0,0,0,1],[3,0,0,0,0,0,1,0,0,0,1,0,0,0,0],[6,0,0,0,0,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0],[10,1,0,0,0,1,0],[2,1,0,0,0,11]]
+private noncomputable def s0p8_tXyV : List (List ℕ) := [[],[7,0,0,4,0,1,0,0,1],[7,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0],[5,0,0,0,8,0,0,0,0,0,0,0,0,0],[3,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,5,0,1,0,0,2,0],[4,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,0,0,0,0],[9,0,0,0,0,4,0,0,0,0,1,0],[2,0,0,0,0,0,4,0,0,0,0,1,0,0],[12,1,0,0,0,0],[6,0,1,3,0,1]]
+private theorem s0p8_tXyBill : paidFast 0 (1/256) ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), (-1/2)⟩⟩ (rational (select s0p8_tXyH hh)) (rational (select s0p8_tXyV vv)) = true := by decide +kernel
+private theorem s0p8_tXyGood : Good SqPack.T2.D7Side18.table 0 (1/256) ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), (-1/2)⟩⟩ := by
+  apply paid_window SqPack.T5.Run18.same 66 74 s0p8_tXyH s0p8_tXyV _ (by norm_num) (by norm_num)
+  rw [windows.1, windows.2]
+  exact s0p8_tXyBill
+private noncomputable def s0p8_tXYH : List (List ℕ) := [[],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[8,2,0,0,1],[6,2,1,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],[5,0,0,0,2,0,0,0,0,0,0,0,0,1],[3,0,0,0,0,0,1,0,0,0,1,1,0,0],[6,0,0,0,0,0,0,0,0,0,0,0,1],[5,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0,1],[10,1,0,0,2,0],[2,0,0,0,0,0,0,0,0,1,4,0,0]]
+private noncomputable def s0p8_tXYV : List (List ℕ) := [[],[7,0,0,4,0,1,0,0,1],[7,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0],[5,0,0,0,8,0,0,0,0,1,0,0],[3,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,5,0,1,0,0,2,0],[4,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,0,0,0,0],[10,0,1,4,0,0,0,0,1,0],[2,0,0,0,0,0,4,0,0,0,0,1,0,0],[12,1,0,0,0],[6,0,1,3,2]]
+private theorem s0p8_tXYBill : paidFast 0 (1/256) ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/2)⟩, ⟨(15/2), 0⟩⟩ (rational (select s0p8_tXYH hh)) (rational (select s0p8_tXYV vv)) = true := by decide +kernel
+private theorem s0p8_tXYGood : Good SqPack.T2.D7Side18.table 0 (1/256) ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/2)⟩, ⟨(15/2), 0⟩⟩ := by
+  apply paid_window SqPack.T5.Run18.same 66 74 s0p8_tXYH s0p8_tXYV _ (by norm_num) (by norm_num)
+  rw [windows.1, windows.2]
+  exact s0p8_tXYBill
+private theorem s0p8_tXGood : Good SqPack.T2.D7Side18.table 0 (1/256) ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩) s0p8_tXyGood s0p8_tXYGood
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩)
+          · convert s0p8_tXyGood using 1 <;> norm_num [Rail.mid]
+          · convert s0p8_tXYGood using 1 <;> norm_num [Rail.mid]
+private theorem s0p8_tGood : Good SqPack.T2.D7Side18.table 0 (1/256) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩) s0p8_txGood s0p8_tXGood
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩)
+          · convert s0p8_txGood using 1 <;> norm_num [Rail.mid]
+          · convert s0p8_tXGood using 1 <;> norm_num [Rail.mid]
+private theorem s0p8_t : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 66 74 .right .right 0 (1/256) := by
+  apply SqPack.T5.FittedPhase.of_good (wall := (65279/65536)) (by norm_num) (by norm_num [inset])
+  convert s0p8_tGood using 1 <;> norm_num [SqPack.T5.FittedPhase.panel,SqPack.T5.FittedPhase.edges]
+private noncomputable def s0p8_TxyH : List (List ℕ) := [[],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[8,2,0,0,1],[6,2,1,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],[5,0,0,0,2,0,0,0,0,0,0,0,0,1],[3,0,0,0,0,0,1,0,0,0,1,1,0,0],[6,0,0,0,0,0,0,0,0,0,0,0,1],[5,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0,1],[10,1,0,0,2,0],[2,1,0,0,0,11]]
+private noncomputable def s0p8_TxyV : List (List ℕ) := [[],[7,0,0,4,0,0,0,0,0,0,0],[7,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0],[5,0,0,0,8,0,0,0,0,1,0,0],[3,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,5,0,1,0,0,2,0],[4,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,0,0,0,0],[10,0,1,4,0,0,0,0,1,0],[2,0,0,0,0,0,4,0,0,0,0,1,0,0],[12,1,0,0,0],[6,0]]
+private theorem s0p8_TxyBill : paidFast (1/256) (1/128) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), (-1/2)⟩⟩ (rational (select s0p8_TxyH hh)) (rational (select s0p8_TxyV vv)) = true := by decide +kernel
+private theorem s0p8_TxyGood : Good SqPack.T2.D7Side18.table (1/256) (1/128) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), (-1/2)⟩⟩ := by
+  apply paid_window SqPack.T5.Run18.same 66 74 s0p8_TxyH s0p8_TxyV _ (by norm_num) (by norm_num)
+  rw [windows.1, windows.2]
+  exact s0p8_TxyBill
+private noncomputable def s0p8_TxYH : List (List ℕ) := [[],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[8,2,0,0,1],[6,2,1,0,0,0,0,0,0,0],[4,0,0,0,0,1,1,0,0,0,0,0,0,0,0],[5,0,0,0,2,0,0,0,0,0,0,0,0,1],[4,0,0,0,0,1,0,0,0,1,1,0,0],[6,0,0,0,0,0,0,0,0,0,0,0,1],[5,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0,1],[10,1,0,0,2,0],[2,0,0,0,0,0,0,0,0,1,4,0,0]]
+private noncomputable def s0p8_TxYV : List (List ℕ) := [[],[7,0,0,4,0,0,0,0,0,0,0],[7,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0],[5,0,1,8,0,0,0,0,1,0,0],[3,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,5,0,0,0,0,0,0,1],[5,0,0,0,0,0,5,0,1,0,0,2,0],[4,0,0,0,0,0,0,0,1,0,2,1,0,0,0,0,1,0,0],[10,0,1,4,0,0,1,1,0],[2,0,0,0,0,0,4,0,0,0,0,1,0,0],[12,1,0,0,0],[6,0]]
+private theorem s0p8_TxYBill : paidFast (1/256) (1/128) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/2)⟩, ⟨(15/2), 0⟩⟩ (rational (select s0p8_TxYH hh)) (rational (select s0p8_TxYV vv)) = true := by decide +kernel
+private theorem s0p8_TxYGood : Good SqPack.T2.D7Side18.table (1/256) (1/128) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/2)⟩, ⟨(15/2), 0⟩⟩ := by
+  apply paid_window SqPack.T5.Run18.same 66 74 s0p8_TxYH s0p8_TxYV _ (by norm_num) (by norm_num)
+  rw [windows.1, windows.2]
+  exact s0p8_TxYBill
+private theorem s0p8_TxGood : Good SqPack.T2.D7Side18.table (1/256) (1/128) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩) s0p8_TxyGood s0p8_TxYGood
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), (-1/2)⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩)
+          · convert s0p8_TxyGood using 1 <;> norm_num [Rail.mid]
+          · convert s0p8_TxYGood using 1 <;> norm_num [Rail.mid]
+private noncomputable def s0p8_TXyH : List (List ℕ) := [[],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[8,2,0,0,0,0],[6,2,1,0,0,0,0,0,0,0,3],[4,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],[3,0,0,0,0,0,1,0,0,0,1,0,0,0,0],[6,0,0,0,0,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0],[10,0,0,0,0,0,1,0],[2,1,0,0,0,11]]
+private noncomputable def s0p8_TXyV : List (List ℕ) := [[],[7,0,0,4,0,1,0,0,1],[7,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0],[5,0,0,0,8,0,0,0,0,0,0,0,0,0],[3,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,5,0,1,0,0,0,1,0],[4,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,0,0,0,0],[9,0,0,0,0,4,0,0,0,0,0,0,0,0],[2,0,0,0,0,0,4,0,0,0,0,1,0,0],[12,1,0,0,0,0],[6,0,1,3,0,0,0]]
+private theorem s0p8_TXyBill : paidFast (1/256) (1/128) ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), (-1/2)⟩⟩ (rational (select s0p8_TXyH hh)) (rational (select s0p8_TXyV vv)) = true := by decide +kernel
+private theorem s0p8_TXyGood : Good SqPack.T2.D7Side18.table (1/256) (1/128) ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), (-1/2)⟩⟩ := by
+  apply paid_window SqPack.T5.Run18.same 66 74 s0p8_TXyH s0p8_TXyV _ (by norm_num) (by norm_num)
+  rw [windows.1, windows.2]
+  exact s0p8_TXyBill
+private noncomputable def s0p8_TXYH : List (List ℕ) := [[],[2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[8,2,0,0,1],[6,2,1,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],[5,0,0,0,2,0,0,0,0,0,0,0,0,1],[3,0,0,0,0,0,1,0,0,0,1,1,0,0],[6,0,0,0,0,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0],[6,0,0,0,0,0,2,0,0,0,0,0,0,0,0,1],[10,1,0,0,0,1,0],[2,0,0,0,0,0,0,0,0,1,4,0,0]]
+private noncomputable def s0p8_TXYV : List (List ℕ) := [[],[7,0,0,4,0,1,0,0,1],[7,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0],[5,0,0,0,8,0,0,0,0,0,0,0,0],[3,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,5,0,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,5,0,1,0,0,2,0],[4,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,0,0,0,0],[9,0,0,0,0,4,0,0,0,0,1,0],[2,0,0,0,0,0,4,0,0,0,0,1,0,0],[12,1,0,0,0],[6,0,1,3,2]]
+private theorem s0p8_TXYBill : paidFast (1/256) (1/128) ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/2)⟩, ⟨(15/2), 0⟩⟩ (rational (select s0p8_TXYH hh)) (rational (select s0p8_TXYV vv)) = true := by decide +kernel
+private theorem s0p8_TXYGood : Good SqPack.T2.D7Side18.table (1/256) (1/128) ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/2)⟩, ⟨(15/2), 0⟩⟩ := by
+  apply paid_window SqPack.T5.Run18.same 66 74 s0p8_TXYH s0p8_TXYV _ (by norm_num) (by norm_num)
+  rw [windows.1, windows.2]
+  exact s0p8_TXYBill
+private theorem s0p8_TXGood : Good SqPack.T2.D7Side18.table (1/256) (1/128) ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩) s0p8_TXyGood s0p8_TXYGood
+        | apply SqPack.T5.NearJoin.good_bisectY (panel := ⟨⟨(67/10), (-1/2)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩)
+          · convert s0p8_TXyGood using 1 <;> norm_num [Rail.mid]
+          · convert s0p8_TXYGood using 1 <;> norm_num [Rail.mid]
+private theorem s0p8_TGood : Good SqPack.T2.D7Side18.table (1/256) (1/128) ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩ := by
+  first | exact SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩) s0p8_TxGood s0p8_TXGood
+        | apply SqPack.T5.NearJoin.good_bisectX (panel := ⟨⟨(67/10), (-1/1)⟩, ⟨(67/10), 0⟩, ⟨(15/2), (-1/1)⟩, ⟨(15/2), 0⟩⟩)
+          · convert s0p8_TxGood using 1 <;> norm_num [Rail.mid]
+          · convert s0p8_TXGood using 1 <;> norm_num [Rail.mid]
+private theorem s0p8_T : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 66 74 .right .right (1/256) (1/128) := by
+  apply SqPack.T5.FittedPhase.of_good (wall := (16255/16384)) (by norm_num) (by norm_num [inset])
+  convert s0p8_TGood using 1 <;> norm_num [SqPack.T5.FittedPhase.panel,SqPack.T5.FittedPhase.edges]
+private theorem s0p8_root : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 66 74 .right .right 0 (1/128) := SqPack.T5.FittedPhase.time s0p8_t s0p8_T
+theorem p8 : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 66 74 .right .right 0 (1/128) := s0p8_root
+#print axioms p8
+end SqPack.T5.SparseR2.K66_74_0
