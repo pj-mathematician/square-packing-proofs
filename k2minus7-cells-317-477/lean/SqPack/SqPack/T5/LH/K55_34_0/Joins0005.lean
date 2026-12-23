@@ -1,0 +1,19 @@
+import SqPack.T5.LH.K55_34_0.Board
+import SqPack.T5.FittedPhase
+import SqPack.T5.LH.K55_34_0.Joins0004
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.R12Near SqPack.T2.D7Side18.Moving
+open SqPack.T5.RunMass SqPack.T5.RunPrice
+namespace SqPack.T5.LH.K55_34_0
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option linter.style.longLine false
+theorem fp8s0x1 : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 55 34 .right .right 0 (1/128) := by
+  apply SqPack.T5.FittedPhase.of_good (wall := (16255/16384)) (by norm_num) (by norm_num [inset])
+  convert gp8s0x1 using 1 <;> norm_num [SqPack.T5.FittedPhase.panel,SqPack.T5.FittedPhase.edges]
+#print axioms fp8s0x1
+
+theorem phase8 : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 55 34 .right .right 0 (1/128) := fp8s0x1
+#print axioms phase8
+
+end SqPack.T5.LH.K55_34_0
