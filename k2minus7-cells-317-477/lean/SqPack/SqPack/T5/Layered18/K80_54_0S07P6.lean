@@ -1,0 +1,17 @@
+import SqPack.T5.Layered18.K80_54_0Board
+import SqPack.T5.NearJoin
+import SqPack.T5.FittedPhase
+import SqPack.T5.Layered18.K80_54_0L0061
+open SqPack.Funded SqPack.Funded.Sliding SqPack.T2.R12Near SqPack.T2.D7Side18.Moving
+open SqPack.T5.RunMass SqPack.T5.RunPrice
+namespace SqPack.T5.Layered18
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option linter.style.longLine false
+private theorem K80_54_0S07P6_root : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 80 54 .right .left (1/512) (1/256) := by
+  apply SqPack.T5.FittedPhase.of_good (wall := (65279/65536)) (by norm_num) (by norm_num [inset])
+  convert K80_54_0L0061 using 1 <;> norm_num [SqPack.T5.FittedPhase.panel,SqPack.T5.FittedPhase.edges]
+theorem paidK80_54_0S07P6 : SqPack.T5.FittedPhase.Paid SqPack.T2.D7Side18.table 18 80 54 .right .left (1/512) (1/256) := K80_54_0S07P6_root
+#print axioms paidK80_54_0S07P6
+end SqPack.T5.Layered18
