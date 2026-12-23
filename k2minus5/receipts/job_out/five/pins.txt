@@ -1,0 +1,3 @@
+SubFiveReduction.lean: OK
+SubFive.lean: OK
+SubFiveRows.lean: OK

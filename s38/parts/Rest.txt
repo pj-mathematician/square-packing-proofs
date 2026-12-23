@@ -1,0 +1,20 @@
+import RestBase
+import Part@PPPPP@
+
+/-! Opus seat (team 3): THE STEP AFTER AN EXIT 2.  `Part@PPPPP@.but_@P@` says that part @P@ of 12007 is paid except for its 1 open words; the stronger test accepts these words; so the part is paid. -/
+
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T3.Opus.Rest@PPPPP@
+
+open Engine
+
+attempt theorem closing : Part@PPPPP@.open_@P@.all RestBase.again = true := by native_decide
+attempt theorem paid_@P@ : PartsPaid 12007 @P@ @Q@ := Part@PPPPP@.but_@P@.close_by RestBase.againOk closing
+attempt #print axioms paid_@P@
+attempt receipt paid_@P@
+
+end SqPack.T3.Opus.Rest@PPPPP@

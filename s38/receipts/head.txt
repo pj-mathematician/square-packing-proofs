@@ -1,0 +1,18 @@
+ℹ [42822/42824] Built IsOptimal38 (12s)
+info: IsOptimal38.lean:82:0: SqPack.isOptimal_38 depends on propext, Classical.choice, Quot.sound and on 12031 evaluations by native_decide, [(SqPack.T3.Opus.Engine.blocks,
+  12007),
+ (Array.all, 21),
+ (SqPack.T3.Opus.Engine.CfgOk, 2),
+ (SqPack.T3.Opus.Engine.settles, 1)], and on no other axiom
+info: IsOptimal38.lean:86:0: SqPack.isOptimal_38 : SqPack.IsOptimal 38 (6 + √2 / 2)
+info: IsOptimal38.lean:87:0: SqPack.isOptimal_38_unfolded :
+  (∃ s,
+      (∀ (i : Fin 38), (s i).closedSet ⊆ SqPack.box (6 + √2 / 2)) ∧
+        ∀ (i j : Fin 38), i ≠ j → Disjoint (s i).openSet (s j).openSet) ∧
+    ∀ (side : ℝ),
+      (∃ s,
+          (∀ (i : Fin 38), (s i).closedSet ⊆ SqPack.box side) ∧
+            ∀ (i j : Fin 38), i ≠ j → Disjoint (s i).openSet (s j).openSet) →
+        6 + √2 / 2 ≤ side
+info: IsOptimal38.lean:88:0: SqPack.isLeast_38 : IsLeast {side | SqPack.Packable 38 side} (6 + √2 / 2)
+Build completed successfully (42824 jobs).

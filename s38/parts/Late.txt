@@ -1,0 +1,25 @@
+import RestBase
+
+/-! Opus seat (team 3), round 12: A PART THAT NO BOX HAS FINISHED: the text of `Part@PPPPP@` with the test `RestBase.strong` (the first try of the job, then the plan of strict searches) in the place of `last`.  `won` = one evaluation of the verified program; when it is `true`, `paid` = every canonical seven-set of the part is finished.
+Only when `won` is false: `open` = the words that keep the part open (from the same functions with the same arguments), `rest` = the evaluation with these words left out,
+`but` = THE THEOREM that every canonical seven-set of the part is finished or stands in this list. -/
+
+set_option linter.style.longLine false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace SqPack.T3.Opus.Late@PPPPP@
+
+open Engine CellBase
+
+attempt theorem won_@P@ : blocks cfg48 61 302 stock RestBase.strong 12007 @P@ @Q@ = true := by native_decide
+attempt theorem paid_@P@ : PartsPaid 12007 @P@ @Q@ := paid_of_blocks tables gone RestBase.strongOk won_@P@
+attempt #print axioms paid_@P@
+attempt receipt paid_@P@
+when_open paid_@P@ attempt sift open_@P@ from openWords cfg48 61 302 stock RestBase.strong 12007 @P@ by fun _ => true
+when_open paid_@P@ attempt theorem rest_@P@ : blocks cfg48 61 302 stock (fun word => (open_@P@.any fun known => known == word) || RestBase.strong word) 12007 @P@ @Q@ = true := by native_decide
+when_open paid_@P@ attempt theorem but_@P@ : PartsBut 12007 @P@ @Q@ open_@P@ := but_of_blocks tables gone RestBase.strongOk rest_@P@
+when_open paid_@P@ attempt receipt but_@P@
+
+end SqPack.T3.Opus.Late@PPPPP@

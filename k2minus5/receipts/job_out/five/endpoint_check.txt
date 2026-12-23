@@ -1,0 +1,1 @@
+LOGCHECK PASS built 1 Lake totals [481531] all 252172 reports checked; named {'SqPack.T2.isOptimal_sq_sub_five_from_nine': ['Classical.choice', 'Quot.sound', 'propext']}

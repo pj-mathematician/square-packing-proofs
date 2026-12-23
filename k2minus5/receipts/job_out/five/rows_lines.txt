@@ -1,0 +1,80 @@
+warning: SqPack/T2/SubFiveRows.lean:58:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:58:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:60:0: 'SqPack.T2.SubFiveRows.isOptimal_251' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:64:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:64:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:64:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:64:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:66:0: 'SqPack.T2.SubFiveRows.isOptimal_284' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:70:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:70:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:70:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:70:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:72:0: 'SqPack.T2.SubFiveRows.isOptimal_319' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:76:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:76:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:76:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:76:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:78:0: 'SqPack.T2.SubFiveRows.isOptimal_356' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:82:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:82:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:82:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:82:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:84:0: 'SqPack.T2.SubFiveRows.isOptimal_395' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:88:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:88:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:88:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:88:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:90:0: 'SqPack.T2.SubFiveRows.isOptimal_436' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:94:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:94:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:94:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:94:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:96:0: 'SqPack.T2.SubFiveRows.isOptimal_479' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:100:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:100:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:100:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:100:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:102:0: 'SqPack.T2.SubFiveRows.isOptimal_524' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:106:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:106:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:106:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:106:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:108:0: 'SqPack.T2.SubFiveRows.isOptimal_571' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:112:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:112:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:112:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:112:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:114:0: 'SqPack.T2.SubFiveRows.isOptimal_620' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:118:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:118:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:118:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:118:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:120:0: 'SqPack.T2.SubFiveRows.isOptimal_671' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:124:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:124:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:124:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:124:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:126:0: 'SqPack.T2.SubFiveRows.isOptimal_724' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:130:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:130:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:130:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:130:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:132:0: 'SqPack.T2.SubFiveRows.isOptimal_779' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:136:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:136:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:136:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:136:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:138:0: 'SqPack.T2.SubFiveRows.isOptimal_836' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:142:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:142:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:142:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:142:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:144:0: 'SqPack.T2.SubFiveRows.isOptimal_895' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: SqPack/T2/SubFiveRows.lean:148:25: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:148:49: this tactic is never executed
+warning: SqPack/T2/SubFiveRows.lean:148:25: Unused tactic linter: `exact_mod_cast result` is never executed.
+warning: SqPack/T2/SubFiveRows.lean:148:49: Unused tactic linter: `(norm_num at result; exact result)` is never executed.
+info: SqPack/T2/SubFiveRows.lean:150:0: 'SqPack.T2.SubFiveRows.isOptimal_956' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (481533 jobs).
+BUILD rc=0

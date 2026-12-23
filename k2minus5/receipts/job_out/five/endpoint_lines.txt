@@ -1,0 +1,8 @@
+⚠ [481528/481531] Replayed SqPack.T2.SubFiveReduction
+warning: SqPack/T2/SubFiveReduction.lean:4:0: The module doc-string for a file should be the first command after the imports
+info: SqPack/T2/SubFiveReduction.lean:12:0: 'SqPack.T2.sub_five_of_sub_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [481530/481531] Built SqPack.T2.SubFive (245s)
+warning: SqPack/T2/SubFive.lean:4:0: The module doc-string for a file should be the first command after the imports
+info: SqPack/T2/SubFive.lean:10:0: 'SqPack.T2.isOptimal_sq_sub_five_from_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (481531 jobs).
+BUILD rc=0
