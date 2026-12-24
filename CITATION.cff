@@ -5,8 +5,8 @@ type: software
 authors:
   - given-names: "Poojan"
     family-names: "Vachharajani"
-date-released: "2026-12-23"
-version: "1.5.0"
+date-released: "2026-12-24"
+version: "1.5.1"
 license: Apache-2.0
 keywords:
   - square packing
@@ -37,4 +37,10 @@ abstract: >-
   in Lean. The reduction of v1.3.0 leaves one statement: a certain measure gives every unit square inside the square of side 23
   at least 1. v1.3.0 settled it by a computation outside Lean; here it is proved in Lean too (decide +kernel; no native_decide).
   Also four theorems about a*b - 7 unit squares in a rectangle (two for a, b >= 22, one for a >= 2, b >= 75, one for a, b >= 75).
+  v1.5.1: s43/: SqPack.T2.N43Join.isOptimal_43 : IsOptimal 43 7, by 45 marks after Bentz (2010), two of them left over (269 cases), excluded by a
+  search program written and proved correct in Lean and evaluated by native_decide (269 evaluations). s248/:
+  H248c0.isOptimal_248 : IsOptimal 248 16, and s521/: Astra521.isOptimal_521 : IsOptimal 521 23 (the cases k = 16 and k = 23 of
+  s(k^2 - 8) = k), by tables of weights checked by a program proved sound in Lean and evaluated by native_decide (6,145 and 1,537
+  evaluations). All three trust Lean's compiler for these evaluations and otherwise depend only on propext, Classical.choice and
+  Quot.sound.
   Developed with AI assistance: Anthropic Claude Fable 5.2 (prover and lead), Anthropic Claude Opus 5.6 (prover) and OpenAI GPT-6.2 Astra (reviewer and second prover), directed and reviewed by Poojan Vachharajani. Each folder's README or AUDIT states what its proof rests on.
