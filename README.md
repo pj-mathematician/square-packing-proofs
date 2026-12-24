@@ -1,5 +1,5 @@
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25553525.svg)](https://doi.org/10.5281/zenodo.25553525)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25615335.svg)](https://doi.org/10.5281/zenodo.25615335)
 
 # Square packing proofs
 
